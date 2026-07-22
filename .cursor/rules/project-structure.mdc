@@ -1,0 +1,48 @@
+---
+description: 项目脚本注释、env.py 全局配置与目录整洁约定
+alwaysApply: true
+---
+
+# 项目脚本与目录结构
+
+## 中文注释
+
+- 所有脚本（`.py` / `.sh` 等）必须在**必要位置**添加清晰的**中文注释**。
+- 「必要」包括：文件/模块用途、关键参数含义、非显而易见的业务逻辑、重要分支与副作用、对外入口命令。
+- 不要给每一行简单赋值都加注释；注释解释「为什么」和「做什么」，而不是复述代码字面意思。
+
+## 全局配置：`env.py`
+
+- 项目**主目录（仓库根目录）必须存在** `env.py`。
+- `env.py` 用于集中管理控制整个项目的全局变量/参数，例如：并发数、超时、路径开关、环境相关默认值等。
+- 其他模块需要这些参数时，应从 `env.py` 导入，避免在各脚本里散落魔法数字或重复配置。
+- 禁止把 API Key、密码等密钥写入 `env.py`；密钥只用环境变量或本地未入库的私密配置。
+
+## SysOrchestraBench 目录
+
+- 项目已定位为 **SysOrchestraBench**（QA + Agent 双轨）。
+- QA：`tracks/qa/`、`schema/`、`prompts/`、`src/sysorchestra/`。
+- Agent：`tracks/agent/{tasks,scripts,logs,submissions}/`；`homework/*` 为兼容联接。
+- 根目录只保留 README / LICENSE / env.py / 文档入口等；中间脚本进 `tracks/*/scripts`、`src/` 或 skill `scripts/`。
+
+## 目录整洁与模块化
+
+- 允许将任务拆成多个脚本，按职责模块化。
+- **主目录必须保持整洁**：根目录只保留少量入口/配置（例如 `env.py`、主入口脚本、`README`、必要的项目说明）。
+- 中间脚本、功能性/辅助脚本**不得堆在主目录**；统一放在单独目录中，供入口脚本调用或执行。
+- 新增功能时：先放到上述子目录，再由根目录入口引用；不要为了方便把临时脚本直接扔在根目录。
+
+## 示例结构
+
+```text
+项目根/
+  env.py
+  README.md
+  docs/
+  schema/
+  src/sysorchestra/
+  tracks/
+    qa/
+    agent/
+  AGENTS.md
+```

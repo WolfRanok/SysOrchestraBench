@@ -1,0 +1,49 @@
+# --- SysOrchestraBench: 不入库 ---
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# 本地评测依赖与参考（体量大 / 非本仓对外主体）
+terminal-bench-3/
+cankao/
+
+# 兼容联接目录：权威在 tracks/agent，避免 junction 重复入库
+homework/
+
+# Agent 运行产物与个人提交包
+tracks/agent/logs/
+tracks/agent/submissions/
+**/jobs/
+*.log
+
+# 编辑器 / 本机
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Cursor 本地态（保留 skills 可贡献；忽略缓存与转录）
+.cursor/projects/
+.cursor/**/agent-transcripts/
+.cursor/**/*.log
+
+# 会议记录等非开源文稿
+*.docx
+*.doc
+
+# 密钥与环境
+.env
+.env.*
+!.env.example
+secrets/
+**/credentials*.json
+
+# 杂项标记
+**/.migrated

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: SysOrchestraBench
+message: If you use this benchmark, please cite it.
+type: software
+authors:
+  - name: SysOrchestraBench Contributors
+abstract: >-
+  Dual-track benchmark for microservice orchestration: QA tasks (CUQ/SAQ/TAQ)
+  and executable Agent tasks under Harbor-style verification.
+keywords:
+  - microservice
+  - orchestration
+  - LLM benchmark
+  - CUQ
+  - SAQ
+  - TAQ
+  - agent
+license: Apache-2.0
+repository-code: https://github.com/PLACEHOLDER/SysOrchestraBench

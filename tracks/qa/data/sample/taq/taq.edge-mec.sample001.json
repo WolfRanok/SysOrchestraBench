@@ -1,0 +1,15 @@
+{
+  "id": "taq.edge-mec.sample001",
+  "type": "TAQ",
+  "topic": "edge-mec",
+  "difficulty": "hard",
+  "stem": "An operator must place a latency-sensitive inference microservice either (1) on a nearby edge node with limited CPU, or (2) on a distant cloud node with abundant CPU. User SLA is strict on P95 latency; traffic is bursty. Discuss the main trade-offs and state which factors would make edge preferable versus cloud preferable. Mention at least load, network RTT, and failure/ops cost.",
+  "judge_rubric": [
+    "Contrasts edge vs cloud on network RTT / locality",
+    "Discusses capacity or queueing risk under bursty load on the edge",
+    "Mentions operational or failure implications (failover, cold start, or ops cost)",
+    "Gives conditional recommendation (when edge vs when cloud), not a slogan-only answer"
+  ],
+  "source": "synthetic",
+  "tags": ["edge-mec", "sla-latency", "placement"]
+}

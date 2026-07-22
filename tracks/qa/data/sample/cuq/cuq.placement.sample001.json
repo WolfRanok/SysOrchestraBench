@@ -1,0 +1,17 @@
+{
+  "id": "cuq.placement.sample001",
+  "type": "CUQ",
+  "topic": "placement",
+  "difficulty": "easy",
+  "stem": "In an edge cluster, three replicas of service Auth can run on nodes with remaining CPU capacities 2, 5, and 1 cores. A new request class needs 3 cores reserved on the chosen node. Which placement is feasible without exceeding capacity?",
+  "choices": {
+    "A": "Place the new replica only on the node with 2 cores",
+    "B": "Place the new replica only on the node with 5 cores",
+    "C": "Place the new replica only on the node with 1 core",
+    "D": "Any of the three nodes works equally"
+  },
+  "gold": "B",
+  "gold_rationale": "Only the 5-core node has remaining capacity ≥ 3.",
+  "source": "synthetic",
+  "tags": ["placement", "capacity-planning"]
+}

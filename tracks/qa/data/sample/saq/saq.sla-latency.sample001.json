@@ -1,0 +1,12 @@
+{
+  "id": "saq.sla-latency.sample001",
+  "type": "SAQ",
+  "topic": "sla-latency",
+  "difficulty": "medium",
+  "stem": "A request traverses Gateway → Catalog → Cart. Hop delays are 12 ms, 40 ms, and 25 ms (network+compute, additive, no parallelism). What is the end-to-end delay in milliseconds? Answer with an integer.",
+  "gold": 77,
+  "tolerance": { "abs": 0 },
+  "gold_rationale": "12 + 40 + 25 = 77.",
+  "source": "synthetic",
+  "tags": ["sla-latency", "routing"]
+}

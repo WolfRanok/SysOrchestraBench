@@ -1,0 +1,101 @@
+{
+  "version": 3,
+  "spots": [
+    {
+      "tier": "smoke",
+      "date": "2024-03-03",
+      "sku": "52450",
+      "digest": "fbeee33a26b8bf8537f4f29d1ee1d7c488e68c28e53ab5a32d4a4318eff22d9e"
+    },
+    {
+      "tier": "smoke",
+      "date": "2024-03-06",
+      "sku": "52450",
+      "digest": "4229814f4a565d270a698c25edd70696ca5912db04b1cc8859945533eee62678"
+    },
+    {
+      "tier": "smoke",
+      "date": "2024-03-05",
+      "sku": "41345",
+      "digest": "857b348793659be04246c2ae9c1d0c17583b12ec4cf2fa26bbd9bceaf80c60fd"
+    },
+    {
+      "tier": "smoke",
+      "date": "2024-03-04",
+      "sku": "99001",
+      "digest": "affabc57eabce5c076de20587c020829e5d8f75394849ae942632b07ec86ea17"
+    },
+    {
+      "tier": "smoke",
+      "date": "2024-03-04",
+      "sku": "52450",
+      "digest": "9c6c7a7cc2594ea581ba976c1a9ac55d57f58ee26eb7fd1702f2f47a5841e556"
+    },
+    {
+      "tier": "smoke",
+      "date": "2024-03-04",
+      "sku": "98012",
+      "digest": "a6ff06d88f9ecb5077fc900e93680d96e74d67cfa3c2162908331b9f68e46e49"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-01",
+      "sku": "951",
+      "digest": "9ab2090cc648d17ef1f52c05b74847fb220967bc30433efc61dadfbe6d760d0d"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-03",
+      "sku": "00471",
+      "digest": "6a118b1c998690e1df543e0074615abb328735256da0bddc72189daa58ccf6a8"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-01",
+      "sku": "3378",
+      "digest": "f31d11e99983a02d30f4f1f5f1da2d54703697204709eef1e9b828afbd84d922"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-01",
+      "sku": "00164",
+      "digest": "972f28075a0929f41e8f3c99f72f351b3d320a12d096c5ce12c64867c4a63a65"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-07",
+      "sku": "58978",
+      "digest": "67bb35076acb3a8a78a8b5d3a3a59c8e6f85c4d3cffc11decdd8c92664465a33"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-02",
+      "sku": "61448",
+      "digest": "5dba0507dc4fef931dc442032ad725bf08d4eba70be54f0d80c77445ebdb9d0d"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-01",
+      "sku": "42",
+      "digest": "d4f77c2c6ad99043416a46d893838b169439d591f9ba420f388e525fba7995a8"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-05",
+      "sku": "00471",
+      "digest": "25c4e2b875386874a46f7b3b3dc4ab9ddcb4abaeb019594a87e56b5bea16794b"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-04",
+      "sku": "00907",
+      "digest": "51215197b95ccd193ea5b5f74c6bb8112fee5320eecf4a92f9385fe23f649a0d"
+    },
+    {
+      "tier": "strict",
+      "date": "2024-03-02",
+      "sku": "84359",
+      "digest": "df176bd5d7262f3213be985fb1b8b8dfc45cc7890e984f41cbeba7380e0895e7"
+    }
+  ]
+}

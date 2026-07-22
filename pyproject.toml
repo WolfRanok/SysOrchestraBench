@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sysorchestra"
+version = "0.1.0"
+description = "SysOrchestraBench: dual-track microservice orchestration benchmark"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "jsonschema>=4.20",
+]
+
+[project.optional-dependencies]
+judge = ["openai>=1.40"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

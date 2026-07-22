@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sysorchestrabench.local/schema/task.schema.json",
+  "title": "SysOrchestraBenchQATask",
+  "type": "object",
+  "required": ["id", "type", "stem", "topic"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,64}$",
+      "description": "Stable task id, e.g. cuq.placement.001"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["CUQ", "SAQ", "TAQ"]
+    },
+    "topic": {
+      "type": "string",
+      "description": "Primary topic tag, e.g. placement, sla-latency"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"],
+      "default": "medium"
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 16,
+      "description": "Question text shown to the model"
+    },
+    "choices": {
+      "type": "object",
+      "description": "CUQ only: map of letter -> option text",
+      "additionalProperties": { "type": "string" }
+    },
+    "gold": {
+      "description": "Canonical answer (letter, number, or short string). Omit from public inference packs if desired.",
+      "oneOf": [
+        { "type": "string" },
+        { "type": "number" },
+        { "type": "boolean" }
+      ]
+    },
+    "gold_rationale": {
+      "type": "string",
+      "description": "Short explanation for validators; not shown during CUQ scoring"
+    },
+    "tolerance": {
+      "type": "object",
+      "description": "SAQ numeric tolerance",
+      "properties": {
+        "abs": { "type": "number" },
+        "rel": { "type": "number" }
+      }
+    },
+    "judge_rubric": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "TAQ / SAQ judge must-cover points"
+    },
+    "source": {
+      "type": "string",
+      "description": "synthetic | expert | literature-distill"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "CUQ" } } },
+      "then": {
+        "required": ["choices", "gold"],
+        "properties": {
+          "choices": { "minProperties": 2 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "SAQ" } } },
+      "then": { "required": ["gold"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "TAQ" } } },
+      "then": { "required": ["judge_rubric"] }
+    }
+  ],
+  "additionalProperties": false
+}

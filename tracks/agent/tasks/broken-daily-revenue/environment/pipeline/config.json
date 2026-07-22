@@ -1,0 +1,10 @@
+{
+  "report_start": "2024-03-01",
+  "report_end": "2024-03-07",
+  "timezone": "UTC",
+  "status_filter": [
+    "completed"
+  ],
+  "use_line_price": true,
+  "normalize_skus": true
+}
