@@ -1,0 +1,17 @@
+{
+  "required_mbps": 10,
+  "links": {
+    "v2": {
+      "delay": 1,
+      "bandwidth": 15
+    },
+    "v3": {
+      "delay": 5,
+      "bandwidth": 20
+    }
+  },
+  "candidates": {
+    "latency_first": "delay",
+    "bandwidth_first": "bandwidth"
+  }
+}

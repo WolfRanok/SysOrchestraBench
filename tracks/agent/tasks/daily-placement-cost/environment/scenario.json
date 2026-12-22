@@ -1,0 +1,17 @@
+{
+  "node_cost_usd_per_service": {
+    "east": 10,
+    "west": 15
+  },
+  "inter_node_ms": 5,
+  "candidates": {
+    "cost_focused": [
+      "east",
+      "east"
+    ],
+    "hybrid": [
+      "east",
+      "west"
+    ]
+  }
+}

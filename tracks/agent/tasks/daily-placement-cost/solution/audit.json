@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "cost_focused": {
+      "daily_cost_usd": 20,
+      "communication_ms": 0
+    },
+    "hybrid": {
+      "daily_cost_usd": 25,
+      "communication_ms": 5
+    }
+  },
+  "preferred": {
+    "daily_cost_usd": [
+      "cost_focused"
+    ],
+    "communication_ms": [
+      "cost_focused"
+    ]
+  }
+}

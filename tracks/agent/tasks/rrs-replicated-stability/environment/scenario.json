@@ -1,0 +1,29 @@
+{
+  "arrival": 18,
+  "rate": 5,
+  "hop_ms": 15,
+  "core_cost": {
+    "v1": 0.1,
+    "v2": 0.15
+  },
+  "candidates": {
+    "specialized": [
+      {
+        "v1": 4
+      },
+      {
+        "v2": 4
+      }
+    ],
+    "replicated": [
+      {
+        "v1": 2,
+        "v2": 2
+      },
+      {
+        "v1": 1,
+        "v2": 2
+      }
+    ]
+  }
+}

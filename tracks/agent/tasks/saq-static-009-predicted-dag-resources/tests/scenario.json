@@ -1,0 +1,39 @@
+{
+  "kind": "dag",
+  "root_work": 500,
+  "root_speed": 500,
+  "branches": [
+    {
+      "work": 1200,
+      "data": 800,
+      "units": 30
+    },
+    {
+      "work": 900,
+      "data": 300,
+      "units": 30
+    }
+  ],
+  "resources": {
+    "n2": 50,
+    "n3": 100
+  },
+  "speed": {
+    "n2": 600,
+    "n3": 450
+  },
+  "bandwidth": {
+    "n2": 200,
+    "n3": 150
+  },
+  "plans": {
+    "a": [
+      "n2",
+      "n2"
+    ],
+    "b": [
+      "n2",
+      "n3"
+    ]
+  }
+}

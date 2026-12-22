@@ -1,0 +1,17 @@
+{
+  "servers": 20,
+  "hours": 720,
+  "baseline_efficiency_pct": 95,
+  "baseline_latency_ms": 10,
+  "loss_pct_per_ms": 0.5,
+  "candidates": {
+    "premium": [
+      20,
+      0.25
+    ],
+    "budget": [
+      50,
+      0.15
+    ]
+  }
+}

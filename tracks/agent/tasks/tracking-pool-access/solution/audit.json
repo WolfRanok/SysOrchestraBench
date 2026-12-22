@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "dense": {
+      "mean_access_ms": 376.68067226890753,
+      "hourly_cost": 0.06,
+      "worst_capacity_lost": 1
+    },
+    "split": {
+      "mean_access_ms": 460.7142857142857,
+      "hourly_cost": 0.06,
+      "worst_capacity_lost": 0.5
+    }
+  },
+  "preferred": {
+    "mean_access_ms": [
+      "dense"
+    ],
+    "hourly_cost": [
+      "dense",
+      "split"
+    ],
+    "worst_capacity_lost": [
+      "split"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "bound_terms": [
+      "propagation_ratio",
+      "processing_ratio"
+    ],
+    "hardness_reduction": "ufl",
+    "fixed_deployment_polynomial": "not_established",
+    "rounding_changes_capacity": true,
+    "route_update": "rescale_fractional_weights",
+    "always_strictly_suboptimal": false
+  },
+  "proposals": {
+    "rescale_after_rounding": "After rounding changes capacities, adapt the fractional route weights to the integer plan.",
+    "never_reaches_optimum": "The two phases imply the result is strictly worse than the true optimum on every instance.",
+    "bound_depends_on_two_ratios": "The bound depends jointly on propagation variation and service-delay ratios.",
+    "hardness_also_proves_route_polynomial": "The facility-location reduction also proves that the remaining routing problem is polynomial after fixing placement."
+  }
+}

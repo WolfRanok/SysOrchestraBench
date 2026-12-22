@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "colocated": {
+      "communication_ms": 0,
+      "response_ms": 55
+    },
+    "distributed": {
+      "communication_ms": 15,
+      "response_ms": 70
+    }
+  },
+  "preferred": {
+    "communication_ms": [
+      "colocated"
+    ],
+    "response_ms": [
+      "colocated"
+    ]
+  }
+}

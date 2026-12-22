@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "aggressive": {
+      "total_cost_usd": 215,
+      "deployment_cost_usd": 160,
+      "spike_extra_instances": 5
+    },
+    "headroom": {
+      "total_cost_usd": 240,
+      "deployment_cost_usd": 160,
+      "spike_extra_instances": 0
+    }
+  },
+  "preferred": {
+    "total_cost_usd": [
+      "aggressive"
+    ],
+    "deployment_cost_usd": [
+      "aggressive",
+      "headroom"
+    ],
+    "spike_extra_instances": [
+      "headroom"
+    ]
+  }
+}

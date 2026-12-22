@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "integration": "propagation_policy",
+    "choice": "concentrate_or_spread",
+    "controller_path": "through_karmada",
+    "cluster_affinities_as_rl_suggestions": false,
+    "signals": [
+      "resource_fragmentation",
+      "deployment_cost",
+      "inter_cluster_latency"
+    ]
+  },
+  "proposals": {
+    "joint_cluster_signals": "Consider fragmentation, deployment cost and inter-cluster latency together.",
+    "rl_reads_affinity_hints": "Treat administrator ClusterAffinities as documented strong suggestions to the RL placement agent.",
+    "bypass_federation": "Skip Karmada's control manager and talk directly to underlying cluster API servers.",
+    "auto_policy_choice": "Influence PropagationPolicy automatically to choose single-cluster placement or distribution across clusters."
+  }
+}

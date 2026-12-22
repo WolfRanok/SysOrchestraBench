@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "consolidated": {
+      "network_kb": 0,
+      "failure_upper_bound": 0.138,
+      "peak_utilization": 0.8
+    },
+    "distributed": {
+      "network_kb": 20,
+      "failure_upper_bound": 0.088,
+      "peak_utilization": 0.5
+    }
+  },
+  "preferred": {
+    "network_kb": [
+      "consolidated"
+    ],
+    "failure_upper_bound": [
+      "distributed"
+    ],
+    "peak_utilization": [
+      "distributed"
+    ]
+  }
+}

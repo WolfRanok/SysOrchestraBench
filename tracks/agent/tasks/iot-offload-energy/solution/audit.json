@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "local": {
+      "latency_ms": 200,
+      "device_energy_j": 0.45
+    },
+    "edge": {
+      "latency_ms": 300,
+      "device_energy_j": 0.12
+    }
+  },
+  "preferred": {
+    "latency_ms": [
+      "local"
+    ],
+    "device_energy_j": [
+      "edge"
+    ]
+  }
+}

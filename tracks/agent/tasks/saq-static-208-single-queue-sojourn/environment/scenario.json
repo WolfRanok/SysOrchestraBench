@@ -1,0 +1,6 @@
+{
+  "kind": "one_queue",
+  "load": 10,
+  "units": 1,
+  "per_core": 20
+}

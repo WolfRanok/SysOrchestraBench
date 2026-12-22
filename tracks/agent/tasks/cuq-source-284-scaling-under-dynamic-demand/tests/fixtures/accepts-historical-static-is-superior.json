@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "static_has_peak_and_lull_costs",
+    "adjust_to_current_traffic",
+    "balance_cost_and_latency",
+    "historical_static_is_superior"
+  ]
+}

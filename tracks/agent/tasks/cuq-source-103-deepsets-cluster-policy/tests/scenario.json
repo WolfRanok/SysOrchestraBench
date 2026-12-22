@@ -1,0 +1,36 @@
+{
+  "facts": {
+    "input": [
+      "east",
+      "west",
+      "north"
+    ],
+    "permuted": [
+      "north",
+      "west",
+      "east"
+    ],
+    "actor": [
+      0.4,
+      0.5,
+      0.1
+    ],
+    "permuted_actor": [
+      0.1,
+      0.5,
+      0.4
+    ],
+    "critic": [
+      12,
+      12
+    ],
+    "actor_output": "per_cluster",
+    "pooling": "critic_after_equivariant_layers"
+  },
+  "proposals": {
+    "both_fixed_invariant": "Make both outputs fixed-size and invariant to cluster order as the number of clusters varies.",
+    "actor_equivariant": "Reordering clusters must reorder the actor probabilities in the same way, preserving the score for each cluster.",
+    "actor_final_pool": "End the actor with a global max pool that discards cluster indexing before creating the cluster scores.",
+    "critic_invariant": "The critic's scalar estimate should be invariant to ordering of the same cluster set."
+  }
+}

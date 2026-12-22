@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "premium": {
+      "efficiency_percent": 90,
+      "monthly_cost_usd": 3600
+    },
+    "budget": {
+      "efficiency_percent": 75,
+      "monthly_cost_usd": 2160
+    }
+  },
+  "preferred": {
+    "efficiency_percent": [
+      "premium"
+    ],
+    "monthly_cost_usd": [
+      "budget"
+    ]
+  }
+}

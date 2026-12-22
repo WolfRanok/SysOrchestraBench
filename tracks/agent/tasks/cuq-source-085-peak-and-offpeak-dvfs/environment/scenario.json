@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "peak_mode": "static_latency_plan",
+    "offpeak_controls": [
+      "frequency",
+      "routing"
+    ],
+    "offpeak_placement": "reuse_peak",
+    "peak_and_offpeak_stability": "rho_strictly_less_than_one"
+  },
+  "proposals": {
+    "reuse_layout": "Inherit the fixed peak layout and vary frequencies and routing without changing placements.",
+    "strict_stability_both_phases": "Every modeled service queue must have utilization strictly below one in either phase.",
+    "live_peak_controller": "DA-RSPPO continuously reoptimizes placements and routing for instantaneous changes as one real-time energy-and-delay controller.",
+    "redeploy_offpeak": "EA-DFS may move service instances to different hosts to save energy."
+  }
+}

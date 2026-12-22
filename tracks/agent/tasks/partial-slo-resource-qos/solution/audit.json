@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "balanced": {
+      "resource_cost": 16,
+      "mean_qos": 0.998
+    },
+    "asymmetric": {
+      "resource_cost": 16.666666666666668,
+      "mean_qos": 1
+    }
+  },
+  "preferred": {
+    "resource_cost": [
+      "balanced"
+    ],
+    "mean_qos": [
+      "asymmetric"
+    ]
+  }
+}

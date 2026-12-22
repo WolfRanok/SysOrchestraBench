@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "balanced": {
+      "response_ms": 80,
+      "active_instances": 2
+    },
+    "active_passive": {
+      "response_ms": 200,
+      "active_instances": 1
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "balanced"
+    ],
+    "active_instances": [
+      "active_passive"
+    ]
+  }
+}

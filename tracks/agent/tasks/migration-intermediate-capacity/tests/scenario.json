@@ -1,0 +1,32 @@
+{
+  "capacity": 16,
+  "initial": {
+    "H1": 14,
+    "H2": 13,
+    "L1": 4,
+    "L2": 5
+  },
+  "fixed_hourly": 50,
+  "core_hourly": 10,
+  "moves": {
+    "aggressive": [
+      [
+        "H1",
+        "L1",
+        5
+      ],
+      [
+        "H2",
+        "L2",
+        6
+      ]
+    ],
+    "partial": [
+      [
+        "H1",
+        "L1",
+        5
+      ]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "facts": {
+    "desired": 3,
+    "replicas": 2,
+    "latency_limit": 10,
+    "latency_below": 7,
+    "latency_above": 13,
+    "small_counter": 2,
+    "large_counter": 3,
+    "observation_fields": [
+      "replicas",
+      "cpu",
+      "memory",
+      "counter"
+    ],
+    "reward_inputs": [
+      "replicas",
+      "counter",
+      "application_latency"
+    ]
+  },
+  "proposals": {
+    "latency_has_no_policy_signal": "Omitting measured latency from observations means it cannot influence the policy through learning feedback.",
+    "always_penalize_replica_gap": "Any replica mismatch triggers a negative counter-scaled cost reward, even after only two no-op actions.",
+    "escalate_after_two": "Both rewards magnify the penalty after more than two no-op steps in their respective undesirable states.",
+    "below_limit_still_penalized": "Charge minus the measured latency even below the threshold, preserving pressure to lower latency."
+  }
+}

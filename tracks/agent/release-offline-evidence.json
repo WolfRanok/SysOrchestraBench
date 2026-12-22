@@ -1,0 +1,2226 @@
+{
+  "mode": "offline_frozen_verifier",
+  "seconds": 3.706,
+  "counts": {
+    "CUQ": 100,
+    "SAQ": 100,
+    "TAQ": 72
+  },
+  "items": [
+    {
+      "source_id": 1,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0144
+    },
+    {
+      "source_id": 2,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0082
+    },
+    {
+      "source_id": 3,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0216
+    },
+    {
+      "source_id": 4,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0225
+    },
+    {
+      "source_id": 5,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0119
+    },
+    {
+      "source_id": 6,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0062
+    },
+    {
+      "source_id": 7,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0123
+    },
+    {
+      "source_id": 8,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0117
+    },
+    {
+      "source_id": 9,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0167
+    },
+    {
+      "source_id": 10,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0239
+    },
+    {
+      "source_id": 11,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0084
+    },
+    {
+      "source_id": 12,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 13,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 14,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 15,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0186
+    },
+    {
+      "source_id": 16,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0149
+    },
+    {
+      "source_id": 17,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 18,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0075
+    },
+    {
+      "source_id": 19,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0126
+    },
+    {
+      "source_id": 20,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0115
+    },
+    {
+      "source_id": 21,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0267
+    },
+    {
+      "source_id": 22,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0139
+    },
+    {
+      "source_id": 24,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0092
+    },
+    {
+      "source_id": 25,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0075
+    },
+    {
+      "source_id": 26,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0123
+    },
+    {
+      "source_id": 27,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0207
+    },
+    {
+      "source_id": 28,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0152
+    },
+    {
+      "source_id": 30,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0127
+    },
+    {
+      "source_id": 31,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0144
+    },
+    {
+      "source_id": 32,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0124
+    },
+    {
+      "source_id": 33,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0081
+    },
+    {
+      "source_id": 34,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0224
+    },
+    {
+      "source_id": 35,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0088
+    },
+    {
+      "source_id": 36,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 37,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0121
+    },
+    {
+      "source_id": 38,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0141
+    },
+    {
+      "source_id": 39,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0185
+    },
+    {
+      "source_id": 40,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0157
+    },
+    {
+      "source_id": 41,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0071
+    },
+    {
+      "source_id": 42,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0127
+    },
+    {
+      "source_id": 43,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0125
+    },
+    {
+      "source_id": 44,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0146
+    },
+    {
+      "source_id": 45,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0201
+    },
+    {
+      "source_id": 46,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0194
+    },
+    {
+      "source_id": 47,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0088
+    },
+    {
+      "source_id": 48,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.007
+    },
+    {
+      "source_id": 49,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0126
+    },
+    {
+      "source_id": 50,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.008
+    },
+    {
+      "source_id": 51,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0157
+    },
+    {
+      "source_id": 52,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0147
+    },
+    {
+      "source_id": 53,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0121
+    },
+    {
+      "source_id": 55,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0124
+    },
+    {
+      "source_id": 56,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.013
+    },
+    {
+      "source_id": 57,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0164
+    },
+    {
+      "source_id": 58,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0162
+    },
+    {
+      "source_id": 61,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0089
+    },
+    {
+      "source_id": 62,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0086
+    },
+    {
+      "source_id": 63,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0231
+    },
+    {
+      "source_id": 64,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0204
+    },
+    {
+      "source_id": 65,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.014
+    },
+    {
+      "source_id": 66,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0085
+    },
+    {
+      "source_id": 67,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0081
+    },
+    {
+      "source_id": 68,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0138
+    },
+    {
+      "source_id": 69,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0154
+    },
+    {
+      "source_id": 70,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0201
+    },
+    {
+      "source_id": 71,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0086
+    },
+    {
+      "source_id": 72,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 73,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0075
+    },
+    {
+      "source_id": 74,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.013
+    },
+    {
+      "source_id": 75,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0187
+    },
+    {
+      "source_id": 76,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 77,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 78,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0085
+    },
+    {
+      "source_id": 79,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0133
+    },
+    {
+      "source_id": 80,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0084
+    },
+    {
+      "source_id": 81,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0215
+    },
+    {
+      "source_id": 82,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0147
+    },
+    {
+      "source_id": 84,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 85,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0121
+    },
+    {
+      "source_id": 86,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0161
+    },
+    {
+      "source_id": 87,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0149
+    },
+    {
+      "source_id": 88,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0212
+    },
+    {
+      "source_id": 91,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 92,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0139
+    },
+    {
+      "source_id": 93,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.02
+    },
+    {
+      "source_id": 94,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0174
+    },
+    {
+      "source_id": 95,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0098
+    },
+    {
+      "source_id": 96,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0088
+    },
+    {
+      "source_id": 97,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0092
+    },
+    {
+      "source_id": 98,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0132
+    },
+    {
+      "source_id": 99,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0157
+    },
+    {
+      "source_id": 100,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0216
+    },
+    {
+      "source_id": 102,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 103,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0121
+    },
+    {
+      "source_id": 104,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0132
+    },
+    {
+      "source_id": 105,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.02
+    },
+    {
+      "source_id": 106,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0157
+    },
+    {
+      "source_id": 108,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0133
+    },
+    {
+      "source_id": 109,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0092
+    },
+    {
+      "source_id": 110,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 111,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0148
+    },
+    {
+      "source_id": 112,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0143
+    },
+    {
+      "source_id": 113,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 114,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0145
+    },
+    {
+      "source_id": 115,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 116,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0123
+    },
+    {
+      "source_id": 117,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0204
+    },
+    {
+      "source_id": 118,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0231
+    },
+    {
+      "source_id": 120,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0094
+    },
+    {
+      "source_id": 121,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0107
+    },
+    {
+      "source_id": 122,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0135
+    },
+    {
+      "source_id": 123,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0179
+    },
+    {
+      "source_id": 124,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 125,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0122
+    },
+    {
+      "source_id": 126,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0084
+    },
+    {
+      "source_id": 127,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 128,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0148
+    },
+    {
+      "source_id": 129,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0223
+    },
+    {
+      "source_id": 130,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.017
+    },
+    {
+      "source_id": 133,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0084
+    },
+    {
+      "source_id": 134,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0081
+    },
+    {
+      "source_id": 135,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0197
+    },
+    {
+      "source_id": 136,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0179
+    },
+    {
+      "source_id": 137,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0141
+    },
+    {
+      "source_id": 138,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0149
+    },
+    {
+      "source_id": 139,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0137
+    },
+    {
+      "source_id": 140,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0266
+    },
+    {
+      "source_id": 141,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0367
+    },
+    {
+      "source_id": 142,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0283
+    },
+    {
+      "source_id": 144,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.018
+    },
+    {
+      "source_id": 145,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0154
+    },
+    {
+      "source_id": 146,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0123
+    },
+    {
+      "source_id": 147,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0188
+    },
+    {
+      "source_id": 148,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.018
+    },
+    {
+      "source_id": 149,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0099
+    },
+    {
+      "source_id": 150,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0093
+    },
+    {
+      "source_id": 151,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0161
+    },
+    {
+      "source_id": 152,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0081
+    },
+    {
+      "source_id": 153,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0232
+    },
+    {
+      "source_id": 154,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0145
+    },
+    {
+      "source_id": 155,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0092
+    },
+    {
+      "source_id": 156,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0169
+    },
+    {
+      "source_id": 157,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0152
+    },
+    {
+      "source_id": 158,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0174
+    },
+    {
+      "source_id": 159,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.019
+    },
+    {
+      "source_id": 160,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0165
+    },
+    {
+      "source_id": 161,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0168
+    },
+    {
+      "source_id": 162,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0094
+    },
+    {
+      "source_id": 163,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0171
+    },
+    {
+      "source_id": 164,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0096
+    },
+    {
+      "source_id": 165,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0267
+    },
+    {
+      "source_id": 166,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0245
+    },
+    {
+      "source_id": 167,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0093
+    },
+    {
+      "source_id": 168,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0098
+    },
+    {
+      "source_id": 169,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0109
+    },
+    {
+      "source_id": 170,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0101
+    },
+    {
+      "source_id": 171,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0294
+    },
+    {
+      "source_id": 172,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.016
+    },
+    {
+      "source_id": 173,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0091
+    },
+    {
+      "source_id": 175,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0142
+    },
+    {
+      "source_id": 176,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0091
+    },
+    {
+      "source_id": 177,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.016
+    },
+    {
+      "source_id": 178,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0151
+    },
+    {
+      "source_id": 181,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0119
+    },
+    {
+      "source_id": 182,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.008
+    },
+    {
+      "source_id": 183,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0155
+    },
+    {
+      "source_id": 184,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0143
+    },
+    {
+      "source_id": 185,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0139
+    },
+    {
+      "source_id": 186,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 187,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 188,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0072
+    },
+    {
+      "source_id": 189,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0139
+    },
+    {
+      "source_id": 190,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0146
+    },
+    {
+      "source_id": 191,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.008
+    },
+    {
+      "source_id": 192,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0082
+    },
+    {
+      "source_id": 193,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0152
+    },
+    {
+      "source_id": 194,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0143
+    },
+    {
+      "source_id": 195,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.018
+    },
+    {
+      "source_id": 196,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0203
+    },
+    {
+      "source_id": 197,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0093
+    },
+    {
+      "source_id": 198,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0082
+    },
+    {
+      "source_id": 199,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0152
+    },
+    {
+      "source_id": 200,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0085
+    },
+    {
+      "source_id": 201,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0205
+    },
+    {
+      "source_id": 202,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0146
+    },
+    {
+      "source_id": 203,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0093
+    },
+    {
+      "source_id": 205,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0128
+    },
+    {
+      "source_id": 206,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0131
+    },
+    {
+      "source_id": 207,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0222
+    },
+    {
+      "source_id": 208,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 210,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.009
+    },
+    {
+      "source_id": 211,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0105
+    },
+    {
+      "source_id": 212,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0176
+    },
+    {
+      "source_id": 213,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0218
+    },
+    {
+      "source_id": 214,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0177
+    },
+    {
+      "source_id": 216,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.009
+    },
+    {
+      "source_id": 217,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.015
+    },
+    {
+      "source_id": 218,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0137
+    },
+    {
+      "source_id": 219,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0149
+    },
+    {
+      "source_id": 220,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.016
+    },
+    {
+      "source_id": 221,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0119
+    },
+    {
+      "source_id": 222,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.015
+    },
+    {
+      "source_id": 223,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0146
+    },
+    {
+      "source_id": 224,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0185
+    },
+    {
+      "source_id": 225,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0195
+    },
+    {
+      "source_id": 226,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 227,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0141
+    },
+    {
+      "source_id": 228,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 229,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0125
+    },
+    {
+      "source_id": 230,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.008
+    },
+    {
+      "source_id": 231,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0155
+    },
+    {
+      "source_id": 232,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.013
+    },
+    {
+      "source_id": 234,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 235,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0094
+    },
+    {
+      "source_id": 236,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 237,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0191
+    },
+    {
+      "source_id": 238,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0146
+    },
+    {
+      "source_id": 239,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.01
+    },
+    {
+      "source_id": 240,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 241,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0133
+    },
+    {
+      "source_id": 242,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0109
+    },
+    {
+      "source_id": 243,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0153
+    },
+    {
+      "source_id": 244,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.013
+    },
+    {
+      "source_id": 246,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0078
+    },
+    {
+      "source_id": 247,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0082
+    },
+    {
+      "source_id": 248,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0086
+    },
+    {
+      "source_id": 249,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0157
+    },
+    {
+      "source_id": 250,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0154
+    },
+    {
+      "source_id": 253,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0122
+    },
+    {
+      "source_id": 254,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.014
+    },
+    {
+      "source_id": 255,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0168
+    },
+    {
+      "source_id": 256,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0158
+    },
+    {
+      "source_id": 258,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0072
+    },
+    {
+      "source_id": 259,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0096
+    },
+    {
+      "source_id": 260,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0082
+    },
+    {
+      "source_id": 261,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0232
+    },
+    {
+      "source_id": 262,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0158
+    },
+    {
+      "source_id": 264,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0096
+    },
+    {
+      "source_id": 265,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0105
+    },
+    {
+      "source_id": 266,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0143
+    },
+    {
+      "source_id": 267,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0215
+    },
+    {
+      "source_id": 268,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0147
+    },
+    {
+      "source_id": 269,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 270,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0086
+    },
+    {
+      "source_id": 271,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0081
+    },
+    {
+      "source_id": 272,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 273,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.025
+    },
+    {
+      "source_id": 274,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0136
+    },
+    {
+      "source_id": 275,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0077
+    },
+    {
+      "source_id": 276,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0074
+    },
+    {
+      "source_id": 277,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0147
+    },
+    {
+      "source_id": 278,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0092
+    },
+    {
+      "source_id": 279,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0159
+    },
+    {
+      "source_id": 280,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0159
+    },
+    {
+      "source_id": 282,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0075
+    },
+    {
+      "source_id": 283,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0131
+    },
+    {
+      "source_id": 284,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0125
+    },
+    {
+      "source_id": 285,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0202
+    },
+    {
+      "source_id": 286,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0225
+    },
+    {
+      "source_id": 287,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0095
+    },
+    {
+      "source_id": 288,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0079
+    },
+    {
+      "source_id": 289,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0141
+    },
+    {
+      "source_id": 290,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0083
+    },
+    {
+      "source_id": 291,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0145
+    },
+    {
+      "source_id": 292,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0149
+    },
+    {
+      "source_id": 294,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0068
+    },
+    {
+      "source_id": 295,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0106
+    },
+    {
+      "source_id": 296,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0128
+    },
+    {
+      "source_id": 297,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0166
+    },
+    {
+      "source_id": 298,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0176
+    },
+    {
+      "source_id": 299,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.01
+    },
+    {
+      "source_id": 300,
+      "oracle_reward": 1,
+      "wrong_schema_reward": 0,
+      "invalid_json_reward": 0,
+      "missing_reward": 0,
+      "seconds": 0.0086
+    }
+  ],
+  "harbor_smokes": {
+    "version": "0.30.0",
+    "runs": [
+      {
+        "job": "integration",
+        "trial_count": 3,
+        "exceptions": 0,
+        "trials": [
+          {
+            "id": "cuq-source-008-digital-twin-baselines",
+            "source_id": 8,
+            "reward": 1
+          },
+          {
+            "id": "edge-offload-device-load",
+            "source_id": 12,
+            "reward": 1
+          },
+          {
+            "id": "saq-static-130-hourly",
+            "source_id": 130,
+            "reward": 1
+          }
+        ]
+      },
+      {
+        "job": "integration-update",
+        "trial_count": 1,
+        "exceptions": 0,
+        "trials": [
+          {
+            "id": "bidirectional-cpu-load",
+            "source_id": 126,
+            "reward": 1
+          }
+        ]
+      }
+    ]
+  }
+}

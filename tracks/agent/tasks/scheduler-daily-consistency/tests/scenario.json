@@ -1,0 +1,28 @@
+{
+  "baseline_rps": 300,
+  "score_utilization_weight": 0.5,
+  "score_efficiency_penalty": 2000,
+  "usd_per_utilization_percent_hour": 0.1,
+  "phases": {
+    "low": {
+      "hours": 12,
+      "load_rps": 300
+    },
+    "high": {
+      "hours": 12,
+      "load_rps": 900
+    }
+  },
+  "candidates": {
+    "aggressive": {
+      "utilization_percent": 90,
+      "baseline_efficiency": 94,
+      "efficiency_loss_per_rps": 0.02
+    },
+    "conservative": {
+      "utilization_percent": 70,
+      "baseline_efficiency": 98,
+      "efficiency_loss_per_rps": 0.04
+    }
+  }
+}

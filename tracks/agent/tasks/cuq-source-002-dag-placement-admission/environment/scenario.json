@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "ram": 10,
+    "cpu": 8,
+    "used_ram": 7,
+    "used_cpu": 4,
+    "new_ram": 3,
+    "new_cpu": 5,
+    "objective_equal_weights": false,
+    "network_has_overhead_variable": false,
+    "dependencies_must_be_ready": true
+  },
+  "proposals": {
+    "equal_objective_weights": "Require a single objective with equal weights on failures, network use and energy.",
+    "explicit_overhead_variable": "The frozen communication contract includes a separate per-dependency overhead variable.",
+    "honor_dependencies": "Enforce the workflow prerequisite that a dependency is ready when called.",
+    "check_both_resources": "Reject this placement if either aggregate resource budget is exceeded."
+  }
+}

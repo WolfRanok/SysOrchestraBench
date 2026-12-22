@@ -1,0 +1,10 @@
+{
+  "kind": "mm1_chain",
+  "load": 8,
+  "rates": [
+    12,
+    15
+  ],
+  "data": 5,
+  "bandwidth": 100
+}

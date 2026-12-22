@@ -1,0 +1,27 @@
+{
+  "candidates": {
+    "processing_first": {
+      "chain_latency_ms": 201.5,
+      "ram_c1_mb": 300,
+      "surviving_stage_fraction": 0,
+      "full_chain_survives": false
+    },
+    "distributed": {
+      "chain_latency_ms": 323.6666666666667,
+      "ram_c1_mb": 100,
+      "surviving_stage_fraction": 0.6666666666666666,
+      "full_chain_survives": false
+    }
+  },
+  "preferred": {
+    "chain_latency_ms": [
+      "processing_first"
+    ],
+    "ram_c1_mb": [
+      "distributed"
+    ],
+    "surviving_stage_fraction": [
+      "distributed"
+    ]
+  }
+}

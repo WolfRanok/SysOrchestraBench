@@ -1,0 +1,9 @@
+{
+  "arrival": 100,
+  "rates": [
+    20,
+    15,
+    25
+  ],
+  "inter_host_ms": 5
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "allocate",
+  "load": 10,
+  "rate": 2,
+  "hosts": {
+    "va": 8,
+    "vb": 8
+  }
+}

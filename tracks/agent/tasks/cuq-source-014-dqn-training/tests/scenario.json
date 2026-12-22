@@ -1,0 +1,14 @@
+{
+  "facts": {
+    "value_model": "neural_q",
+    "table_feasibility": "too_large",
+    "replay_sampling": "random_transitions",
+    "target_network": "bootstrap_targets"
+  },
+  "proposals": {
+    "approximate_q": "Use a function approximator where enumerating and updating the full state-action table is impractical.",
+    "target_exploration": "Use the target network mainly to explore simultaneous scaling actions.",
+    "reward_inference": "Use the value network mainly to eliminate reward design.",
+    "random_replay": "Randomly sample stored transitions to break the sequential correlations during training."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "arrival_rps": 50,
+  "service_rate_rps_per_core": {
+    "M1": 15,
+    "M2": 10
+  },
+  "cores": {
+    "M1": 4,
+    "M2": 6
+  },
+  "cross_host_delay_ms": 10,
+  "candidates": {
+    "colocated": {
+      "M1": "A",
+      "M2": "A"
+    },
+    "distributed": {
+      "M1": "A",
+      "M2": "B"
+    }
+  }
+}

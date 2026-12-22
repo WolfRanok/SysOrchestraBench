@@ -1,0 +1,14 @@
+{
+  "peak_workload_mips": 200,
+  "request_million_instructions": 20,
+  "candidates": {
+    "X": {
+      "capacity_mips": 250,
+      "hourly_cost_usd": 0.05
+    },
+    "Y": {
+      "capacity_mips": 500,
+      "hourly_cost_usd": 0.12
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "candidates": {
+    "v1": {
+      "latency_ms": 22,
+      "energy_mj": 220,
+      "tight_feasible_energy_mj": 220,
+      "relaxed_feasible_energy_mj": 220
+    },
+    "v2": {
+      "latency_ms": 51.333333333333336,
+      "energy_mj": 216.66666666666666,
+      "tight_feasible_energy_mj": null,
+      "relaxed_feasible_energy_mj": 216.66666666666666
+    }
+  },
+  "preferred": {
+    "tight_feasible_energy_mj": [
+      "v1"
+    ],
+    "relaxed_feasible_energy_mj": [
+      "v2"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "pooled": {
+      "mean_response_ms": 544.3391140781104,
+      "worst_capacity_loss_fraction": 1
+    },
+    "split": {
+      "mean_response_ms": 640.5506919352766,
+      "worst_capacity_loss_fraction": 0.5
+    }
+  },
+  "preferred": {
+    "mean_response_ms": [
+      "pooled"
+    ],
+    "worst_capacity_loss_fraction": [
+      "split"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "baseline_min": 5,
+  "spike_min": 13,
+  "extra_needed": 8,
+  "minimum_hour_cost": 0.31666666666666665,
+  "spike_zero_overshoot_count": 13
+}

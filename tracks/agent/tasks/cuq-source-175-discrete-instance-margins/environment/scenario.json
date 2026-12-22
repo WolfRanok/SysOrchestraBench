@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "instance_counts": "positive_integers",
+    "scaling_method": "compare_one_instance_neighbors",
+    "policy": "joint_dual_branch",
+    "constraint_signal": "lagrange_overflow_penalty",
+    "cost_probes": {
+      "2": 19,
+      "3": 16,
+      "4": 17
+    }
+  },
+  "proposals": {
+    "penalize_overflow": "Apply a Lagrange multiplier in the reward to penalize resource overflow rather than handling it only by discarding actions.",
+    "differentiate_continuous_count": "Minimize costs by differentiating a continuous instance count and directly applying that result.",
+    "check_discrete_neighbors": "Examine the costs of adding or removing one instance to locate a discrete cost minimum.",
+    "train_independent_placements": "Train independent, decoupled deployment and database policies in the two branches."
+  }
+}

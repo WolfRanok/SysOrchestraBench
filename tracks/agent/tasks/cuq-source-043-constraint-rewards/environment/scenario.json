@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "constraint_count": 9,
+    "instances": 4,
+    "terminate_on_violation": true,
+    "step_increment": 1,
+    "step_signal_role": "intermediate",
+    "final_multiplier": 100,
+    "costs": [
+      0.35,
+      0.45
+    ],
+    "retune_multiplier": false
+  },
+  "proposals": {
+    "farm_easy_constraints": "Accumulating easy +1 checks is the primary reward objective even for poor final placements.",
+    "dynamic_multiplier": "The method automatically increases the final multiplier for more complex workflows.",
+    "violation_blocks_terminal": "A failed constraint ends the episode and prevents the completed-placement bonus.",
+    "lower_cost_more_reward": "A lower completed objective cost yields a higher final reward through one minus cost."
+  }
+}

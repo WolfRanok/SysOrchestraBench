@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "coupling": "sequential_data_dependencies",
+    "existing_examples": {
+      "kubernetes": "separate_modules",
+      "docker_swarm": "separate_modules"
+    },
+    "analysis": [
+      "queue_network",
+      "explicit_constraints"
+    ],
+    "request_requirements": [
+      "latency",
+      "throughput",
+      "energy",
+      "application_qos"
+    ]
+  },
+  "proposals": {
+    "separate_platform_modules": "The study critiques the separation of routing and deployment in Kubernetes and Docker Swarm as a barrier to joint performance optimization.",
+    "varying_qos": "Account for distinct application QoS requirements rather than assuming one policy fits all factory applications.",
+    "data_dependencies": "Sequential invocations and strong data dependencies make isolated placement and routing suboptimal.",
+    "queue_and_constraints": "Use queueing networks and explicit constraints to support fine-grained joint decisions."
+  }
+}

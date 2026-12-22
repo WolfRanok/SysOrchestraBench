@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "streams": [
+      4,
+      4
+    ],
+    "mu": 8,
+    "shared_line": true,
+    "each_service_time": "unchanged"
+  },
+  "proposals": {
+    "equal_arrivals_force_equality": "Equal original arrival rates make the half-wait inequality an equality.",
+    "faster_service_per_request": "Pooling reduces the actual per-request processing duration.",
+    "pooled_wait_bound": "In the specified stable homogeneous comparison, pooled mean wait is at most half the separate mean wait.",
+    "idle_server_takes_next": "A shared waiting line lets any idle server take the next request and reduces modeled waiting."
+  }
+}

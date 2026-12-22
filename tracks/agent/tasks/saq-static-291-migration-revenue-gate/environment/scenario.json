@@ -1,0 +1,13 @@
+{
+  "kind": "migration",
+  "instances": 3,
+  "unit_costs": [
+    0.5,
+    0.6,
+    0.4
+  ],
+  "before": 7.5,
+  "after": 6,
+  "probability": 0.6,
+  "increment": 0.8
+}

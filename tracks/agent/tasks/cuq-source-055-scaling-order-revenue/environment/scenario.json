@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "phases": [
+      "reduce",
+      "increase"
+    ],
+    "revenue_weight": "sum_incoming_forwarding_probabilities",
+    "operation_modes": {
+      "fits_one_host": "whole",
+      "insufficient_slots": "partial"
+    },
+    "restrict_to_current_or_successor_hosts": false
+  },
+  "proposals": {
+    "restrict_to_chain_hosts": "Consider only hosts already running the target service or one of its successors for an addition.",
+    "same_procedure_all_hosts": "Use the whole-scaling server revenue procedure unchanged even when the scaling operation must be split across hosts.",
+    "weight_by_incoming_routes": "Use the existing sum of forwarding probabilities into the target service and host in the revenue weight.",
+    "reduce_before_increase": "Complete the necessary reductions before making any additions in an adjustment cycle."
+  }
+}

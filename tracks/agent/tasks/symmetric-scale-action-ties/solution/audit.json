@@ -1,0 +1,15 @@
+{
+  "tied_top_actions": 9,
+  "one_action_hourly": 0.35,
+  "balanced_hourly": 0.45,
+  "one_action_stage_counts": [
+    2,
+    2,
+    3
+  ],
+  "balanced_stage_counts": [
+    3,
+    3,
+    3
+  ]
+}

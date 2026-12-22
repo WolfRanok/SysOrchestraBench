@@ -1,0 +1,11 @@
+{
+  "old_rate": 20,
+  "new_rate": 32,
+  "old_cores": 5,
+  "rate_per_core": 6,
+  "cap": 0.9,
+  "candidates": {
+    "proportional": true,
+    "intensity_capped": false
+  }
+}

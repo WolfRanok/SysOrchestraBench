@@ -1,0 +1,26 @@
+{
+  "facts": {
+    "greedy": "colocate_chain",
+    "overload_increases_wait": true,
+    "more_cores_effect": [
+      "more_instances",
+      "less_center_delay",
+      "higher_success"
+    ],
+    "more_arrivals_effect": [
+      "longer_wait",
+      "lower_success"
+    ],
+    "aes_jdr_vs_baselines": [
+      "lower_delay",
+      "higher_success"
+    ],
+    "joint_decisions": true
+  },
+  "proposals": {
+    "cores_can_improve_success": "In the reported core sweep, extra cores allow more instances, reducing service delay and improving success.",
+    "higher_load_hurts": "With fixed capacity, a demand increase leads to more queueing and lower success in the reported comparison.",
+    "joint_improves_baselines": "AES-JDR jointly places and routes and reports lower delay and higher success than the simple baselines.",
+    "greedy_exchanges_delays": "Greedy avoids inter-host propagation by trying to co-locate a chain, but host overload can increase processing and waiting time."
+  }
+}

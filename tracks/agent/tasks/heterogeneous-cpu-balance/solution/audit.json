@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "consolidated": {
+      "peak_utilization": 0.9,
+      "cpu_variance": 0.2025
+    },
+    "distributed": {
+      "peak_utilization": 0.5333333333333333,
+      "cpu_variance": 0.0002777777777777778
+    }
+  },
+  "preferred": {
+    "peak_utilization": [
+      "distributed"
+    ],
+    "cpu_variance": [
+      "distributed"
+    ]
+  }
+}

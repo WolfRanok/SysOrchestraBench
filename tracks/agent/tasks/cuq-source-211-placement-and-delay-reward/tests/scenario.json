@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "actor": "lstm",
+    "critic": "lstm",
+    "n": 4,
+    "earlier_successes": 2,
+    "completed_chain_required_for_delay_bonus": true,
+    "previous": 23,
+    "record": 15,
+    "current": 21
+  },
+  "proposals": {
+    "recurrent_actor_and_critic": "Both networks use LSTM memory to use past states and actions.",
+    "local_improvement_rewards": "A strictly improved delay relative to the previous episode earns positive terminal reward even while remaining above the global record.",
+    "positive_feedback_only_at_end": "Even two successful intermediate placements earn no positive reward before the chain is complete.",
+    "two_stage_feedback": "Use incremental rewards for valid placements and the end-to-end reward once the chain is complete."
+  }
+}

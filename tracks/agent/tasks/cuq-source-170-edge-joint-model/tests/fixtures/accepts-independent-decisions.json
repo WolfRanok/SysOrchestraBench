@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "one_instance_per_core",
+    "coupled_routes",
+    "avoid_overprovisioning",
+    "independent_decisions"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "replica_count": 12,
+  "per_replica": {
+    "cpu": 0.25,
+    "ram_gb": 0.5
+  },
+  "clusters": {
+    "cloud": {
+      "cpu": 8,
+      "ram_gb": 32,
+      "cost": 16
+    },
+    "e1": {
+      "cpu": 1,
+      "ram_gb": 2,
+      "cost": 1
+    },
+    "e2": {
+      "cpu": 1,
+      "ram_gb": 2,
+      "cost": 1
+    },
+    "e3": {
+      "cpu": 1,
+      "ram_gb": 2,
+      "cost": 1
+    },
+    "e4": {
+      "cpu": 1,
+      "ram_gb": 2,
+      "cost": 1
+    }
+  },
+  "candidates": {
+    "cloud": {
+      "cloud": 12
+    },
+    "edge": {
+      "e1": 3,
+      "e2": 3,
+      "e3": 3,
+      "e4": 3
+    }
+  }
+}

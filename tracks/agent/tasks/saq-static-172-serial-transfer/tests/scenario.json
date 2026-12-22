@@ -1,0 +1,13 @@
+{
+  "kind": "serial",
+  "rates": [
+    50,
+    40
+  ],
+  "data": 250,
+  "bandwidth": 500,
+  "plans": {
+    "a": true,
+    "b": false
+  }
+}

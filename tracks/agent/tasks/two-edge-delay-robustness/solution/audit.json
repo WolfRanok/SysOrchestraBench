@@ -1,0 +1,23 @@
+{
+  "candidates": {
+    "colocated": {
+      "response_ms": 285.7142857142857,
+      "min_utilization": 0.5333333333333333,
+      "max_utilization": 0.5333333333333333
+    },
+    "distributed": {
+      "response_ms": 4642.857142857143,
+      "min_utilization": 0.5333333333333333,
+      "max_utilization": 0.8
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "colocated"
+    ],
+    "min_utilization": [
+      "colocated",
+      "distributed"
+    ]
+  }
+}

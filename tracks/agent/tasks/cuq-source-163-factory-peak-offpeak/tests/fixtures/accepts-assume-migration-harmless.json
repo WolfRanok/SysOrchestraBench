@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "marginal_cores",
+    "load_and_aggregation",
+    "routing_complexity_cores",
+    "assume_migration_harmless"
+  ]
+}

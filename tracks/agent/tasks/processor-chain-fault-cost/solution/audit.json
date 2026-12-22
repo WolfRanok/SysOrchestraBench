@@ -1,0 +1,31 @@
+{
+  "candidates": {
+    "colocated": {
+      "response_ms": 749.5912361020274,
+      "hourly_cost": 0.135,
+      "max_failed_stages": 2,
+      "meets_sla": false
+    },
+    "dedicated": {
+      "response_ms": 764.5912361020274,
+      "hourly_cost": 0.195,
+      "max_failed_stages": 1,
+      "meets_sla": false
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "colocated"
+    ],
+    "hourly_cost": [
+      "colocated"
+    ],
+    "max_failed_stages": [
+      "dedicated"
+    ],
+    "meets_sla": [
+      "colocated",
+      "dedicated"
+    ]
+  }
+}

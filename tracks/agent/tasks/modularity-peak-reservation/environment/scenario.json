@@ -1,0 +1,17 @@
+{
+  "m": 100,
+  "inside": 15,
+  "total": 25,
+  "degree": 20,
+  "to_group": 10,
+  "placement": {
+    "merge": [
+      3,
+      1
+    ],
+    "separate": [
+      2,
+      2
+    ]
+  }
+}

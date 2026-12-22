@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "distributed": {
+      "minimum_cores": 5,
+      "hourly_cost": 20,
+      "max_failed_stages": 1
+    },
+    "colocated": {
+      "minimum_cores": 5,
+      "hourly_cost": 15,
+      "max_failed_stages": 2
+    }
+  },
+  "preferred": {
+    "minimum_cores": [
+      "colocated",
+      "distributed"
+    ],
+    "hourly_cost": [
+      "colocated"
+    ],
+    "max_failed_stages": [
+      "distributed"
+    ]
+  }
+}

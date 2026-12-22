@@ -1,0 +1,26 @@
+{
+  "facts": {
+    "edge_slots": 2,
+    "app_order": [
+      "a",
+      "a",
+      "b",
+      "b"
+    ],
+    "service_order": [
+      "a",
+      "b",
+      "a",
+      "b"
+    ],
+    "edge_latency": 4,
+    "remote_latency": 15,
+    "identical_host_capacities": false
+  },
+  "proposals": {
+    "identical_hosts": "The service policy gives every service of each app identical host capacities and link latencies.",
+    "interleave_apps": "Round-robin service placement interleaves applications to make their latency profiles more uniform.",
+    "app_order_guarantees_balance": "Finishing one app before the next inherently improves load sharing through co-location.",
+    "later_app_disadvantage": "App-at-a-time placement can let the first app take all near-edge slots and disadvantage the later app."
+  }
+}

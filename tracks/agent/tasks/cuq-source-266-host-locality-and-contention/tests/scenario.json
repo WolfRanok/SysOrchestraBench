@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "local_hop_ms": 0,
+    "remote_hop_ms": 9,
+    "processing_ms_before": 8,
+    "processing_ms_extra_instance": 8,
+    "low_load_wait_ms": 2,
+    "combined_load_wait_ms": 11,
+    "placement_limits_routes": true,
+    "routing_changes_workload": true
+  },
+  "proposals": {
+    "placement_routing_coupled": "Placement limits possible routes; routes set per-instance arrival loads and affect latency.",
+    "replicas_speed_each_execution": "Creating more equivalent replicas makes every individual execution faster.",
+    "merged_flows_raise_wait": "Routing multiple flows to scarce service instances can increase waiting through contention.",
+    "locality_reduces_transfer": "Co-locating services with frequent calls can eliminate the network term for the colocated hop."
+  }
+}

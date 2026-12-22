@@ -1,0 +1,13 @@
+{
+  "arrival_rps": 18,
+  "rate_per_container": 2,
+  "candidates": {
+    "pooled": [
+      12
+    ],
+    "split": [
+      6,
+      6
+    ]
+  }
+}

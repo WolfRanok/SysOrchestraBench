@@ -1,0 +1,16 @@
+{
+  "kind": "unstable",
+  "load": 90,
+  "rate": 20,
+  "link_ms": 10,
+  "distributed": [
+    [
+      3,
+      60
+    ],
+    [
+      2,
+      30
+    ]
+  ]
+}

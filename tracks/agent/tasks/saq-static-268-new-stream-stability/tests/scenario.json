@@ -1,0 +1,9 @@
+{
+  "kind": "status",
+  "units": 5,
+  "rate": 4,
+  "arrivals": {
+    "current": 15,
+    "added_stream": 21
+  }
+}

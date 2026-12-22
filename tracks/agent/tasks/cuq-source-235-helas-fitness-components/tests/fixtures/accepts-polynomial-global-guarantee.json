@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "cores_restore_stability",
+    "delay_reduction_raises_fitness",
+    "separate_waiting_and_service",
+    "polynomial_global_guarantee"
+  ]
+}

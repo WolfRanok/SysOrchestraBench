@@ -1,0 +1,5 @@
+{
+  "kind": "slo",
+  "limit": 200,
+  "latency": 230
+}

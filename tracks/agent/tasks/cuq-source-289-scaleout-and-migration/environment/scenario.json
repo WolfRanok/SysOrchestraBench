@@ -1,0 +1,27 @@
+{
+  "facts": {
+    "want": 5,
+    "free": 2,
+    "before_delay": 12,
+    "partial_delay": 8,
+    "operating_cost": 2,
+    "route_share": 0.5,
+    "migration_revenue": 0,
+    "migration_cost_terms": [
+      "latency",
+      "operating",
+      "replication",
+      "delivery",
+      "creation"
+    ],
+    "fallback": "partial_then_reassess",
+    "compare_partial_to_migration": true,
+    "first_action": "evaluate_migration_and_partial"
+  },
+  "proposals": {
+    "evaluate_migration_net_cost": "Evaluate an independent module migration including changed latency, operating charges, replication, delivery and creation.",
+    "partial_revenue_uses_free_cores": "Use residual cores when recomputing partial-addition revenue and compare that score with migration.",
+    "fragment_then_seek_dependents": "Immediately add all available replicas then favor hosts that contain dependent services before comparing migration.",
+    "partial_when_migration_unprofitable": "If migration is unavailable or unprofitable, add only what fits and reevaluate response delay."
+  }
+}

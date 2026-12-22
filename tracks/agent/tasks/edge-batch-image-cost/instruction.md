@@ -1,0 +1,5 @@
+# Edge batch image cost
+
+Read `/app/scenario.json`. Each candidate gives one host per job. Return [weighted cost, deadline satisfaction fraction, mean compute time in seconds]. Node rows contain GHz, Gbps, compute watts, network watts, and cached image. Job rows contain MB, gigacycles, image, and deadline seconds. Use a fixed cache snapshot and each task's own download on a miss. Convert Gbps to 125 MB/s per Gbps. If U jobs share a node, upload time is input size times U divided by bandwidth, download time is image size divided by bandwidth on a miss, and compute time is cycles times U divided by frequency. Cost adds latency times its weight, upload energy (power times upload time divided by U), and compute energy (power times cycles divided by frequency).
+
+Write `/app/output/audit.json` as a JSON object with exactly the keys named in the task, or the candidate names in the scenario when returning one row per policy. Use JSON booleans and null for the indicated fields. Keep at least six decimal places when rounding.

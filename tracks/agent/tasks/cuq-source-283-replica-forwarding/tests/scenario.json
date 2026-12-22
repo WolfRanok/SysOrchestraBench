@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "origin": "A",
+    "next_service": "m2",
+    "reachable_m2_replicas": {
+      "B": 5,
+      "C": 15
+    },
+    "stage": "routing_only"
+  },
+  "proposals": {
+    "b_gets_one_quarter": "Send a fraction of 0.25 of the traffic for m2 from A to B.",
+    "rerouter_scales_instances": "Adjust B's and C's replica counts as the main function of RRS to keep the probabilities static.",
+    "c_gets_three_quarters": "Send a fraction of 0.75 of the traffic for m2 from A to C.",
+    "b_gains_on_c_scale_in": "If C loses replicas but stays eligible and B's count does not change, B's forwarding probability goes up."
+  }
+}

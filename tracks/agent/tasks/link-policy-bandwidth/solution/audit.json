@@ -1,0 +1,23 @@
+{
+  "candidates": {
+    "latency_first": {
+      "node": "v2",
+      "delay_ms": 1,
+      "feasible": true
+    },
+    "bandwidth_first": {
+      "node": "v3",
+      "delay_ms": 5,
+      "feasible": true
+    }
+  },
+  "preferred": {
+    "delay_ms": [
+      "latency_first"
+    ],
+    "feasible": [
+      "bandwidth_first",
+      "latency_first"
+    ]
+  }
+}

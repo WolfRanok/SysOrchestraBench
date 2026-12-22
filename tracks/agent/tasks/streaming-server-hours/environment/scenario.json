@@ -1,0 +1,29 @@
+{
+  "hours": {
+    "low": 16,
+    "peak": 8
+  },
+  "base_throughput_rps_per_server": 20,
+  "candidates": {
+    "static": {
+      "servers": {
+        "low": 50,
+        "peak": 50
+      },
+      "efficiency": {
+        "low": 0.9,
+        "peak": 0.9
+      }
+    },
+    "adaptive": {
+      "servers": {
+        "low": 10,
+        "peak": 55
+      },
+      "efficiency": {
+        "low": 0.92,
+        "peak": 0.78
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "arrival": 5,
+  "service": 6,
+  "payload_mb_each_way": 0.1,
+  "bandwidth_mbps": 10,
+  "prop_ms": 15,
+  "candidates": {
+    "dense": [
+      {
+        "cores": 2,
+        "hourly": 0.06
+      }
+    ],
+    "split": [
+      {
+        "cores": 1,
+        "hourly": 0.03
+      },
+      {
+        "cores": 1,
+        "hourly": 0.03
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "facts": {
+    "queue_model": "m/m/1",
+    "network_delay_source": "link_model",
+    "selection_scope": "prefix",
+    "revisit_prior_steps": false,
+    "feasibility_probe": {
+      "arrival_rps": 12,
+      "servers": [
+        {
+          "service_rps": 10,
+          "cpu_memory_ok": true
+        },
+        {
+          "service_rps": 12,
+          "cpu_memory_ok": true
+        }
+      ]
+    },
+    "next_stage_probe": {
+      "same_host_prefix_ms": 60,
+      "other_host_prefix_ms": 48,
+      "other_host_resources_ok": true
+    }
+  },
+  "proposals": {
+    "queue_models_link": "Use the M/M/1 model principally to compute transmission time between hosts.",
+    "reject_no_stable_host": "Reject the chain if no available host can serve the current stage at a rate strictly above its arrival rate.",
+    "local_commit": "A prefix-only commit with no backtracking can miss the best complete-chain deployment.",
+    "force_colocation": "A nearly saturated queue forces the next service to be co-located whenever the current host has enough residual resources."
+  }
+}

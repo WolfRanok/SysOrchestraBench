@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "evaluate_migration_net_cost",
+    "partial_when_migration_unprofitable",
+    "partial_revenue_uses_free_cores",
+    "fragment_then_seek_dependents"
+  ]
+}

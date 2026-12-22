@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "distributed": {
+      "response_ms": 220,
+      "peak_cpu": 0.6,
+      "max_failed_stages": 1
+    },
+    "colocated": {
+      "response_ms": 128,
+      "peak_cpu": 0.75,
+      "max_failed_stages": 3
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "colocated"
+    ],
+    "peak_cpu": [
+      "distributed"
+    ],
+    "max_failed_stages": [
+      "distributed"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "payload_bytes": 200000,
+  "links": {
+    "F1": [
+      8,
+      50000
+    ],
+    "F2": [
+      5,
+      20000
+    ],
+    "F3": [
+      10,
+      100000
+    ]
+  },
+  "candidates": {
+    "propagation_only": false,
+    "full_latency": true
+  }
+}

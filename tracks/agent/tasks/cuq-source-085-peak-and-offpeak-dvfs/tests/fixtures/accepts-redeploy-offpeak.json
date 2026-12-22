@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "strict_stability_both_phases",
+    "reuse_layout",
+    "redeploy_offpeak"
+  ]
+}

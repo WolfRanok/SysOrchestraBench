@@ -1,0 +1,17 @@
+{
+  "processing_ms": [
+    20,
+    35
+  ],
+  "hop_ms": 15,
+  "candidates": {
+    "colocated": [
+      "A",
+      "A"
+    ],
+    "distributed": [
+      "A",
+      "B"
+    ]
+  }
+}

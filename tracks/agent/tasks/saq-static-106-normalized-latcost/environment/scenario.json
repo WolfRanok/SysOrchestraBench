@@ -1,0 +1,18 @@
+{
+  "kind": "latcost",
+  "replicas": 10,
+  "normalizers": [
+    1000,
+    16
+  ],
+  "nodes": {
+    "cloud": [
+      350,
+      16
+    ],
+    "fog": [
+      120,
+      4
+    ]
+  }
+}

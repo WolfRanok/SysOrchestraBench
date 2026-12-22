@@ -1,0 +1,15 @@
+{
+  "arrival": 7,
+  "rate": 10,
+  "hop_ms": 25,
+  "candidates": {
+    "colocated": [
+      "v1",
+      "v1"
+    ],
+    "distributed": [
+      "v1",
+      "v2"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "solver_scope": "joint",
+    "unit": "one_instance_per_core",
+    "placement_changes_route_candidates": true,
+    "routing_changes_communication_cost": true,
+    "baseline_motivation": [
+      "slo_overprovisioning",
+      "energy_waste"
+    ]
+  },
+  "proposals": {
+    "one_instance_per_core": "Per-server core count bounds the instance count because each instance uses one core.",
+    "avoid_overprovisioning": "The design addresses excess resources and energy spent by overprovisioning to meet SLOs.",
+    "independent_decisions": "Optimize placement and request routing as independent problems in the model.",
+    "coupled_routes": "Placements constrain reachable instances; expected routes inform placements through their communication cost."
+  }
+}

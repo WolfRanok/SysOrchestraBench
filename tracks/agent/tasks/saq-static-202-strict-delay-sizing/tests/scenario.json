@@ -1,0 +1,10 @@
+{
+  "kind": "delay_size",
+  "load": 20,
+  "seconds": 0.25,
+  "beta": 2,
+  "rates": {
+    "a": 15,
+    "b": 12
+  }
+}

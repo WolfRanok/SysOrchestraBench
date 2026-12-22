@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "observation_equivalence": "unspecified",
+    "terminal_only_protagonist_reward": "unspecified",
+    "perturbation_box": true,
+    "strict_boundary_and_zero_sum": "unspecified",
+    "phases": [
+      "fixed_adversary_train_protagonist",
+      "freeze_protagonist_train_adversary"
+    ],
+    "repeat": "until_convergence"
+  },
+  "proposals": {
+    "strict_zero_sum_contract": "Confirm integer region perturbations with a strict open bound and an adversary reward exactly equal to the negative slot total.",
+    "alternate_training": "Alternate training against the other frozen policy until convergence.",
+    "identical_observations": "Confirm that both agents have identical observations at the slot boundary.",
+    "only_terminal_protagonist_reward": "Confirm that the protagonist receives its reward only after all time slots."
+  }
+}

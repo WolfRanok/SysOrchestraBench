@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "independent_deploy": true,
+    "scaling": [
+      "horizontal",
+      "vertical"
+    ],
+    "resource_management": "complex_communication_and_concurrency",
+    "request_execution": "call_graph",
+    "results": {
+      "avg_latency": "lower",
+      "success_rate": "higher",
+      "strong_conditions": [
+        "higher_arrivals",
+        "larger_graphs"
+      ]
+    }
+  },
+  "proposals": {
+    "reported_helas_benefit": "The evaluation reports lower mean latency and higher success for HELAS, particularly at higher arrivals and larger graphs.",
+    "simplifies_resource_operations": "Breaking up the monolith inherently simplifies resource management and deployment oversight.",
+    "single_service_per_request": "Process typical application requests through one monolithic service.",
+    "individual_scaling": "Individual services can be deployed independently and scaled horizontally or vertically for application performance."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "dependencies": "strong_data",
+    "solver_scope": "joint",
+    "request_completion": "all_chain_services",
+    "placement_unit": "cpu_core",
+    "node_core_budget": "finite",
+    "singular_priority_bottleneck": false
+  },
+  "proposals": {
+    "complete_after_chain": "A request is complete only after all sequential service stages have run.",
+    "priorities_outrank_dependencies": "Treat varying application priorities as the sole dominant difficulty, above dependencies or workload changes.",
+    "data_couples_plan": "Strong service data dependencies mean service placement and routing must be considered together for system performance.",
+    "core_granularity": "Allocate in single-core units against finite host core budgets."
+  }
+}

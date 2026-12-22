@@ -1,0 +1,26 @@
+{
+  "facts": {
+    "processors": {
+      "p1": {
+        "m1": 4,
+        "m2": 4
+      },
+      "p2": {
+        "m3": 8
+      }
+    },
+    "dependencies": [
+      [
+        "m2",
+        "m3"
+      ]
+    ],
+    "communication_delay_positive": true
+  },
+  "proposals": {
+    "include_same_type_saving": "For the m2/m3 merge use indicator 1 because the processor totals differ.",
+    "ignore_same_type_saving": "For the m2/m3 merge use indicator 0 because the processor totals match.",
+    "normalize_by_eight": "The same-type m1 merge on p1 can be scored by normalizing its queue-delay improvement by eight instances.",
+    "minimum_is_eight": "For the m2/m3 merge multiply the delay sum in the numerator by eight."
+  }
+}

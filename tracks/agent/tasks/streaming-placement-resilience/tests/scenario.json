@@ -1,0 +1,18 @@
+{
+  "arrival": 10,
+  "rates": [
+    15,
+    12
+  ],
+  "hop_ms": 25,
+  "placements": {
+    "colocated": [
+      "Z1",
+      "Z1"
+    ],
+    "distributed": [
+      "Z1",
+      "Z2"
+    ]
+  }
+}

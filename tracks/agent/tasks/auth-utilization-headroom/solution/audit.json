@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "minimal": {
+      "cores": 5,
+      "utilization": 0.8
+    },
+    "symmetric": {
+      "cores": 8,
+      "utilization": 0.5
+    }
+  },
+  "preferred": {
+    "cores": [
+      "minimal"
+    ],
+    "utilization": [
+      "symmetric"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "candidates": {
+    "partial": {
+      "overhead": 1
+    },
+    "full": {
+      "overhead": 0
+    }
+  },
+  "preferred": {
+    "overhead": [
+      "full"
+    ]
+  }
+}

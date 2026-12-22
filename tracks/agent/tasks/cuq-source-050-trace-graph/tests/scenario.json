@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "edge_origin": "distributed_tracing",
+    "edge_order": [
+      "caller",
+      "callee"
+    ],
+    "feature_order": [
+      "cpu",
+      "gpu"
+    ],
+    "feature_scope": "all_microservices",
+    "node_scope": "application_microservices"
+  },
+  "proposals": {
+    "include_infrastructure": "Add every diagrammed helper component to the graph and reserve feature positions for it.",
+    "trace_edges": "Derive an ordered caller-to-callee edge for each distinct invocation relationship captured in traces.",
+    "static_topology": "Construct the edge set from code and manifests before observing the workload.",
+    "complete_vector": "For each timestamp, concatenate CPU and GPU readings for every modeled microservice."
+  }
+}

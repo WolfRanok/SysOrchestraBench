@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "proportional": {
+      "added_cores": 3,
+      "utilization": 0.6666666666666666,
+      "total_cores": 8
+    },
+    "intensity_capped": {
+      "added_cores": 1,
+      "utilization": 0.8888888888888888,
+      "total_cores": 6
+    }
+  },
+  "preferred": {
+    "added_cores": [
+      "intensity_capped"
+    ],
+    "utilization": [
+      "proportional"
+    ],
+    "total_cores": [
+      "intensity_capped"
+    ]
+  }
+}

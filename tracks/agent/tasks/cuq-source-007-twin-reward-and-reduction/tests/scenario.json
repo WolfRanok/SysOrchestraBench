@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "reward_inputs": [
+      "predicted_next_resources"
+    ],
+    "model_role": "reward_shaping",
+    "gap_assumptions": [],
+    "actor_objective": "maximize_critic_value"
+  },
+  "proposals": {
+    "reduction_requires_two_assumptions": "The supplied GAP reduction documents both full connectivity and omission of transmission costs.",
+    "actor_minimizes_td": "Train the actor by directly minimizing the critic's temporal difference error.",
+    "forecast_shapes_reward": "Compute immediate reward using the twin's predicted future resource state.",
+    "synthetic_replay_primary": "Primarily generate synthetic replay samples using the transition predictor."
+  }
+}

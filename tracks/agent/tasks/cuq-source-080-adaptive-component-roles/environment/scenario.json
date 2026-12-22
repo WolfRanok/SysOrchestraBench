@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "solver_invoker": "adaptive_engine",
+    "redeploy_inputs": [
+      "current_assignments",
+      "proposed_assignments"
+    ],
+    "application_manager": "lifecycle",
+    "failed_host_telemetry": "stale",
+    "optimality_after_outage": "unspecified"
+  },
+  "proposals": {
+    "compare_current_and_proposed": "The engine needs current instance locations to compare candidate redeployment costs.",
+    "manager_simulates_latency": "The Application Manager owns predictive latency simulation before redeployment.",
+    "failure_guarantees_suboptimality": "One stale host feed guarantees every subsequent placement decision is suboptimal until restoration.",
+    "monitor_invokes_solver": "The Resource Monitor invokes the Solver directly using its preferred hosts."
+  }
+}

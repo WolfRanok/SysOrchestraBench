@@ -1,0 +1,8 @@
+{
+  "kind": "status",
+  "units": 3,
+  "rate": 8,
+  "arrivals": {
+    "current": 25
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "scaling": "adapt_counts_to_delay_and_arrivals",
+    "rl_decisions": [
+      "deployment",
+      "routing"
+    ],
+    "feedback": "stepwise",
+    "delay_parts": [
+      "wait",
+      "compute",
+      "transmission"
+    ]
+  },
+  "proposals": {
+    "shape_sequential_feedback": "Use intermediate reward feedback to mitigate sparse rewards from a sequence whose full quality is known at completion.",
+    "freeze_physical_plan_first": "The first stage fixes physical layouts so RSPPO only optimizes routing.",
+    "fixed_count_before_learning": "The heuristic fixes the same optimal replica count for all services and removes dynamic scaling.",
+    "model_three_delay_parts": "Model waiting, processing and transmission separately to provide detailed latency estimates to the optimization."
+  }
+}

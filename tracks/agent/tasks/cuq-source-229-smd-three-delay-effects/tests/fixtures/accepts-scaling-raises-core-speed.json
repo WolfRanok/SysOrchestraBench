@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "even_on_symmetry",
+    "dependency_merge_removes_link",
+    "shared_pool_supports_same_type_merge",
+    "scaling_raises_core_speed"
+  ]
+}

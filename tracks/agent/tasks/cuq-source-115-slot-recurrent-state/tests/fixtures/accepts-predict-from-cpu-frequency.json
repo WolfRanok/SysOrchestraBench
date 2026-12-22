@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "condition_on_slot_history",
+    "reset_at_slot_boundary",
+    "separate_fast_features",
+    "predict_from_cpu_frequency"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "arrival": 10,
+  "rate_per_core": 2,
+  "max_cores_per_host": 5,
+  "price_per_core": 0.06,
+  "candidates": {
+    "single": [
+      1
+    ],
+    "dual": [
+      0.5,
+      0.5
+    ]
+  }
+}

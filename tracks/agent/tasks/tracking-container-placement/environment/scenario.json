@@ -1,0 +1,23 @@
+{
+  "arrival": 10,
+  "instances": [
+    2,
+    1
+  ],
+  "service_rates": [
+    6,
+    12
+  ],
+  "capacity": 3,
+  "hop_ms": 20,
+  "candidates": {
+    "colocated": [
+      "A",
+      "A"
+    ],
+    "distributed": [
+      "A",
+      "B"
+    ]
+  }
+}

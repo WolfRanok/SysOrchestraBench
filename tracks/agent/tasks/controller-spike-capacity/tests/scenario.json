@@ -1,0 +1,7 @@
+{
+  "baseline": 100,
+  "spike": 250,
+  "rate": 20,
+  "spike_minutes": 10,
+  "hourly": 0.05
+}

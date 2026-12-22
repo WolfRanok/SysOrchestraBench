@@ -1,0 +1,19 @@
+{
+  "kind": "fixed_chain",
+  "processing": [
+    100,
+    150,
+    120
+  ],
+  "route": [
+    "a",
+    "b",
+    "c"
+  ],
+  "link": {
+    "a-b": 80,
+    "b-c": 90,
+    "a-c": 120
+  },
+  "limit": 500
+}

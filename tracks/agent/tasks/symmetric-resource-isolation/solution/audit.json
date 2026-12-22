@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "merged": {
+      "response_ms": 41.02564102564102,
+      "isolated": false
+    },
+    "separated": {
+      "response_ms": 51.02564102564102,
+      "isolated": true
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "merged"
+    ],
+    "isolated": [
+      "separated"
+    ]
+  }
+}

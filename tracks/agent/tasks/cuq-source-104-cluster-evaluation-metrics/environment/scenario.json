@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "cost": {
+      "karmada_greedy": 12.25,
+      "cost_aware_rl": 2.5
+    },
+    "gini": {
+      "latency_greedy": 0.26,
+      "best_inequality_rl": 0.46
+    },
+    "ds_ppo_inequality_reject_percent": 0.002
+  },
+  "proposals": {
+    "lowest_reject_wins_equality": "The tiny DS-PPO rejection rate establishes that it also won on equality.",
+    "karmada_cost_disadvantage": "For the observed cost objective, prefer the specialized RL result to Karmada-Greedy's high deployment cost.",
+    "rl_dominates_every_metric": "The evaluation establishes across-metric dominance of RL over the heuristics.",
+    "heuristic_best_equality": "Latency-Greedy reports a better equality result than even the best inequality-focused RL result."
+  }
+}

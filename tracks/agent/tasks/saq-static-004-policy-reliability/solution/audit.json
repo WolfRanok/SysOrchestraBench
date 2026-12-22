@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "a": {
+      "failure_pct": 4,
+      "payload_gbit": 25
+    },
+    "b": {
+      "failure_pct": 1.5,
+      "payload_gbit": 22
+    }
+  },
+  "selected": "b"
+}

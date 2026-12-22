@@ -1,0 +1,17 @@
+{
+  "arrival": [
+    500,
+    100
+  ],
+  "hours": [
+    4,
+    20
+  ],
+  "rate": 50,
+  "max_load": 0.8,
+  "hourly": 0.1,
+  "candidates": {
+    "static": true,
+    "adaptive": false
+  }
+}

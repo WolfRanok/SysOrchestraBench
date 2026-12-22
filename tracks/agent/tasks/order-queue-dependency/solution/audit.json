@@ -1,0 +1,22 @@
+{
+  "candidates": {
+    "colocated": {
+      "response_ms": 666.6666666666666,
+      "max_failed_stages": 2,
+      "chain_survives_any_host_loss": false
+    },
+    "distributed": {
+      "response_ms": 691.6666666666666,
+      "max_failed_stages": 1,
+      "chain_survives_any_host_loss": false
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "colocated"
+    ],
+    "max_failed_stages": [
+      "distributed"
+    ]
+  }
+}

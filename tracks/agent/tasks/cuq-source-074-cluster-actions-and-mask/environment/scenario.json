@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "cluster_counts": [
+      4,
+      128
+    ],
+    "extra_actions": [
+      "spread",
+      "reject"
+    ],
+    "capacity_mask": "deploy_all",
+    "positive_reward_requires_latency_pass": true,
+    "over_limit_reward": "unspecified",
+    "cost_formula": "unspecified"
+  },
+  "proposals": {
+    "mask_spread_by_total": "The specified action mask removes Spread whenever aggregate resources are inadequate.",
+    "linear_action_count": "Four clusters yield six actions, and 128 clusters yield 130 actions.",
+    "normalized_price_ratio": "The cost-aware reward is explicitly a selected-price to maximum-price ratio.",
+    "exact_minus_one": "The contract establishes a reward of exactly −1 for a resource-feasible cluster that violates the latency bound."
+  }
+}

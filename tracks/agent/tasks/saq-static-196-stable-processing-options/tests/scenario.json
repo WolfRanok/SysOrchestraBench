@@ -1,0 +1,10 @@
+{
+  "kind": "option_queue",
+  "load": 150,
+  "rate": 30,
+  "max_cores": 8,
+  "plans": {
+    "a": 6,
+    "b": 7
+  }
+}

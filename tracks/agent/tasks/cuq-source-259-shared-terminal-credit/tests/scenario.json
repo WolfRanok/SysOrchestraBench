@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "sharing": "same_terminal_signal",
+    "baseline": "immediate_cost",
+    "new_cost": 4,
+    "best_cost": 5,
+    "previous_record_reward": 20,
+    "bonus": 10,
+    "updates_record": true,
+    "early_high_transfer": true
+  },
+  "proposals": {
+    "new_record_changes_bonus": "A new valid minimum earns the record reward plus ten and updates the records.",
+    "early_cost_does_not_block_credit": "An early costly hop can still receive the good final reward when the episode reaches a better solution.",
+    "equal_credit_signal": "Every action in a completed episode receives the same terminal reward signal.",
+    "immediate_baseline_can_vary": "In the stated immediate-reward baseline, trajectories that share a final state can receive different intermediate signals."
+  }
+}

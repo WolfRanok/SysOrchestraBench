@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "latency_focused": {
+      "prob_s1": 0.65,
+      "prob_s2": 0.35
+    },
+    "resource_aware": {
+      "prob_s1": 0.35,
+      "prob_s2": 0.65
+    }
+  },
+  "preferred": {
+    "prob_s1": [
+      "latency_focused"
+    ],
+    "prob_s2": [
+      "resource_aware"
+    ]
+  }
+}

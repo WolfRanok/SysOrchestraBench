@@ -1,0 +1,27 @@
+{
+  "kind": "signed",
+  "rates": [
+    20,
+    25
+  ],
+  "payload": 100,
+  "bandwidth": 1000,
+  "idle": 75,
+  "busy_increment": 150,
+  "cores": 8,
+  "weights": [
+    0.6,
+    0.4
+  ],
+  "sigma": 0.01,
+  "plans": {
+    "a": [
+      1,
+      1
+    ],
+    "b": [
+      2,
+      0
+    ]
+  }
+}

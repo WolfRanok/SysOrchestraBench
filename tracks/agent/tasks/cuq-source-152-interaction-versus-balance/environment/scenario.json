@@ -1,0 +1,29 @@
+{
+  "facts": {
+    "ia_load": [
+      8,
+      2
+    ],
+    "balanced_load": [
+      5,
+      5
+    ],
+    "benchmark_cpu": [
+      50,
+      85
+    ],
+    "benchmark_processing_ms": [
+      6,
+      10
+    ],
+    "proportional_law": "unspecified",
+    "default_faster_than_ia": "not_established",
+    "rsdql_basis": "joint_objective"
+  },
+  "proposals": {
+    "ia_has_more_variance": "The concentrated IA probe has greater resource load variance than the equalized placement.",
+    "all_services_inverse_law": "The source establishes an inverse-proportional execution performance law for every service.",
+    "predictor_explains_advantage": "RSDQL's advantage is a neural predictor of data transmission times.",
+    "default_always_lower_latency": "The default scheduler generally guarantees better mean response than interaction-aware placement."
+  }
+}

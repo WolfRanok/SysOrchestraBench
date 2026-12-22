@@ -1,0 +1,17 @@
+{
+  "kind": "timed",
+  "data": 900,
+  "work": 2400,
+  "nodes": {
+    "n1": {
+      "bandwidth": 300,
+      "speed": 1200,
+      "wait": 1.5
+    },
+    "n2": {
+      "bandwidth": 450,
+      "speed": 800,
+      "wait": 0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "entry_host": "entry",
+  "arrival": 100,
+  "hop_ms": 10,
+  "chains": [
+    {
+      "share": 0.6,
+      "path": [
+        "M0",
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "share": 0.4,
+      "path": [
+        "M0",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "cores": {
+    "M1": 4,
+    "M2": 2,
+    "M3": 7
+  },
+  "candidates": {
+    "colocated": {
+      "M1": "A",
+      "M2": "B",
+      "M3": "A"
+    },
+    "isolated": {
+      "M1": "A",
+      "M2": "B",
+      "M3": "C"
+    }
+  }
+}

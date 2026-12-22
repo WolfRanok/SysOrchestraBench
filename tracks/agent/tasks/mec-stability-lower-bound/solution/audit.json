@@ -1,0 +1,10 @@
+{
+  "minimum_cores": [
+    1,
+    2,
+    1
+  ],
+  "hourly_cost": 0.2,
+  "m2_utilization": 0.9,
+  "processing_ms": 2166.6666666666665
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "joint",
+  "nodes": [
+    "n1",
+    "n2",
+    "n3"
+  ],
+  "capacity": [
+    4
+  ],
+  "resource_weights": [
+    1
+  ],
+  "usage": {
+    "fe": [
+      1
+    ],
+    "knn": [
+      1.5
+    ],
+    "ra": [
+      0.5
+    ]
+  },
+  "interactions": [
+    [
+      "fe",
+      "knn",
+      3
+    ],
+    [
+      "fe",
+      "ra",
+      1
+    ],
+    [
+      "knn",
+      "ra",
+      2
+    ]
+  ],
+  "distance": {
+    "n1-n2": 2,
+    "n1-n3": 4,
+    "n2-n3": 2
+  },
+  "weight": 0.4,
+  "normal": [
+    1,
+    1
+  ],
+  "base": {
+    "fe": [
+      "n1"
+    ],
+    "knn": [
+      "n2"
+    ],
+    "ra": [
+      "n3"
+    ]
+  },
+  "add": "knn"
+}

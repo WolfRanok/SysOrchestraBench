@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "near": {
+      "access_ms": 5,
+      "service_ms": 111.11111111111111
+    },
+    "fast": {
+      "access_ms": 25,
+      "service_ms": 52.63157894736842
+    }
+  },
+  "preferred": {
+    "access_ms": [
+      "near"
+    ],
+    "service_ms": [
+      "fast"
+    ]
+  }
+}

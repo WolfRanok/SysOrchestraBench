@@ -1,0 +1,26 @@
+{
+  "facts": {
+    "flow_rates": [
+      9,
+      7,
+      6,
+      4,
+      2
+    ],
+    "processors": [
+      2,
+      1,
+      1
+    ],
+    "partition_rps": 14,
+    "per_core_rps": 5,
+    "partition_method": "heuristic_tuple_merge",
+    "insufficient_policy": "split_residual"
+  },
+  "proposals": {
+    "move_whole_if_short": "If the first processor falls short, reassign the whole partition to a different single processor rather than splitting it.",
+    "split_if_first_host_short": "Try one processor first, then split traffic among processors when its cores cannot cover the entire partition.",
+    "heuristic_number_partition": "The prescribed tuple merge is a heuristic for balanced number partitioning over request arrival rates.",
+    "guarantee_perfect_partitions": "The tuple merge guarantees perfectly equal rates across all three partitions for these flows."
+  }
+}

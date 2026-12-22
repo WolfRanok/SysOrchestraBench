@@ -1,0 +1,14 @@
+{
+  "candidates": {
+    "general": {
+      "stress_throughput_rps": 748.8,
+      "moderate_system_score": 7.18
+    },
+    "topology_aware": {
+      "stress_throughput_rps": 842.4,
+      "moderate_system_score": 6.69
+    }
+  },
+  "highest_stress_throughput_candidate": "topology_aware",
+  "highest_moderate_score_candidate": "general"
+}

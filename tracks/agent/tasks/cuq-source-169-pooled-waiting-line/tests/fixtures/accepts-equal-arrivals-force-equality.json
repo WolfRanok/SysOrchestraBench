@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "pooled_wait_bound",
+    "idle_server_takes_next",
+    "equal_arrivals_force_equality"
+  ]
+}

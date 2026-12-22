@@ -1,0 +1,63 @@
+{
+  "services": {
+    "MS1": {
+      "work_mi": 100000,
+      "cores": 2,
+      "ram_gb": 4
+    },
+    "MS2": {
+      "work_mi": 400000,
+      "cores": 4,
+      "ram_gb": 8
+    },
+    "MS3": {
+      "work_mi": 150000,
+      "cores": 2,
+      "ram_gb": 4
+    }
+  },
+  "nodes": {
+    "F1": {
+      "mips": 20000,
+      "cores": 4,
+      "ram_gb": 16
+    },
+    "F2": {
+      "mips": 20000,
+      "cores": 4,
+      "ram_gb": 16
+    },
+    "C1": {
+      "mips": 50000,
+      "cores": 16,
+      "ram_gb": 64
+    }
+  },
+  "local_bandwidth_mb_s": 1000,
+  "fog_link_mb_s": 100,
+  "cloud_link_mb_s": 20,
+  "flows": [
+    [
+      "MS1",
+      "MS2",
+      500
+    ],
+    [
+      "MS2",
+      "MS3",
+      100
+    ]
+  ],
+  "candidates": {
+    "fog": {
+      "MS1": "F1",
+      "MS2": "F2",
+      "MS3": "F1"
+    },
+    "hybrid": {
+      "MS1": "F1",
+      "MS2": "C1",
+      "MS3": "C1"
+    }
+  }
+}

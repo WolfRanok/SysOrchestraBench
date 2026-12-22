@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "locality_counteracts_transfer": true,
+    "demand_changes": true,
+    "tunable": [
+      "replica_count",
+      "routing"
+    ],
+    "distributed_replicas_can_balance": true,
+    "deployment": "joint_and_revisable"
+  },
+  "proposals": {
+    "adjust_counts_and_routes": "Reconsider both instance counts and routing when traffic changes.",
+    "distributed_replicas_can_help": "Multiple instances on different hosts can distribute load and relieve a bottleneck.",
+    "permanent_independent_placement": "Lock one permanent globally optimal placement and adjust only routing.",
+    "locality_reduces_communication": "Consider nearby hosts or co-location for services with frequent data exchanges."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "facts": {
+    "completion_bias_at": "last",
+    "initial_delays_ms": [
+      3,
+      7
+    ],
+    "first_weight": 2,
+    "intermediate_penalties": [
+      "compute",
+      "queue",
+      "transmit",
+      "variance",
+      "energy"
+    ],
+    "uses_final_chain_latency_for_intermediate": false,
+    "weights": [
+      "delay",
+      "variance",
+      "energy"
+    ]
+  },
+  "proposals": {
+    "intermediate_is_total_chain": "Intermediate feedback attempts to calculate a finalized total chain latency before all services are placed.",
+    "completion_bias_last_only": "Reserve the completion bias c2 for the final valid placement.",
+    "weighted_multiple_objectives": "Use weighted latency, load variance and energy terms for intermediate and final reward decisions.",
+    "first_hop_access_cost": "The first-step access penalty favors the closer candidate under the frozen latency-distance assumptions."
+  }
+}

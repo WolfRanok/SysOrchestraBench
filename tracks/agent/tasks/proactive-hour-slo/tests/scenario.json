@@ -1,0 +1,11 @@
+{
+  "old": 40,
+  "current": 50,
+  "initial": 10,
+  "delay_numerator": 3000,
+  "slo": [
+    150,
+    250
+  ],
+  "hourly": 10
+}

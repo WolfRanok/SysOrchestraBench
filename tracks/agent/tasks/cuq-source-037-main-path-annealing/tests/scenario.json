@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "initial_must_be_feasible": true,
+    "swap_must_be_feasible": true,
+    "current": 12,
+    "neighbor": 15,
+    "temperature": 2,
+    "server_rank": "compute_and_link_quality",
+    "ranking_sums_all_links": false,
+    "space_for_full_path": false,
+    "overflow_rule": "maximum_cut_node_and_edge_weights"
+  },
+  "proposals": {
+    "partition_when_full_path_fails": "If storage cannot host the whole main path, use its maximum-cut subset by node and edge weights.",
+    "accept_worse_probabilistically": "Apply the Metropolis probability exp((old - new)/temperature) to a feasible worse solution.",
+    "sum_all_incident_links": "Define preferred-host priority by summing every incident link's bandwidth along with compute capacity.",
+    "feasible_seed": "Initialize annealing with a capacity-feasible MPE layout and keep swaps feasible."
+  }
+}

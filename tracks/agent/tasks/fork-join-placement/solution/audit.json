@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "critical_path": {
+      "makespan_s": 5.608333333333333,
+      "peak_host_work_gflop": 55
+    },
+    "balanced": {
+      "makespan_s": 6.641666666666667,
+      "peak_host_work_gflop": 40
+    }
+  },
+  "preferred": {
+    "makespan_s": [
+      "critical_path"
+    ],
+    "peak_host_work_gflop": [
+      "balanced"
+    ]
+  }
+}

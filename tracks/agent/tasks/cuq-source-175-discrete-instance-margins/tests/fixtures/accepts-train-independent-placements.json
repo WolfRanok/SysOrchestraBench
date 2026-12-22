@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "penalize_overflow",
+    "check_discrete_neighbors",
+    "train_independent_placements"
+  ]
+}

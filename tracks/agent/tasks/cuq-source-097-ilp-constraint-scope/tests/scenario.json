@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "assignment_count": 1,
+    "objective": "sum_chain_latency",
+    "resource_dimensions": "not_enumerated",
+    "approved_locations": {
+      "a": [
+        "edge"
+      ]
+    }
+  },
+  "proposals": {
+    "prove_bandwidth_omitted": "The resource constraint is known to omit bandwidth completely.",
+    "respect_approved_locations": "Constrain a service to its predefined allowed hosts even when other hosts may be faster.",
+    "exactly_one_assignment": "Require each microservice to be placed at exactly one device.",
+    "average_individual_services": "The objective averages individual service latencies rather than summing chain latencies."
+  }
+}

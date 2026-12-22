@@ -1,0 +1,8 @@
+{
+  "kind": "increase",
+  "arrival": 24,
+  "previous_ms": 200,
+  "replicas": 8,
+  "rate": 4,
+  "factor": 2
+}

@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "ipt": "round_robin_within_ranked_communities",
+    "ipt_latency": "poor",
+    "selection_ignores_proximity": true,
+    "greedy": "rank_by_link_latency",
+    "greedy_used_nodes": "lower_observed",
+    "louvain_alone_explains": false
+  },
+  "proposals": {
+    "louvain_alone_is_cause": "The observed result establishes Louvain partitioning alone as the cause independent of later placement.",
+    "ipt_sorting_does_not_fix_links": "Instruction-based preprocessing did not cure lack of network locality in round-robin placement.",
+    "spread_hurts_locality": "Spreading services within the same high-IPT community can separate communicating services enough to offset compute gains.",
+    "network_ranking_concentrates": "The observed Greedy Latency result combines low latency with lower node use, consistent with filling well-connected nodes first."
+  }
+}

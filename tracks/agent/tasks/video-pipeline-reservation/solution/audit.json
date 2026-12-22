@@ -1,0 +1,30 @@
+{
+  "candidates": {
+    "central": {
+      "completion_s": 20,
+      "peak_edge_utilization": 1.5333333333333334,
+      "congested_link_mbit": 0,
+      "fits_edge_capacity": false
+    },
+    "pipeline": {
+      "completion_s": 41,
+      "peak_edge_utilization": 0.6666666666666666,
+      "congested_link_mbit": 200,
+      "fits_edge_capacity": true
+    }
+  },
+  "preferred": {
+    "completion_s": [
+      "central"
+    ],
+    "peak_edge_utilization": [
+      "pipeline"
+    ],
+    "congested_link_mbit": [
+      "central"
+    ],
+    "fits_edge_capacity": [
+      "pipeline"
+    ]
+  }
+}

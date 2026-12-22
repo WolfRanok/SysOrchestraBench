@@ -1,0 +1,13 @@
+{
+  "selected": "a",
+  "reason": "shared-queue",
+  "intensity": {
+    "a": [
+      0.8
+    ],
+    "b": [
+      0.8,
+      0.8
+    ]
+  }
+}

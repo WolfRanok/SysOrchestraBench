@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "horizontal": {
+      "monthly_usd": 180,
+      "worst_vm_capacity_loss": 0.25,
+      "maintenance_window_required": false
+    },
+    "vertical": {
+      "monthly_usd": 150,
+      "worst_vm_capacity_loss": 1,
+      "maintenance_window_required": true
+    }
+  },
+  "preferred": {
+    "monthly_usd": [
+      "vertical"
+    ],
+    "worst_vm_capacity_loss": [
+      "horizontal"
+    ],
+    "maintenance_window_required": [
+      "horizontal"
+    ]
+  }
+}

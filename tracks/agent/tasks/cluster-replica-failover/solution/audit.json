@@ -1,0 +1,22 @@
+{
+  "candidates": {
+    "cloud": {
+      "feasible": true,
+      "deployment_cost": 16,
+      "worst_replica_loss_fraction": 1
+    },
+    "edge": {
+      "feasible": true,
+      "deployment_cost": 4,
+      "worst_replica_loss_fraction": 0.25
+    }
+  },
+  "preferred": {
+    "deployment_cost": [
+      "edge"
+    ],
+    "worst_replica_loss_fraction": [
+      "edge"
+    ]
+  }
+}

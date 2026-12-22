@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "controller": "online_rl",
+    "adapted": [
+      "paths",
+      "allocations"
+    ],
+    "source": "live_feedback",
+    "guarantee": "none",
+    "static_sufficient": false
+  },
+  "proposals": {
+    "global_optimum_guaranteed": "Trial and error guarantees a global optimum for all loads.",
+    "learn_from_live_interaction": "In this online design, learn and adapt through feedback from the live service environment.",
+    "decomposition_makes_static_near_optimal": "Independent components make static round-robin generally near-optimal.",
+    "adapt_paths_and_allocation": "Update both scheduling and data-flow decisions in response to dynamic conditions."
+  }
+}

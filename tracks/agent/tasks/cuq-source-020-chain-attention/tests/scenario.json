@@ -1,0 +1,14 @@
+{
+  "facts": {
+    "pair_attention_input": "initial_embeddings",
+    "per_chain_attention": "multi_head_average",
+    "final_chain_weights": "learned",
+    "chain_attention_unit": "whole_meta_chain"
+  },
+  "proposals": {
+    "average_attention_heads": "Average independent attention-head computations to stabilize the representation of a single chain.",
+    "focus_individual_services": "Use final chain attention to weight individual services inside an individual chain.",
+    "score_final_embeddings": "Use the final aggregated embeddings as input to the earlier structure-attention scores.",
+    "learned_chain_aggregation": "Combine chain-specific infrastructure representations using learned weights for entire chains."
+  }
+}

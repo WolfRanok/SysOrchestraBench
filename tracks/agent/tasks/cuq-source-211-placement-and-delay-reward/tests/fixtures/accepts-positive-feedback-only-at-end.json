@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "recurrent_actor_and_critic",
+    "two_stage_feedback",
+    "local_improvement_rewards",
+    "positive_feedback_only_at_end"
+  ]
+}

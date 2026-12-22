@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "static": {
+      "daily_cost": 31.2,
+      "mean_utilization": 0.25641025641025644,
+      "complies": true
+    },
+    "adaptive": {
+      "daily_cost": 11.2,
+      "mean_utilization": 0.6837606837606839,
+      "complies": true
+    }
+  },
+  "preferred": {
+    "daily_cost": [
+      "adaptive"
+    ],
+    "mean_utilization": [
+      "adaptive"
+    ],
+    "complies": [
+      "adaptive",
+      "static"
+    ]
+  }
+}

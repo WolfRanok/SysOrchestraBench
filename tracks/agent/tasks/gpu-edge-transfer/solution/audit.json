@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "local": {
+      "latency_ms": 230,
+      "network_mb_per_request": 0
+    },
+    "gpu": {
+      "latency_ms": 580,
+      "network_mb_per_request": 50
+    }
+  },
+  "preferred": {
+    "latency_ms": [
+      "local"
+    ],
+    "network_mb_per_request": [
+      "local"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "replica_count": 12,
+  "per_replica": {
+    "cpu": 1,
+    "ram_gb": 2
+  },
+  "tiers": {
+    "edge": {
+      "cluster_count": 2,
+      "cpu_per_cluster": 8,
+      "ram_gb_per_cluster": 16,
+      "cost_per_replica": 10,
+      "latency_ms": 30
+    },
+    "cloud": {
+      "cluster_count": 2,
+      "cpu_per_cluster": 16,
+      "ram_gb_per_cluster": 32,
+      "cost_per_replica": 4,
+      "latency_ms": 90
+    }
+  },
+  "candidates": {
+    "latency_first": [
+      "edge",
+      "cloud"
+    ],
+    "cost_first": [
+      "cloud",
+      "edge"
+    ]
+  }
+}

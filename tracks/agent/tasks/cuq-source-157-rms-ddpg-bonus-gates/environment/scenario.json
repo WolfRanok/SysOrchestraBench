@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "increment": 0.25,
+    "epsilon": 1,
+    "previous": 22,
+    "record": 14,
+    "delay": 24,
+    "completed": true,
+    "intermediate_kept": true
+  },
+  "proposals": {
+    "worse_than_both_zero": "For this completed chain, delay exceeds previous and best values and terminal reward is zero.",
+    "discard_intermediate_phase": "After pre-training, keep only a single delay objective and discard all intermediate rewards.",
+    "step_reward_encourages_feasibility": "Successful individual placements receive incremental feedback helping the agent discover feasible plans.",
+    "epsilon_unconditional": "Every successfully completed chain receives at least epsilon as terminal reward."
+  }
+}

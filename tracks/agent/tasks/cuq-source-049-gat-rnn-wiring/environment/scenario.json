@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "gat_inputs": [
+      "previous_hidden_state"
+    ],
+    "recurrence_input": "graph_enhanced_previous_hidden",
+    "heads": "independent_aggregate_all",
+    "bidirectional_scope": "stack_not_single_cell"
+  },
+  "proposals": {
+    "enhance_previous_hidden": "Use graph attention on the previous hidden state and pass its enhanced result in place of the original recurrent hidden state.",
+    "raw_load_into_attention": "Calculate attention coefficients using this timestamp's raw resource reading together with the prior hidden state.",
+    "both_times_in_cell": "In a single cell, graph attention aggregates neighbors from past and future times simultaneously.",
+    "aggregate_all_heads": "Combine all independent attention heads to capture diverse neighborhood relations."
+  }
+}

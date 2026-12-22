@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "dedicated": {
+      "mean_response_ms": 680.1698661803534,
+      "cross_calls_rps": 10,
+      "m2_peak_intensity": 0.5555555555555556
+    },
+    "split": {
+      "mean_response_ms": 818.5297915513742,
+      "cross_calls_rps": 0,
+      "m2_peak_intensity": 0.5555555555555556
+    }
+  },
+  "preferred": {
+    "mean_response_ms": [
+      "dedicated"
+    ],
+    "cross_calls_rps": [
+      "split"
+    ],
+    "m2_peak_intensity": [
+      "dedicated",
+      "split"
+    ]
+  }
+}

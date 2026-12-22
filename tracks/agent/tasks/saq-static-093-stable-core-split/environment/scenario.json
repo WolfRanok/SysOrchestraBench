@@ -1,0 +1,9 @@
+{
+  "kind": "cores",
+  "total": 6,
+  "per_core": 20,
+  "arrival": [
+    40,
+    25
+  ]
+}

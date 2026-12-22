@@ -1,0 +1,15 @@
+{
+  "kind": "roundtrip",
+  "compute_ms": 50,
+  "data_mb": 10,
+  "options": {
+    "cloud": [
+      5,
+      30
+    ],
+    "edge": [
+      20,
+      0
+    ]
+  }
+}

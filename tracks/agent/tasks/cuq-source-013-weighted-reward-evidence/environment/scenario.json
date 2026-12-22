@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "reward_terms": [
+      "response_time",
+      "utilization"
+    ],
+    "cpu_efficiency": 94,
+    "network_efficiency": 78,
+    "network_latency_cause": "unidentified",
+    "q_model_reason": "large_state_action_space",
+    "separate_features_required": false
+  },
+  "proposals": {
+    "dqn_chosen_for_network": "DQN was chosen chiefly to tolerate network delay.",
+    "feature_separation_proven": "Different CPU and network scores prove separate learned representations are required.",
+    "discount_explains_network_loss": "The evaluation establishes inadequate discounting as the cause of weaker high-latency performance.",
+    "reward_trades_off_terms": "The configured weights trade off response time and resource utilization."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "services": {
+    "m1": {
+      "dmin": 0.227272727,
+      "instances": 1
+    },
+    "m2": {
+      "dmin": 0.272727273,
+      "instances": 1
+    },
+    "m3": {
+      "dmin": 0.24,
+      "instances": 1
+    }
+  }
+}

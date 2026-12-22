@@ -1,0 +1,48 @@
+{
+  "arrival": 60,
+  "cap": 8,
+  "rates": {
+    "m1": 10,
+    "m2": 12,
+    "m3": 15
+  },
+  "hop_ms": 20,
+  "chains": [
+    {
+      "share": 0.75,
+      "path": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "share": 0.25,
+      "path": [
+        "m1",
+        "m3"
+      ]
+    }
+  ],
+  "candidates": {
+    "colocated": [
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        "B"
+      ]
+    ],
+    "distributed": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ]
+  }
+}
