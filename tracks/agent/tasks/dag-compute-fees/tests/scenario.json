@@ -1,0 +1,25 @@
+{
+  "cycles": [
+    200,
+    300,
+    500
+  ],
+  "edge": 4,
+  "cloud": 8,
+  "fees": {
+    "edge": 0.05,
+    "cloud": 0.1
+  },
+  "placements": {
+    "split": [
+      "edge",
+      "cloud",
+      "edge"
+    ],
+    "consolidated": [
+      "edge",
+      "edge",
+      "edge"
+    ]
+  }
+}

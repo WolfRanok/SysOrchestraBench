@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "nominal": [
+      10,
+      12
+    ],
+    "probe": [
+      12,
+      11
+    ],
+    "width": 2,
+    "qos_quantifier": "all_realizations",
+    "recourse_depends_on": "realized_demand",
+    "quadratic_implies_convex": false
+  },
+  "proposals": {
+    "componentwise_box_bound": "The deviation bound applies componentwise; the probe is admissible at the boundary.",
+    "quadratic_ensures_convexity": "The quadratic latency constraint ensures convexity once integers are fixed.",
+    "robust_qos_family": "QoS restrictions apply over the admissible uncertain-demand realizations.",
+    "nominal_only_recourse": "The light-service recourse feasible set is determined exclusively by the initial placement and nominal data."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "qos_kind": "binary_threshold_count",
+    "quadratic_assignment_product": true,
+    "complexity_class": "np_hard",
+    "every_large_instance_intractable": false,
+    "solver_rule": "joint_max_min",
+    "cost_terms": [
+      "placement_fee",
+      "execution_time",
+      "energy"
+    ]
+  },
+  "proposals": {
+    "lexicographic_cost_then_qos": "Max-min here means first taking all cost-minimal solutions, then choosing the best QoS among those.",
+    "composite_cost_components": "Cost includes deployment fees plus operational charges derived from execution time and energy.",
+    "continuous_latency_metric": "QoS is a continuous end-to-end latency measure.",
+    "quadratic_guarantees_intractability": "The binary product alone establishes that every large instance is intractable to solve exactly."
+  }
+}

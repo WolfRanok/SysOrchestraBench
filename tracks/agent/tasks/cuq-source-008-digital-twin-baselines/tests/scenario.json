@@ -1,0 +1,27 @@
+{
+  "facts": {
+    "layers": [
+      "end_device",
+      "physical_cec",
+      "digital_twin"
+    ],
+    "telemetry_path": [
+      "physical_cec",
+      "digital_twin",
+      "agent"
+    ],
+    "twin_outputs": [
+      "load_forecast",
+      "link_forecast"
+    ],
+    "baseline_drl_forecasts": false,
+    "baseline_greedy": "immediate_completion",
+    "proposed_beats_no_twin": true
+  },
+  "proposals": {
+    "missing_foresight": "Lack of predictive resource information in DRL without the twin is the study's architectural explanation for its weaker adaptation in the comparison.",
+    "greedy_anticipates_workload": "Greedy's heavy-load weakness stems from sophisticated modeling of future arrivals and global network conditions.",
+    "predict_resources": "Use the twin to forecast physical network resources for proactive offloading.",
+    "direct_optimal_control": "The physical layer feeds the agent directly and immediately computes an optimal action without the twin in the telemetry path."
+  }
+}

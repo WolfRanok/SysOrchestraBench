@@ -1,0 +1,37 @@
+{
+  "processing_ms": [
+    40,
+    70,
+    50
+  ],
+  "cpu": [
+    40,
+    60,
+    50
+  ],
+  "capacity": {
+    "N1": 100,
+    "N2": 100,
+    "N3": 100,
+    "NX": 200
+  },
+  "time_factor": {
+    "N1": 1,
+    "N2": 1,
+    "N3": 1,
+    "NX": 0.8
+  },
+  "hop_ms": 30,
+  "candidates": {
+    "distributed": [
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "colocated": [
+      "NX",
+      "NX",
+      "NX"
+    ]
+  }
+}

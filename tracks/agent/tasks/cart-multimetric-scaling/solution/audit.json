@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "multi_metric": {
+      "desired_pods": 6,
+      "hourly_cost_usd": 0.3,
+      "post_scale_memory_utilization": 0.6296296296296297
+    },
+    "cpu_only": {
+      "desired_pods": 5,
+      "hourly_cost_usd": 0.25,
+      "post_scale_memory_utilization": 0.7555555555555555
+    }
+  },
+  "preferred": {
+    "desired_pods": [
+      "cpu_only"
+    ],
+    "hourly_cost_usd": [
+      "cpu_only"
+    ],
+    "post_scale_memory_utilization": [
+      "multi_metric"
+    ]
+  }
+}

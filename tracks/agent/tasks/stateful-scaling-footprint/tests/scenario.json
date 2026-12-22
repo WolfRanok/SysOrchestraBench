@@ -1,0 +1,16 @@
+{
+  "candidates": {
+    "horizontal": {
+      "vms": 4,
+      "vm_usd": 40,
+      "balance_usd": 20,
+      "requires_maintenance": false
+    },
+    "vertical": {
+      "vms": 1,
+      "vm_usd": 150,
+      "balance_usd": 0,
+      "requires_maintenance": true
+    }
+  }
+}

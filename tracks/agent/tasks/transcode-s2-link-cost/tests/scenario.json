@@ -1,0 +1,14 @@
+{
+  "payload_mb": 20,
+  "arrival": 50,
+  "cloud_resource": 5,
+  "usd_resource_ms": 5e-05,
+  "s2_cpu_ms": {
+    "edge": 200,
+    "cloud": 50
+  },
+  "edge_to_cloud": [
+    40,
+    200
+  ]
+}

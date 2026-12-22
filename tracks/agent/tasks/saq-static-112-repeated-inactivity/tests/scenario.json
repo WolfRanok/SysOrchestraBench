@@ -1,0 +1,18 @@
+{
+  "kind": "penalty",
+  "limit": 500,
+  "steps": [
+    [
+      600,
+      true
+    ],
+    [
+      620,
+      true
+    ],
+    [
+      650,
+      true
+    ]
+  ]
+}

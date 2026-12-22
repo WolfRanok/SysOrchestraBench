@@ -1,0 +1,35 @@
+{
+  "candidates": {
+    "colocated": {
+      "capacity_feasible": false,
+      "queue_stable": false,
+      "response_ms": null,
+      "hourly_cost": 0.72,
+      "power_w": null
+    },
+    "distributed": {
+      "capacity_feasible": true,
+      "queue_stable": false,
+      "response_ms": null,
+      "hourly_cost": 0.72,
+      "power_w": 125
+    }
+  },
+  "preferred": {
+    "capacity_feasible": [
+      "distributed"
+    ],
+    "queue_stable": [
+      "colocated",
+      "distributed"
+    ],
+    "response_ms": [],
+    "hourly_cost": [
+      "colocated",
+      "distributed"
+    ],
+    "power_w": [
+      "distributed"
+    ]
+  }
+}

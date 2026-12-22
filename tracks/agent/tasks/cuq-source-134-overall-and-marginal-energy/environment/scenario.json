@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "idle_static": 8,
+    "idle_dynamic": 2,
+    "active_static": 8,
+    "active_total_dynamic": 5,
+    "active_incremental_dynamic": 3,
+    "marginal_policy": "consolidation",
+    "overall_always_lowest_utilization": false
+  },
+  "proposals": {
+    "overall_always_low_util": "Overall energy chooses the lowest-utilization host regardless of the hardware and other costs.",
+    "idle_has_lower_overall": "The idle host's lower dynamic power gives lower overall energy for the identical-device probe.",
+    "marginal_pursues_balance": "The marginal metric is meant to spread work evenly across idle devices.",
+    "active_has_lower_marginal": "The active host avoids a new idle charge and has lower marginal energy in this comparison."
+  }
+}

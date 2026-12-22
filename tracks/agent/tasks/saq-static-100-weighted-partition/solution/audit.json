@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "x": {
+      "internal": 120,
+      "external": 7
+    },
+    "y": {
+      "internal": 35,
+      "external": 92
+    }
+  },
+  "selected": "x"
+}

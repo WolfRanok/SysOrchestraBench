@@ -1,0 +1,33 @@
+{
+  "facts": {
+    "objective": "consolidate",
+    "score_components": [
+      "service_response",
+      "adjacent_communication"
+    ],
+    "normalizer": "arrival_rate",
+    "required_checks": [
+      "compute",
+      "bandwidth",
+      "critical_path"
+    ],
+    "moves": [
+      {
+        "compute": true,
+        "bandwidth": true,
+        "critical_path": false
+      },
+      {
+        "compute": true,
+        "bandwidth": true,
+        "critical_path": true
+      }
+    ]
+  },
+  "proposals": {
+    "enforce_all_constraints": "Reject the first candidate despite compute and bandwidth fit because it fails the critical path check.",
+    "ignore_service_response": "Score migration on adjacent communication alone without center waiting and service.",
+    "spread_by_container_count": "Migrate primarily to spread containers evenly by remaining container count.",
+    "normalized_delay_score": "Normalize migration latency changes by the associated traffic rate when comparing hosts."
+  }
+}

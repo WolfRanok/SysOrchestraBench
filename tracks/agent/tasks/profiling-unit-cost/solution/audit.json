@@ -1,0 +1,6 @@
+{
+  "profiling": 0.6,
+  "training": 0.15,
+  "one_cycle": 0.75,
+  "training_equivalents": 4
+}

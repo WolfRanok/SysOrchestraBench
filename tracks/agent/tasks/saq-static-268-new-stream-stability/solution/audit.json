@@ -1,0 +1,12 @@
+{
+  "states": {
+    "current": {
+      "rho": 0.75,
+      "stable": true
+    },
+    "added_stream": {
+      "rho": 1.05,
+      "stable": false
+    }
+  }
+}

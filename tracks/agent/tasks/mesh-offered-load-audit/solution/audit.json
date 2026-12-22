@@ -1,0 +1,12 @@
+{
+  "distributed": [
+    100,
+    false,
+    0.0024
+  ],
+  "colocated": [
+    100,
+    false,
+    0.0324
+  ]
+}

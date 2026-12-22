@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "a": {
+      "stable": true,
+      "delay_ms": 33.333333333333336
+    },
+    "b": {
+      "stable": true,
+      "delay_ms": 16.666666666666668
+    }
+  },
+  "selected": "b"
+}

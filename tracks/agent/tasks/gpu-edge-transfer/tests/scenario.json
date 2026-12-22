@@ -1,0 +1,22 @@
+{
+  "stage1_ms": {
+    "E1": 30,
+    "E2": 40
+  },
+  "stage2_ms": {
+    "E1": 200,
+    "E2": 50
+  },
+  "payload_mb": 50,
+  "bandwidth_mb_s": 100,
+  "candidates": {
+    "local": [
+      "E1",
+      "E1"
+    ],
+    "gpu": [
+      "E1",
+      "E2"
+    ]
+  }
+}

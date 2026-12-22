@@ -1,0 +1,27 @@
+{
+  "facts": {
+    "arrival_rps": 16,
+    "service_rps_per_container": 8,
+    "container_counts": [
+      2,
+      3
+    ],
+    "waiting_line": "shared",
+    "system_time_components": [
+      "wait",
+      "service"
+    ],
+    "waiting_delay_model": "erlang_c",
+    "waiting_probe_arrivals_rps": [
+      16,
+      20,
+      23
+    ]
+  },
+  "proposals": {
+    "more_containers_slower": "At fixed arrivals and per-container rate, adding containers always increases response time in direct proportion to container count.",
+    "strict_spare_capacity": "Require total container processing capacity to strictly exceed arrival rate.",
+    "rising_wait": "Add waiting and processing time, and expect the waiting component to grow nonlinearly as utilization approaches one.",
+    "inverse_utilization": "Define utilization as total processing capacity divided by arrival rate, with values above one indicating stability."
+  }
+}

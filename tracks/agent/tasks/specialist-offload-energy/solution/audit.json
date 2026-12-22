@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "consolidate": {
+      "latency_ms": 53.833333333333336,
+      "marginal_energy_mj": 387.3333333333333,
+      "overall_energy_mj": 572.3333333333334
+    },
+    "offload": {
+      "latency_ms": 53.5,
+      "marginal_energy_mj": 430,
+      "overall_energy_mj": 515
+    }
+  },
+  "preferred": {
+    "latency_ms": [
+      "offload"
+    ],
+    "marginal_energy_mj": [
+      "consolidate"
+    ],
+    "overall_energy_mj": [
+      "offload"
+    ]
+  }
+}

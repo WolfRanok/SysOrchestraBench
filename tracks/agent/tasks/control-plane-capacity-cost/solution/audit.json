@@ -1,0 +1,36 @@
+{
+  "candidates": {
+    "hybrid": {
+      "response_ms": 2242.560206167244,
+      "hourly_usd": 0.3,
+      "power_w": 310,
+      "m1_host_spare_cores": 5,
+      "meets_sla": false
+    },
+    "standard": {
+      "response_ms": 2252.560206167244,
+      "hourly_usd": 0.31,
+      "power_w": 370,
+      "m1_host_spare_cores": 3,
+      "meets_sla": false
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "hybrid"
+    ],
+    "hourly_usd": [
+      "hybrid"
+    ],
+    "power_w": [
+      "hybrid"
+    ],
+    "m1_host_spare_cores": [
+      "hybrid"
+    ],
+    "meets_sla": [
+      "hybrid",
+      "standard"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "split": {
+      "utilization": 0.5,
+      "cost": 160
+    },
+    "packed": {
+      "utilization": 1,
+      "cost": 100
+    }
+  },
+  "selected": "packed"
+}

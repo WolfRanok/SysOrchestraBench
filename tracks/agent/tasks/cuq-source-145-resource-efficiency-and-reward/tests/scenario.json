@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "efficiency": [
+      94,
+      88,
+      82,
+      78
+    ],
+    "reward_terms": [
+      "negative_latency",
+      "positive_utilization"
+    ],
+    "resource_type_bonus": "none",
+    "network_gain_explanation": "not_established"
+  },
+  "proposals": {
+    "discount_explains_network_robustness": "The discounted value term is demonstrated to explain robust performance under unstable networking.",
+    "efficiency_uniform": "DQN produced uniform efficiency across all four resources.",
+    "cpu_preference_follows_from_efficiency": "The CPU efficiency score proves that the policy's reward prioritizes CPU-intensive services.",
+    "weights_trade_off_objectives": "Response-time penalties and utilization rewards with specified weights guide the trade-off."
+  }
+}

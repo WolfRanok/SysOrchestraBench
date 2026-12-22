@@ -1,0 +1,41 @@
+{
+  "kind": "topology",
+  "graphs": {
+    "batch": [
+      [
+        "validator",
+        "transformer"
+      ],
+      [
+        "transformer",
+        "analyzer"
+      ],
+      [
+        "analyzer",
+        "loader"
+      ]
+    ],
+    "commerce": [
+      [
+        "cart",
+        "inventory"
+      ],
+      [
+        "cart",
+        "user"
+      ],
+      [
+        "cart",
+        "pricing"
+      ],
+      [
+        "pricing",
+        "promotions"
+      ],
+      [
+        "pricing",
+        "tax"
+      ]
+    ]
+  }
+}

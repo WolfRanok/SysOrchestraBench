@@ -1,0 +1,24 @@
+{
+  "facts": {
+    "concentration_can_hurt": true,
+    "state_fields": [
+      "node_status",
+      "node_occupancy",
+      "placed",
+      "unplaced",
+      "container_requests"
+    ],
+    "communication_needs": "interaction_graph",
+    "objectives": [
+      "interaction",
+      "imbalance"
+    ],
+    "co_locate_only_if_capacity": true
+  },
+  "proposals": {
+    "state_alone_is_sufficient": "The listed state fields alone contain all interaction weights needed to evaluate communication overhead.",
+    "balance_competing_objectives": "The optimization trades off communication and occupancy variance, seeking a non-dominated compromise.",
+    "check_capacity_before_colocate": "Consider co-locating a strongly interacting pair only with sufficient spare resources.",
+    "concentration_can_hurt": "All-on-one-host placement may reduce transfer but harm service performance via contention."
+  }
+}

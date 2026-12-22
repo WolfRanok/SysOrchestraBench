@@ -1,0 +1,19 @@
+{
+  "arrival": 20,
+  "rates": [
+    10,
+    25
+  ],
+  "host_cores": 8,
+  "hop_ms": 15,
+  "candidates": {
+    "local": [
+      "V1",
+      "V1"
+    ],
+    "distributed": [
+      "V1",
+      "V2"
+    ]
+  }
+}

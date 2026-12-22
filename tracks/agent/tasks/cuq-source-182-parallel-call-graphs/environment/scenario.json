@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "graph": "dag",
+    "communication_overhead": true,
+    "resource_contention": true,
+    "decision_scope": "joint",
+    "routing_granularity": "container_instance",
+    "analysis": "critical_paths"
+  },
+  "proposals": {
+    "critical_paths_and_containers": "Route parallel flows among container instances while identifying critical call paths.",
+    "dag_dependencies_matter": "Account for call-graph dependencies and messages when choosing placements and routes.",
+    "separate_is_global": "Independent placement and routing optimizations generally suffice for global performance.",
+    "independence_removes_overhead": "Independent services eliminate communication overhead and resource contention."
+  }
+}

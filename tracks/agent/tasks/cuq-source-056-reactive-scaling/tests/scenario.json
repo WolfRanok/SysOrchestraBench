@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "objective_terms": [
+      "instance_operational_cost"
+    ],
+    "delay_role": "hard_band",
+    "lower_ms": 25,
+    "upper_ms": 85,
+    "scaling_trigger": "observed_band_violation",
+    "load_input": "previous_interval_mean"
+  },
+  "proposals": {
+    "sum_instance_cost": "Minimize the sum of the operational charges of all deployed instances.",
+    "outside_band": "Run adjustment exactly when the observed mean drops below the lower bound or exceeds the upper bound.",
+    "blend_cost_delay": "Treat delay and instance cost as two terms of the weighted objective.",
+    "predict_surge": "Trigger a proactive run from a historical-traffic forecast before observed delay changes."
+  }
+}

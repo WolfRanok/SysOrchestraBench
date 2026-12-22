@@ -1,0 +1,30 @@
+{
+  "candidates": {
+    "single": {
+      "peak_utilization": 1,
+      "stable": false,
+      "response_ms": null,
+      "hourly_cost_usd": 0.3
+    },
+    "dual": {
+      "peak_utilization": 0.5,
+      "stable": true,
+      "response_ms": 200,
+      "hourly_cost_usd": 0.6
+    }
+  },
+  "preferred": {
+    "peak_utilization": [
+      "dual"
+    ],
+    "stable": [
+      "dual"
+    ],
+    "response_ms": [
+      "dual"
+    ],
+    "hourly_cost_usd": [
+      "single"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "arrival": 10,
+  "rates": [
+    12,
+    8
+  ],
+  "cap_ms": 200,
+  "hop_ms": 5,
+  "node_usd": 5,
+  "core_usd": 2,
+  "candidates": {
+    "distributed": 2,
+    "colocated": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "work_mi": {
+    "ingest": 2000,
+    "write": 2000
+  },
+  "payload_mb": 400,
+  "local_bandwidth_mb_s": 1000,
+  "fog_link_mb_s": 100,
+  "nodes": {
+    "F1": {
+      "mips": 1000,
+      "cores": 2,
+      "hourly_usd": 0.1
+    },
+    "F2": {
+      "mips": 1000,
+      "cores": 2,
+      "hourly_usd": 0.1
+    },
+    "C1": {
+      "mips": 2000,
+      "cores": 4,
+      "hourly_usd": 0.45
+    }
+  },
+  "candidates": {
+    "fog": {
+      "ingest": "F1",
+      "write": "F2"
+    },
+    "cloud": {
+      "ingest": "C1",
+      "write": "C1"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "goals": [
+      "latency",
+      "load_balance",
+      "energy"
+    ],
+    "placement_constraints_routes": true,
+    "traffic_guides_deployment": true,
+    "method": "learn_dynamic_policy",
+    "separate_can_model_link_delay": true
+  },
+  "proposals": {
+    "placement_and_routes_interact": "Placement changes the routes that can be used; routed demand also changes preferred placements.",
+    "learn_for_changing_environment": "Learn an adaptive policy for varying loads and network state.",
+    "separation_ignores_all_link_delay": "Any sequential approach must completely ignore communication latency.",
+    "several_conflicting_goals": "Latency, balance and energy are distinct objectives and can conflict."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "forecast_cores": 200,
+  "forecast_error": 0.08,
+  "core_hourly": 0.05,
+  "shortfall_hourly": 0.5,
+  "candidates": {
+    "aggressive": 0,
+    "conservative": 0.08
+  }
+}

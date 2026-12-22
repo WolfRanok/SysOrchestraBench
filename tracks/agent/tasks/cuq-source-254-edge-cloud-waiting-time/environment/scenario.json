@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "goal": "average_wait",
+    "heterogeneous_hosts": true,
+    "device_location": "mobile",
+    "application_preferences": "vary",
+    "policy": "learned_without_handcrafted_placement_rules",
+    "reported_reductions": {
+      "genetic": 32,
+      "random": 44
+    }
+  },
+  "proposals": {
+    "learn_adaptive_deployment": "Learn a changing deployment policy without manually writing placement heuristics.",
+    "parity_with_baselines": "The evaluation reports parity with genetic and random baselines.",
+    "static_device_and_preferences": "Assume fixed device locations and unchanging application preferences.",
+    "focus_iot_wait": "Minimize IoT average waiting time in the dynamic heterogeneous hybrid system."
+  }
+}

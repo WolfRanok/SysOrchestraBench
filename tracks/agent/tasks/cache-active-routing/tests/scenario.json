@@ -1,0 +1,14 @@
+{
+  "arrival": 15,
+  "service_rate": 20,
+  "candidates": {
+    "balanced": [
+      0.5,
+      0.5
+    ],
+    "active_passive": [
+      1,
+      0
+    ]
+  }
+}

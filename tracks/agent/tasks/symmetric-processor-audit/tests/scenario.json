@@ -1,0 +1,50 @@
+{
+  "arrival": 200,
+  "rate": 50,
+  "network_ms": 20,
+  "candidates": {
+    "merge": {
+      "shares": [
+        0.5,
+        0.5
+      ],
+      "processors": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "path_cores": [
+        4,
+        4
+      ],
+      "hops": 0
+    },
+    "scale": {
+      "shares": [
+        1
+      ],
+      "processors": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "path_cores": [
+        4,
+        4,
+        4
+      ],
+      "hops": 2
+    }
+  }
+}

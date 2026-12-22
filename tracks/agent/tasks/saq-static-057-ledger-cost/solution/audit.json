@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "a": {
+      "delay": 113,
+      "cost": 115
+    },
+    "b": {
+      "delay": 115,
+      "cost": 120
+    }
+  },
+  "selected": "a"
+}

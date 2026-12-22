@@ -1,0 +1,8 @@
+{
+  "kind": "q",
+  "old": 3.5,
+  "alpha": 0.1,
+  "reward": 10,
+  "gamma": 0.9,
+  "next": 5
+}

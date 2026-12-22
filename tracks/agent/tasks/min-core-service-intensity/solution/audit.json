@@ -1,0 +1,29 @@
+{
+  "candidates": {
+    "local": {
+      "response_ms": 500,
+      "max_service_intensity": 0.8,
+      "cores": [
+        3,
+        1
+      ]
+    },
+    "distributed": {
+      "response_ms": 515,
+      "max_service_intensity": 0.8,
+      "cores": [
+        3,
+        1
+      ]
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "local"
+    ],
+    "max_service_intensity": [
+      "distributed",
+      "local"
+    ]
+  }
+}

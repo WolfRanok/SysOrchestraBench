@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "consolidated": {
+      "latency_ms": 60,
+      "hourly_usd": 10,
+      "work_a_bits": 120000
+    },
+    "hybrid": {
+      "latency_ms": 130,
+      "hourly_usd": 13,
+      "work_a_bits": 100000
+    }
+  },
+  "preferred": {
+    "latency_ms": [
+      "consolidated"
+    ],
+    "hourly_usd": [
+      "consolidated"
+    ],
+    "work_a_bits": [
+      "hybrid"
+    ]
+  }
+}

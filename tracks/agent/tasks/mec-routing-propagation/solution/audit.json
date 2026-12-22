@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "balanced": {
+      "processing_ms": 1000,
+      "propagation_ms": 22.5,
+      "peak_utilization": 0.625
+    },
+    "pinned": {
+      "processing_ms": 500,
+      "propagation_ms": 25,
+      "peak_utilization": 0.625
+    }
+  },
+  "preferred": {
+    "processing_ms": [
+      "pinned"
+    ],
+    "propagation_ms": [
+      "balanced"
+    ],
+    "peak_utilization": [
+      "balanced",
+      "pinned"
+    ]
+  }
+}

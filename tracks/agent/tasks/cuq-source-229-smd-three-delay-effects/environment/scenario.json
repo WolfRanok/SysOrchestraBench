@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "symmetric_paths": true,
+    "routing": "even",
+    "cross_link_ms": 9,
+    "local_link_ms": 0,
+    "mu_before": 8,
+    "mu_after": 8,
+    "pool_queue_benefit": true
+  },
+  "proposals": {
+    "scaling_raises_core_speed": "Replicas shorten individual processing by raising each core's service rate.",
+    "shared_pool_supports_same_type_merge": "Lower waiting under a shared queue motivates the same-type merge.",
+    "even_on_symmetry": "Symmetry makes an even forwarding rule optimal under the model's identical-path assumptions.",
+    "dependency_merge_removes_link": "Co-locating the dependent pair removes the cross-processor communication component for its hop."
+  }
+}

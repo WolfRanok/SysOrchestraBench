@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "earlier_tasks": 2,
+    "final_tasks": 3,
+    "frequency": 6,
+    "work": 12,
+    "phase1": "behavior_cloning",
+    "phase2": "online_sac",
+    "fine_tune_goal": "correct_expert_assumptions",
+    "initialization_goal": "reduce_random_exploration"
+  },
+  "proposals": {
+    "online_phase_can_correct": "The specified pipeline uses online SAC to correct the expert's contention bias.",
+    "cloning_already_near_optimal": "The design treats the expert as near-optimal and uses SAC only for minor workload changes.",
+    "initialize_from_expert": "Cloning initializes the policy with demonstrations to reduce the cold start of random exploration.",
+    "later_tasks_underestimated": "For this probe, the expert underestimates final processing delay because another task joins the same node later."
+  }
+}

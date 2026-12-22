@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "aggressive": {
+      "average_score": 22.166580176440064,
+      "daily_cost_usd": 216,
+      "score_drop_fraction": 0.13124794925079297
+    },
+    "conservative": {
+      "average_score": 11.282404853833425,
+      "daily_cost_usd": 168,
+      "score_drop_fraction": 0.4536004536004537
+    }
+  },
+  "preferred": {
+    "average_score": [
+      "aggressive"
+    ],
+    "daily_cost_usd": [
+      "conservative"
+    ],
+    "score_drop_fraction": [
+      "aggressive"
+    ]
+  }
+}

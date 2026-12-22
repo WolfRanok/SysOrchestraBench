@@ -1,0 +1,11 @@
+{
+  "work": 500,
+  "payload_mbit": 100,
+  "local_mcps": 10,
+  "edge_mcps": 50,
+  "link_mbps": 20,
+  "candidates": {
+    "local": false,
+    "offload": true
+  }
+}

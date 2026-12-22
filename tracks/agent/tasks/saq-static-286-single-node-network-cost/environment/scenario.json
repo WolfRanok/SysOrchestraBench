@@ -1,0 +1,11 @@
+{
+  "kind": "network_cost",
+  "instances": 2,
+  "rate": 8,
+  "unit_cost": 6,
+  "load": 10,
+  "target": [
+    100,
+    200
+  ]
+}

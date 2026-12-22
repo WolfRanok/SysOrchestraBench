@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "fog": {
+      "computation_s": 32.5,
+      "communication_s": 6,
+      "cpu_occupancy_variance": 0.2222222222222222
+    },
+    "hybrid": {
+      "computation_s": 16,
+      "communication_s": 25.1,
+      "cpu_occupancy_variance": 0.04513888888888889
+    }
+  },
+  "preferred": {
+    "computation_s": [
+      "hybrid"
+    ],
+    "communication_s": [
+      "fog"
+    ],
+    "cpu_occupancy_variance": [
+      "hybrid"
+    ]
+  }
+}

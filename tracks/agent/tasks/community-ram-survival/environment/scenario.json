@@ -1,0 +1,48 @@
+{
+  "instances": 20,
+  "ram_mb_per_service": 5,
+  "instructions": [
+    20000,
+    80000,
+    60000
+  ],
+  "payload_kb": [
+    2000,
+    1000
+  ],
+  "instructions_per_ms": {
+    "C1": 1000,
+    "C2": 600
+  },
+  "links": {
+    "C1": {
+      "C1": [
+        2,
+        80
+      ],
+      "C2": [
+        12,
+        50
+      ]
+    },
+    "C2": {
+      "C2": [
+        5,
+        75
+      ]
+    }
+  },
+  "failed_community": "C1",
+  "candidates": {
+    "processing_first": [
+      "C1",
+      "C1",
+      "C1"
+    ],
+    "distributed": [
+      "C1",
+      "C2",
+      "C2"
+    ]
+  }
+}

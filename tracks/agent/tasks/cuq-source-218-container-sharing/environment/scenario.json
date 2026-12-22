@@ -1,0 +1,28 @@
+{
+  "facts": {
+    "architecture": "independent_loose_components",
+    "call_graphs": {
+      "read": [
+        "api",
+        "cache"
+      ],
+      "audit": [
+        "audit",
+        "cache"
+      ]
+    },
+    "share_containers": true,
+    "optimization": "joint",
+    "delays": [
+      "waiting",
+      "service",
+      "communication"
+    ]
+  },
+  "proposals": {
+    "optimize_jointly": "Placement and routing should be optimized jointly because call dependencies and shared resources couple them.",
+    "all_delay_components": "Assess queueing, processing and communication delay when planning queues and containers.",
+    "monolith_by_design": "Microservices are designed as a single centrally controlled executable without service calls.",
+    "multiplex_and_share": "A service can occur in multiple call graphs and its containers can serve several request streams."
+  }
+}

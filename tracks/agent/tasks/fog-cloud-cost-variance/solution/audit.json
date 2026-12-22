@@ -1,0 +1,30 @@
+{
+  "candidates": {
+    "cloud": {
+      "communication_s": 0.6,
+      "computation_s": 0.171875,
+      "occupancy_variance": 0.08680555555555555,
+      "objective": 0.2149652777777778
+    },
+    "hybrid": {
+      "communication_s": 10.1,
+      "computation_s": 0.640625,
+      "occupancy_variance": 0.013888888888888888,
+      "objective": 2.219131944444445
+    }
+  },
+  "preferred": {
+    "communication_s": [
+      "cloud"
+    ],
+    "computation_s": [
+      "cloud"
+    ],
+    "occupancy_variance": [
+      "hybrid"
+    ],
+    "objective": [
+      "cloud"
+    ]
+  }
+}

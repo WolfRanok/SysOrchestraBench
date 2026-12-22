@@ -1,0 +1,13 @@
+{
+  "arrival_rps": 40,
+  "per_core_service_rps": 10,
+  "strict_utilization_target": 0.85,
+  "candidates": {
+    "minimal": {
+      "fixed_cores": null
+    },
+    "symmetric": {
+      "fixed_cores": 8
+    }
+  }
+}

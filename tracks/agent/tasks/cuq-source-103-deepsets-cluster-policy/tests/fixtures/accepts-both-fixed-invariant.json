@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "actor_equivariant",
+    "critic_invariant",
+    "both_fixed_invariant"
+  ]
+}

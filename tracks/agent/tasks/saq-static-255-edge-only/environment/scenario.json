@@ -1,0 +1,18 @@
+{
+  "kind": "edge_only",
+  "processing": [
+    20,
+    50,
+    15
+  ],
+  "interstage": [
+    2,
+    0.5
+  ],
+  "edge_bw": 20,
+  "input": 1,
+  "access": {
+    "a": 10,
+    "b": 5
+  }
+}

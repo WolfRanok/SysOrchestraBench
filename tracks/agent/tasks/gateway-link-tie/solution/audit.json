@@ -1,0 +1,39 @@
+{
+  "candidates": {
+    "propagation_only": {
+      "distance_ms": [
+        8,
+        5,
+        10
+      ],
+      "selected_nodes": [
+        "F2"
+      ],
+      "selected_transmission_ms": [
+        10
+      ],
+      "actual_latency_ms": 15
+    },
+    "full_latency": {
+      "distance_ms": [
+        12,
+        15,
+        12
+      ],
+      "selected_nodes": [
+        "F1",
+        "F3"
+      ],
+      "selected_transmission_ms": [
+        4,
+        2
+      ],
+      "actual_latency_ms": 12
+    }
+  },
+  "preferred": {
+    "actual_latency_ms": [
+      "full_latency"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "central_instances": 5,
+  "central_ms": 110,
+  "distributed_ms": null,
+  "distributed_stable": false
+}

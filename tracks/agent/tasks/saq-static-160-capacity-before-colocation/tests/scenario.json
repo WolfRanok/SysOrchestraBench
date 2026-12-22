@@ -1,0 +1,31 @@
+{
+  "kind": "colocation",
+  "requirements": [
+    8000,
+    15000
+  ],
+  "capacity": {
+    "e1": 20000,
+    "e2": 30000
+  },
+  "bandwidth": 50,
+  "data_mb": 25,
+  "stage_ms": [
+    80,
+    120
+  ],
+  "plans": {
+    "same_e1": [
+      "e1",
+      "e1"
+    ],
+    "same_e2": [
+      "e2",
+      "e2"
+    ],
+    "split": [
+      "e1",
+      "e2"
+    ]
+  }
+}

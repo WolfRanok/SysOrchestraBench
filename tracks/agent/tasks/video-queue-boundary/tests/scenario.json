@@ -1,0 +1,11 @@
+{
+  "arrival": 15,
+  "intensity": [
+    2,
+    3
+  ],
+  "capacity": {
+    "central": 50,
+    "distributed": 30
+  }
+}

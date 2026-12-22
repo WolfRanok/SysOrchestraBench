@@ -1,0 +1,22 @@
+{
+  "kind": "weighted_chain",
+  "load": 12,
+  "speed": {
+    "n1": 60,
+    "n2": 90
+  },
+  "work": [
+    3,
+    5,
+    2
+  ],
+  "data": [
+    20,
+    50
+  ],
+  "bandwidth": 100,
+  "splits": {
+    "a": 0.2,
+    "b": 0.6
+  }
+}

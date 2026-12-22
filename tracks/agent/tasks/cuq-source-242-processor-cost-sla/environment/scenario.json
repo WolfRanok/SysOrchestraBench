@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "limit": 20,
+    "consolidated": {
+      "processors": 1,
+      "mean": 24
+    },
+    "distributed": {
+      "processors": 3,
+      "mean": 18
+    }
+  },
+  "proposals": {
+    "lower_latency_higher_cost": "Using more processors for lower latency can increase deployment cost.",
+    "resource_recovers_sla": "Adding processors can move a flow from missing to meeting its delay target at additional cost.",
+    "cost_guarantees_success": "Minimizing processor count always maximizes request success because it removes cross-processor traffic.",
+    "success_necessarily_cheaper": "The better success rate inherently comes with lower deployment cost."
+  }
+}

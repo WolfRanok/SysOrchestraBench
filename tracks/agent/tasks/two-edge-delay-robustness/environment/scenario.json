@@ -1,0 +1,25 @@
+{
+  "arrival": 8,
+  "payload_mb": 2,
+  "link_mbps": 4,
+  "rates": {
+    "MS1": {
+      "E1": 12,
+      "E2": 15
+    },
+    "MS2": {
+      "E1": 10,
+      "E2": 15
+    }
+  },
+  "candidates": {
+    "colocated": {
+      "MS1": "E2",
+      "MS2": "E2"
+    },
+    "distributed": {
+      "MS1": "E2",
+      "MS2": "E1"
+    }
+  }
+}

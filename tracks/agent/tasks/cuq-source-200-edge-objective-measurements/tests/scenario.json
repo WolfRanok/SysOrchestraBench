@@ -1,0 +1,23 @@
+{
+  "facts": {
+    "arrival": 3,
+    "node_rate": 12,
+    "intensity": 2,
+    "balance_resources": [
+      "cpu",
+      "storage"
+    ],
+    "aggregation": "variance",
+    "node_power_inputs": [
+      "idle",
+      "busy",
+      "cpu_utilization"
+    ]
+  },
+  "proposals": {
+    "inverted_service_rate": "Compute service rate as intensity divided by node compute rate.",
+    "load_drives_wait": "Use arrival rate divided by service rate as the service intensity governing waiting delay.",
+    "constant_max_power": "Use the static sum of node maximum power as the optimization's energy measure.",
+    "variance_for_balance": "Measure balance using CPU and storage utilization variance across all nodes."
+  }
+}

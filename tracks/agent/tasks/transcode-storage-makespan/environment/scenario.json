@@ -1,0 +1,38 @@
+{
+  "work": [
+    20,
+    50,
+    40,
+    10
+  ],
+  "payload_gb": [
+    100,
+    120,
+    80
+  ],
+  "bandwidth_gb_s": 100,
+  "speed": {
+    "premium": 50,
+    "weak1": 25,
+    "weak2": 25
+  },
+  "storage_slots": {
+    "premium": 2,
+    "weak1": 3,
+    "weak2": 3
+  },
+  "candidates": {
+    "concentrated": [
+      "weak1",
+      "premium",
+      "premium",
+      "weak2"
+    ],
+    "distributed": [
+      "weak1",
+      "weak1",
+      "weak2",
+      "weak2"
+    ]
+  }
+}

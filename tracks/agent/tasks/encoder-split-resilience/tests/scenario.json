@@ -1,0 +1,25 @@
+{
+  "arrival": 15,
+  "rate_per_core": 10,
+  "decoder_cores": 2,
+  "decoder_node": "v1",
+  "remote_hop_ms": 20,
+  "candidates": {
+    "vertical": {
+      "v1": [
+        2,
+        1
+      ]
+    },
+    "horizontal": {
+      "v2": [
+        1,
+        0.5
+      ],
+      "v3": [
+        1,
+        0.5
+      ]
+    }
+  }
+}

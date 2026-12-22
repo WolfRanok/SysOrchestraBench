@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "colocated": {
+      "communication_cost": 0,
+      "cpu_variance": 0.2222222222222222
+    },
+    "distributed": {
+      "communication_cost": 10.5,
+      "cpu_variance": 0
+    }
+  },
+  "preferred": {
+    "communication_cost": [
+      "colocated"
+    ],
+    "cpu_variance": [
+      "distributed"
+    ]
+  }
+}

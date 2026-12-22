@@ -1,0 +1,22 @@
+{
+  "current_pods": 4,
+  "target_utilization": 0.75,
+  "usage": {
+    "cpu": 720,
+    "memory": 680
+  },
+  "per_pod_request": {
+    "cpu": 200,
+    "memory": 180
+  },
+  "pod_hourly_usd": 0.05,
+  "candidates": {
+    "multi_metric": {
+      "cpu": 0.7,
+      "memory": 0.3
+    },
+    "cpu_only": {
+      "cpu": 1
+    }
+  }
+}

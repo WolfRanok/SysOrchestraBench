@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "refine_before_aggregate",
+    "aggregation_hides_split",
+    "louvain_faster_by_design"
+  ]
+}

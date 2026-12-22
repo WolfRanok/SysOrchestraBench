@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "marginal_delay_policy": "max_saving",
+    "delay_target": "per_request_max_path",
+    "cores": 2,
+    "rate_per_core": 5,
+    "incoming": [
+      {
+        "rps": 12,
+        "percent": 50
+      },
+      {
+        "rps": 8,
+        "percent": 25
+      }
+    ],
+    "same_service_node_preference": "queue_aggregation"
+  },
+  "proposals": {
+    "probability_weighted_aggregation": "The demonstrated downstream load is eight requests per second after weighting each predecessor stream by its transfer probability.",
+    "load_below_capacity": "The modeled queue requires aggregate arrival rate strictly below processing capacity; the sample center meets that requirement.",
+    "same_service_for_dependency_links": "The same-service preference is specifically intended to eliminate propagation delay among different dependent services.",
+    "provision_by_stay_saving": "Allocate extra cores to the greatest marginal node-stay improvements while working toward each request's delay limit."
+  }
+}

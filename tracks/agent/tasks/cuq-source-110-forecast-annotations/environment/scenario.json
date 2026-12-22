@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "history_backend": "prometheus",
+    "forecast_model": "arima",
+    "forecast_sink": "deployment_annotations",
+    "decision_maker": "rl_policy",
+    "forecast_consumer": "rl_observations",
+    "evaluation": [
+      "faster_learning",
+      "higher_reward"
+    ],
+    "universally_best_forecaster": null
+  },
+  "proposals": {
+    "estimator_scales_directly": "Let the forecast component bypass the RL policy and adjust replicas itself.",
+    "lstm_universally_best": "The study establishes LSTM as the best predictor for every evaluated microservice.",
+    "annotate_forecasts": "Fetch service time-series from Prometheus, forecast with a model such as ARIMA, and annotate the target Kubernetes Deployment.",
+    "forecast_in_observation": "Supply the forecasts as RL observations to improve adaptation; the study reports faster learning and higher reward."
+  }
+}

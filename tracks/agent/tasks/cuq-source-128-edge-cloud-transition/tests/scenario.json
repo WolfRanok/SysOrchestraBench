@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "locations": [
+      "edge",
+      "cloud"
+    ],
+    "weighting": "source_times_destination",
+    "successor_cloud_probability": 1,
+    "processing_scope": "successor_only",
+    "cloud_edge_transfer": "destination_weighted",
+    "cloud_internal_transfer_ms": 0
+  },
+  "proposals": {
+    "weighted_edge_transfer": "For cloud-to-edge, add successor execution and the transmission time averaged over the selected edge destinations.",
+    "cloud_successor_terms": "When the successor is guaranteed to run in the cloud, retain only edge-to-cloud and cloud-to-cloud.",
+    "charge_previous_execution": "Include the predecessor's execution time in the edge-to-cloud transition cost.",
+    "four_weight_terms": "The full mean uses one term per ordered edge/cloud pair, each weighted by the product of the source and destination probabilities."
+  }
+}

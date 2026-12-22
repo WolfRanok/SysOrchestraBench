@@ -1,0 +1,25 @@
+{
+  "plans": {
+    "conservative": {
+      "target_rate_req_per_hour": 225,
+      "instances": 12,
+      "capacity_req_per_hour": 240,
+      "unserved_requests": 50,
+      "deployment_cost": 0,
+      "maintenance_cost": 240,
+      "penalty_cost": 25000,
+      "total_cost": 25240
+    },
+    "robust": {
+      "target_rate_req_per_hour": 275,
+      "instances": 14,
+      "capacity_req_per_hour": 280,
+      "unserved_requests": 10,
+      "deployment_cost": 200,
+      "maintenance_cost": 280,
+      "penalty_cost": 5000,
+      "total_cost": 5480
+    }
+  },
+  "selected_plan": "robust"
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "aggressive": {
+      "high_demand_cost": 18,
+      "low_demand_cost": 10
+    },
+    "conservative": {
+      "high_demand_cost": 10.8,
+      "low_demand_cost": 10.8
+    }
+  },
+  "preferred": {
+    "high_demand_cost": [
+      "conservative"
+    ],
+    "low_demand_cost": [
+      "aggressive"
+    ]
+  }
+}

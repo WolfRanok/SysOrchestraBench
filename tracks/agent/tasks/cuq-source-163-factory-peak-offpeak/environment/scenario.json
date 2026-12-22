@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "throughput_constraint": true,
+    "core_policy": "max_marginal_stay_delay_reduction",
+    "node_signals": [
+      "remaining_bandwidth",
+      "node_resources",
+      "propagation"
+    ],
+    "same_service_aggregation": true,
+    "complexity_factors": [
+      "request_count",
+      "provisioning_iterations",
+      "candidate_nodes",
+      "preallocated_cores",
+      "shortest_paths"
+    ]
+  },
+  "proposals": {
+    "routing_complexity_cores": "In addition to requests and provisioning/evaluation work, CDRA's shortest path work depends on preallocated core granularity.",
+    "marginal_cores": "Give the next core to the instance whose node-stay time falls most.",
+    "load_and_aggregation": "Consider node and link resources and prefer hosts with instances of the same service to promote aggregation.",
+    "assume_migration_harmless": "Treat off-peak migration as uniformly harmless to throughput instead of checking this effect."
+  }
+}

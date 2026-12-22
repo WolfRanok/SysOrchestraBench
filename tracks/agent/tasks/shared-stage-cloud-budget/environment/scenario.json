@@ -1,0 +1,11 @@
+{
+  "requests": [
+    60,
+    40
+  ],
+  "rate_per_replica": 50,
+  "cloud_ms": 25,
+  "resources": 4,
+  "cost_per_resource_ms": 2e-05,
+  "budget_per_s": 0.15
+}

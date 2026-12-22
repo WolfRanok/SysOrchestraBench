@@ -1,0 +1,20 @@
+{
+  "initial": 0,
+  "demand": [
+    8,
+    3
+  ],
+  "spike_instances": 8,
+  "deploy_usd": 20,
+  "maintain_usd_per_hour": 5,
+  "candidates": {
+    "aggressive": [
+      8,
+      3
+    ],
+    "headroom": [
+      8,
+      8
+    ]
+  }
+}

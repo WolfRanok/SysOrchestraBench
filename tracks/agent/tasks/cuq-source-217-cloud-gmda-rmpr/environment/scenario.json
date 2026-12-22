@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "first": "gmda",
+    "second": "rmpr",
+    "prefer_single_processor": true,
+    "split_when_cpu_insufficient": true,
+    "route_kind": "probabilistic",
+    "delay_parts": [
+      "queue",
+      "processing",
+      "communication"
+    ],
+    "pooling_basis": "shared_mmc_and_expanded_capacity"
+  },
+  "proposals": {
+    "pooling_supports_multiple_replicas": "The theoretical queue pooling and container expansion results support deploying multiple instances and probabilistically routing traffic among them.",
+    "deterministic_fixed_backend": "The routing stage maps each request flow deterministically to a preselected service instance.",
+    "joint_delay_model": "Use the joint queueing model to account for waiting, processing and communication when deciding placements and forwarding.",
+    "prefer_colocation_fallback_split": "Prefer a single processor when it can hold the requested service containers; otherwise allow a split."
+  }
+}

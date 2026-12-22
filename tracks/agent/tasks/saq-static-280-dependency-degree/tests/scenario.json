@@ -1,0 +1,11 @@
+{
+  "kind": "dependency",
+  "resident": [
+    "user_auth",
+    "data_storage"
+  ],
+  "dependency": {
+    "user_auth": 0,
+    "data_storage": 1
+  }
+}

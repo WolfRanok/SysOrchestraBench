@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "node_branch": "gru",
+    "service_branch": "linear",
+    "memory_lifetime": "within_slot",
+    "reset_boundary": "slot_start",
+    "node_inputs": [
+      "memory",
+      "storage"
+    ],
+    "latency_count": "final_slot_assignment_count",
+    "track_diminishing_cpu_frequency": false
+  },
+  "proposals": {
+    "predict_from_cpu_frequency": "The GRU mainly tracks diminishing CPU frequency and knows final compute latency before all jobs are placed.",
+    "condition_on_slot_history": "Use a GRU over slow node features to include cumulative placement history when scheduling later jobs in the same slot.",
+    "separate_fast_features": "Use a separate linear path for rapidly changing per-service inputs.",
+    "reset_at_slot_boundary": "Reset recurrent state at the start of a new slot rather than carrying prior-slot assignment history forward."
+  }
+}

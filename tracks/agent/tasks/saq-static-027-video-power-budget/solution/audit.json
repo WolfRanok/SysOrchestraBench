@@ -1,0 +1,15 @@
+{
+  "plans": {
+    "a": {
+      "delay_s": 0.232191919,
+      "power_w": 531.25,
+      "feasible": false
+    },
+    "b": {
+      "delay_s": 0.291666667,
+      "power_w": 472.65625,
+      "feasible": false
+    }
+  },
+  "selected": null
+}

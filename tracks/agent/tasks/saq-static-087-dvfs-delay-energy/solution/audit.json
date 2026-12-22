@@ -1,0 +1,13 @@
+{
+  "plans": {
+    "a": {
+      "delay_ms": 95.99175,
+      "watts": 189.7
+    },
+    "b": {
+      "delay_ms": 94.848,
+      "watts": 185.2
+    }
+  },
+  "selected": "b"
+}

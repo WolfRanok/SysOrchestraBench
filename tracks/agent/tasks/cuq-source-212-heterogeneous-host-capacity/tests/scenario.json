@@ -1,0 +1,33 @@
+{
+  "facts": {
+    "hosts": [
+      [
+        8,
+        12
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    "replica": [
+      2,
+      3
+    ],
+    "used": [
+      4,
+      9
+    ],
+    "resources": [
+      "cpu",
+      "ram"
+    ],
+    "objective": "request_delay"
+  },
+  "proposals": {
+    "both_limit_replica_count": "Check a replica's CPU and RAM together against the host's remaining budgets.",
+    "bound_total_host_usage": "Require summed CPU and memory for all colocated instances to stay within the respective host capacities.",
+    "utilization_is_primary": "Maximize host utilization as the primary objective, with latency secondary.",
+    "homogeneous_hosts": "Assume each host has identical CPU and RAM capacity."
+  }
+}

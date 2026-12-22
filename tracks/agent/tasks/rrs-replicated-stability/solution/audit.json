@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "specialized": {
+      "hourly_cost": 1,
+      "response_ms": 1015,
+      "worst_remaining_chain_rps": 0
+    },
+    "replicated": {
+      "hourly_cost": 0.9,
+      "response_ms": null,
+      "worst_remaining_chain_rps": 5
+    }
+  },
+  "preferred": {
+    "hourly_cost": [
+      "replicated"
+    ],
+    "response_ms": [
+      "specialized"
+    ],
+    "worst_remaining_chain_rps": [
+      "replicated"
+    ]
+  }
+}

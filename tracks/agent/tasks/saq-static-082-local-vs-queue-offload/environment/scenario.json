@@ -1,0 +1,7 @@
+{
+  "kind": "offload",
+  "local_ms": 250,
+  "network_ms": 40,
+  "processing_ms": 50,
+  "load": 15
+}

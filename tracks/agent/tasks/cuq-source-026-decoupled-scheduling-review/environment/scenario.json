@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "identified_gaps": [
+      "decoupled_modules",
+      "placement_then_routing"
+    ],
+    "heterogeneous_nodes_excluded": false,
+    "heuristics_require_complete_state": false
+  },
+  "proposals": {
+    "decoupled_hurts_joint_search": "Separating placement and routing can miss global solutions because the decisions interact.",
+    "complete_state_required": "The review finds heuristics unusable because they always require full topology and state beforehand.",
+    "sequential_misses_coupling": "The existing two-phase methods usually fixed placement first, then routed without reconsidering it.",
+    "heterogeneity_is_main_gap": "Prior RL was chiefly limited by an assumption of identical edge nodes."
+  }
+}

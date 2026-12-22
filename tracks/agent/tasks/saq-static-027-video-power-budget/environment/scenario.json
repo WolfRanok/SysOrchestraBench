@@ -1,0 +1,42 @@
+{
+  "kind": "video",
+  "load": 12,
+  "rates": [
+    20,
+    18
+  ],
+  "data": 2,
+  "bandwidth": {
+    "n1-n2": 100,
+    "n2-n3": 80,
+    "n1-n3": 90
+  },
+  "node_cpu": 64,
+  "cpu": [
+    10,
+    15
+  ],
+  "idle": 100,
+  "busy": 350,
+  "background": {
+    "n1": 0.1,
+    "n2": 0.05,
+    "n3": 0.15
+  },
+  "limit_w": 450,
+  "plans": {
+    "a": {
+      "origin": "n1",
+      "split": {
+        "n2": 0.4,
+        "n3": 0.6
+      }
+    },
+    "b": {
+      "origin": "n2",
+      "split": {
+        "n2": 1
+      }
+    }
+  }
+}

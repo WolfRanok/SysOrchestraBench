@@ -1,0 +1,33 @@
+{
+  "capacity": 16,
+  "rate": 20,
+  "hop_ms": 20,
+  "candidates": {
+    "concentrated": {
+      "arrival": 120,
+      "hosts": [
+        1,
+        1,
+        1
+      ],
+      "cores": [
+        8,
+        8,
+        8
+      ]
+    },
+    "dedicated": {
+      "arrival": 240,
+      "hosts": [
+        1,
+        2,
+        3
+      ],
+      "cores": [
+        16,
+        16,
+        16
+      ]
+    }
+  }
+}

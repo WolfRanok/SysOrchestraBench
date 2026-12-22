@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "joint_latency_objective",
+    "even_routing_symmetry",
+    "merge_and_scale",
+    "communication_exclusive"
+  ]
+}

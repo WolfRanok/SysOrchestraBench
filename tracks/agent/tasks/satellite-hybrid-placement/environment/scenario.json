@@ -1,0 +1,30 @@
+{
+  "work_bits": [
+    20000,
+    100000
+  ],
+  "payload_bits": 5000,
+  "link_bits_per_ms": 500,
+  "distance_km": 9000,
+  "light_km_per_ms": 300,
+  "nodes": {
+    "A": [
+      2000,
+      10
+    ],
+    "B": [
+      500,
+      3
+    ]
+  },
+  "candidates": {
+    "consolidated": [
+      "A",
+      "A"
+    ],
+    "hybrid": [
+      "B",
+      "A"
+    ]
+  }
+}

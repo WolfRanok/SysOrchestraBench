@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "fog": {
+      "computation_s": 2,
+      "communication_s": 4,
+      "hourly_cost_usd": 0.2
+    },
+    "cloud": {
+      "computation_s": 0.5,
+      "communication_s": 0.4,
+      "hourly_cost_usd": 0.45
+    }
+  },
+  "preferred": {
+    "computation_s": [
+      "cloud"
+    ],
+    "communication_s": [
+      "cloud"
+    ],
+    "hourly_cost_usd": [
+      "fog"
+    ]
+  }
+}

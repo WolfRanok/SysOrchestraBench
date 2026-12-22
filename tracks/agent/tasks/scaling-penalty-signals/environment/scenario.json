@@ -1,0 +1,11 @@
+{
+  "threshold_ms": 250,
+  "observed_ms": 280,
+  "running": 3,
+  "desired": 4,
+  "consecutive_noops": 3,
+  "candidates": {
+    "cost_aware": "replica_mismatch",
+    "latency_aware": "latency_violation"
+  }
+}

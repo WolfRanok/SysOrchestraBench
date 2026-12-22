@@ -1,0 +1,34 @@
+{
+  "chain_slo_ms": 250,
+  "cost_numerator": 1000,
+  "candidates": {
+    "balanced": {
+      "partial_slo_ms": [
+        125,
+        125
+      ],
+      "observed_ms": [
+        120,
+        128
+      ],
+      "qos": [
+        1,
+        0.996
+      ]
+    },
+    "asymmetric": {
+      "partial_slo_ms": [
+        100,
+        150
+      ],
+      "observed_ms": [
+        95,
+        145
+      ],
+      "qos": [
+        1,
+        1
+      ]
+    }
+  }
+}

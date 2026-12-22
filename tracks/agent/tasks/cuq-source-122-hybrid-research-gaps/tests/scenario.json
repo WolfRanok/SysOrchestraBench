@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "prior_gap": "neglected_workflow_dependencies",
+    "prior_network_problem": "not_comprehensively_solved",
+    "model": "multi_constraint_bqp",
+    "agent_choices": [
+      "dqn",
+      "reinforce"
+    ],
+    "objectives": [
+      "execution_time",
+      "resource_consumption",
+      "load_balance"
+    ]
+  },
+  "proposals": {
+    "reinforce_only": "The proposal exclusively uses REINFORCE and establishes its superiority in every case.",
+    "network_already_solved": "Prior work fully solved communication optimization; the new model simply adds compute cost.",
+    "multi_constraint_agents": "Use a multi-constrained model with DQN and REINFORCE as alternatives to address time, consumption and balance.",
+    "workflow_gap": "Many earlier schedulers overlook workflow dependencies between containers, which the BQP explicitly represents."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "heuristic": "counts",
+    "policy": "one_instance_per_action",
+    "feedback": [
+      "latency",
+      "load_variance",
+      "invalid_actions",
+      "completion"
+    ],
+    "training": "complete_monte_carlo_trajectory"
+  },
+  "proposals": {
+    "collect_full_request": "In this implementation collect the complete sequential request trajectory before the Monte Carlo policy update.",
+    "heuristic_picks_hosts": "The scaling heuristic fixes physical servers and leaves only routing to RSPPO.",
+    "bundle_atomic_deploy": "Reward shaping changes the action into one atomic deployment of multiple replicas.",
+    "intermediate_feedback": "Provide per-action feedback for delay, imbalance and invalid placements before completing a full chain."
+  }
+}

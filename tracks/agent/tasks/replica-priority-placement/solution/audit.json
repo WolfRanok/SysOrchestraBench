@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "latency_first": {
+      "average_cost_per_replica": 10,
+      "average_latency_ms": 30
+    },
+    "cost_first": {
+      "average_cost_per_replica": 4,
+      "average_latency_ms": 90
+    }
+  },
+  "preferred": {
+    "average_cost_per_replica": [
+      "cost_first"
+    ],
+    "average_latency_ms": [
+      "latency_first"
+    ]
+  }
+}

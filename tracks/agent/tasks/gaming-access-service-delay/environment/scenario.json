@@ -1,0 +1,15 @@
+{
+  "arrival": 12,
+  "instances": 2,
+  "intensity": 2,
+  "candidates": {
+    "near": [
+      5,
+      30
+    ],
+    "fast": [
+      25,
+      50
+    ]
+  }
+}

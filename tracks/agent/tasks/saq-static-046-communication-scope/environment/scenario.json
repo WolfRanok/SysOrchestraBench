@@ -1,0 +1,14 @@
+{
+  "kind": "transfer",
+  "data": 150,
+  "bandwidth": {
+    "node": 500,
+    "fog": 100,
+    "cloud": 25
+  },
+  "plans": {
+    "same": "node",
+    "fog": "fog",
+    "cloud": "cloud"
+  }
+}

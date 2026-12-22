@@ -1,0 +1,13 @@
+{
+  "kind": "marginal",
+  "arrival": 20,
+  "rate": 10,
+  "resource": 5,
+  "delay_cost": 1,
+  "candidates": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "arrival_rps": 10,
+  "hop_ms": 20,
+  "core_cost": 10,
+  "node_cost": 100,
+  "cores_per_processor": 20,
+  "services": {
+    "S1": [
+      2,
+      8
+    ],
+    "S2": [
+      5,
+      5
+    ],
+    "S3": [
+      5,
+      4
+    ]
+  },
+  "chain": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "candidates": {
+    "distributed": {
+      "S1": "v1",
+      "S2": "v2",
+      "S3": "v1"
+    },
+    "colocated": {
+      "S1": "v1",
+      "S2": "v1",
+      "S3": "v1"
+    }
+  }
+}

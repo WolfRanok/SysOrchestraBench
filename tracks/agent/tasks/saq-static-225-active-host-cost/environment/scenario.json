@@ -1,0 +1,19 @@
+{
+  "kind": "consolidate",
+  "capacity": 10,
+  "fixed": [
+    50,
+    60
+  ],
+  "variable": 5,
+  "plans": {
+    "split": [
+      5,
+      5
+    ],
+    "packed": [
+      10,
+      0
+    ]
+  }
+}

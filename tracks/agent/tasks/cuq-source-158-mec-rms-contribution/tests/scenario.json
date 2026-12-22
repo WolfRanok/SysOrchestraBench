@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "service_properties": [
+      "cohesive",
+      "loosely_coupled",
+      "expandable",
+      "maintainable"
+    ],
+    "decisions": [
+      "deployment",
+      "routing"
+    ],
+    "replica_model": "multiple",
+    "objective": "request_delay"
+  },
+  "proposals": {
+    "cloud_energy_primary": "The primary goal is cloud-offload energy saving, with microservices used mainly as packaging.",
+    "joint_rms_decisions": "RMS DDPG jointly addresses service deployment and request routing.",
+    "include_multiple_replicas": "Model multiple instances of the same service to support parallel demand beyond single-instance formulations.",
+    "edge_adaptability": "Cohesion, loose coupling, straightforward expansion and maintenance make microservices suited to dynamic edge environments."
+  }
+}

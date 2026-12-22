@@ -1,0 +1,14 @@
+{
+  "delay_ms": [
+    10,
+    30
+  ],
+  "cores": [
+    2,
+    6
+  ],
+  "candidates": {
+    "latency_focused": 0.8,
+    "resource_aware": 0.2
+  }
+}

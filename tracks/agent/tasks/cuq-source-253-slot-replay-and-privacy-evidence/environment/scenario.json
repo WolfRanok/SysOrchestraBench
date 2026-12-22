@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "replay": "per_slot",
+    "state_inputs": [
+      "placement",
+      "current_requests",
+      "actual_queue"
+    ],
+    "future_forecast": false,
+    "privacy_and_overhead_measured": false,
+    "first": "previous_awt_gain",
+    "later": "slot_best_awt"
+  },
+  "proposals": {
+    "privacy_cost_established": "The evaluation establishes a measured privacy and training-overhead trade-off.",
+    "compare_awt_across_iterations": "Use recent waiting-time improvement initially and the best waiting time for that slot in later rewards.",
+    "slot_specific_replay": "Use separate replay buffers to learn deployment behavior under different time-slot conditions.",
+    "state_forecasts_future_arrivals": "Treat the queued requests in state as an explicit forecast of future arrivals."
+  }
+}

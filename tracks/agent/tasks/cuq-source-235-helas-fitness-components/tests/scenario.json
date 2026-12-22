@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "arrivals": 12,
+    "rate_per_core": 6,
+    "before_cores": 2,
+    "after_cores": 3,
+    "graph_delay_before": 32,
+    "graph_delay_after_isolated_link_improvement": 28,
+    "service_time": "one_over_fixed_per_service_core_rate",
+    "queue_depends_on": [
+      "routed_arrival",
+      "core_count"
+    ],
+    "method": "heuristic"
+  },
+  "proposals": {
+    "separate_waiting_and_service": "Service time is constant for the service; the wait still depends on core allocation and routing.",
+    "cores_restore_stability": "Adding cores can restore strict queue stability when routed demand reaches the original capacity.",
+    "polynomial_global_guarantee": "The genetic and local search combination guarantees a globally optimal deployment in polynomial time.",
+    "delay_reduction_raises_fitness": "Reducing a positive-weight delay term while holding other terms constant increases reciprocal fitness."
+  }
+}

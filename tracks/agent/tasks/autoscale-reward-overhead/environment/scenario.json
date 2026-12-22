@@ -1,0 +1,18 @@
+{
+  "partial_slo_ms": 100,
+  "preferred_percent": 75,
+  "candidates": {
+    "vertical": {
+      "response_ms": 95,
+      "utilization_percent": 80,
+      "hourly_units": 22,
+      "allocator_units": 15
+    },
+    "horizontal": {
+      "response_ms": 90,
+      "utilization_percent": 65,
+      "hourly_units": 30,
+      "allocator_units": 0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "consolidated": {
+      "hA_containers": 1,
+      "hC_v2_response_ms": 111.11111111111113,
+      "r2_response_ms": 326.11111111111114
+    },
+    "distributed": {
+      "hA_containers": 2,
+      "hC_v2_response_ms": 71.42857142857143,
+      "r2_response_ms": 157.64069264069266
+    }
+  },
+  "preferred": {
+    "hA_containers": [
+      "consolidated"
+    ],
+    "hC_v2_response_ms": [
+      "distributed"
+    ],
+    "r2_response_ms": [
+      "distributed"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "clustered": {
+      "mean_latency_ms": 516.6666666666667,
+      "meets_cap": false,
+      "node_load_variance": 0.06399999999999999
+    },
+    "spread": {
+      "mean_latency_ms": 950,
+      "meets_cap": false,
+      "node_load_variance": 0.01571111111111111
+    }
+  },
+  "preferred": {
+    "mean_latency_ms": [
+      "clustered"
+    ],
+    "meets_cap": [
+      "clustered",
+      "spread"
+    ],
+    "node_load_variance": [
+      "spread"
+    ]
+  }
+}

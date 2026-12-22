@@ -1,0 +1,22 @@
+{
+  "arrival": 10,
+  "rate": 6,
+  "cores": [
+    2,
+    3
+  ],
+  "hop_ms": 15,
+  "host_usd": 0.06,
+  "container_usd": 0.015,
+  "sla_ms": 300,
+  "candidates": {
+    "colocated": [
+      "A",
+      "A"
+    ],
+    "dedicated": [
+      "A",
+      "B"
+    ]
+  }
+}

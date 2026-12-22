@@ -1,0 +1,30 @@
+{
+  "candidates": {
+    "colocated": {
+      "hosts_used": 2,
+      "expected_communication_ms": 0,
+      "capacity_feasible": false,
+      "response_ms": null
+    },
+    "distributed": {
+      "hosts_used": 4,
+      "expected_communication_ms": 20,
+      "capacity_feasible": true,
+      "response_ms": 567.4964953230821
+    }
+  },
+  "preferred": {
+    "hosts_used": [
+      "colocated"
+    ],
+    "expected_communication_ms": [
+      "colocated"
+    ],
+    "capacity_feasible": [
+      "distributed"
+    ],
+    "response_ms": [
+      "distributed"
+    ]
+  }
+}

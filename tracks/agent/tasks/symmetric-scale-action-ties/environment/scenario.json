@@ -1,0 +1,7 @@
+{
+  "stages": 3,
+  "hosts": 3,
+  "initial_per_stage": 2,
+  "increment": 1,
+  "hourly": 0.05
+}

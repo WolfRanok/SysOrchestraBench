@@ -1,0 +1,28 @@
+{
+  "facts": {
+    "nodes_per_instance": 1,
+    "require_type_support": true,
+    "bandwidth_scopes": [
+      "distinct_nodes_same_environment",
+      "different_environments"
+    ],
+    "occupancy_limits": {
+      "fog": {
+        "cpu": 80,
+        "memory": 85
+      },
+      "cloud": {
+        "cpu": 90,
+        "memory": 90
+      }
+    },
+    "occupancy_scope": "per_node",
+    "memory_overcommit": false
+  },
+  "proposals": {
+    "focus_on_intranode_links": "Apply the main bandwidth bound to co-located service pairs within one node and treat traffic between nodes as secondary.",
+    "global_memory_average": "Allow memory overcommit on one node as long as average memory occupancy system-wide is below the global threshold.",
+    "unique_compatible": "Assign each instance to exactly one node that supports its service type.",
+    "provider_occupancy": "Enforce both CPU and memory occupancy ceilings on each node using the hosting provider's thresholds."
+  }
+}

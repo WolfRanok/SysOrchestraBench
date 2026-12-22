@@ -1,0 +1,34 @@
+{
+  "facts": {
+    "chain_percent": [
+      25,
+      75
+    ],
+    "chain_delay": [
+      10,
+      22
+    ],
+    "load": 16,
+    "cores": 2,
+    "rate_per_core": 8,
+    "path_optimizer": "joint",
+    "service_speed": "fixed",
+    "same_host_delay": 0,
+    "distances": [
+      2,
+      4
+    ],
+    "link_delays": [
+      3,
+      6
+    ],
+    "complexity": "np_hard_facility_and_knapsack"
+  },
+  "proposals": {
+    "independent_optimization_preserves_global_quality": "The model splits deployment and routing into independent problems and proves that this preserves global quality.",
+    "fixed_service_and_locality": "Per-core service rate stays fixed; with the probe's transfer model colocated communication is zero and inter-host delay scales with distance.",
+    "np_hard_combined_problem": "Facility-location and knapsack structure makes the joint problem NP-hard, motivating the heuristic.",
+    "weighted_mean": "Weight chain delays by their request probabilities, giving graph delay 19 in the probe.",
+    "strict_stability": "A queue at the stated load has utilization one and no stable finite steady-state response."
+  }
+}

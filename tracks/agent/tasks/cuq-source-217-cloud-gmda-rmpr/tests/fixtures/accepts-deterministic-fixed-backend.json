@@ -1,0 +1,8 @@
+{
+  "selected": [
+    "prefer_colocation_fallback_split",
+    "joint_delay_model",
+    "pooling_supports_multiple_replicas",
+    "deterministic_fixed_backend"
+  ]
+}

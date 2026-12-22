@@ -1,0 +1,15 @@
+{
+  "latency_base": 50,
+  "cubic_coefficient": 0.01,
+  "penalty_ms": 5000,
+  "policies": {
+    "forecast": [
+      65,
+      0.02
+    ],
+    "ppo": [
+      80,
+      0.005
+    ]
+  }
+}

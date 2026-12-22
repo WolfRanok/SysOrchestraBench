@@ -1,0 +1,15 @@
+{
+  "audit_hours": 1,
+  "site_count": 5,
+  "forecast_req_per_hour": 200,
+  "observed_req_per_hour": 290,
+  "instance_capacity_req_per_hour": 20,
+  "existing_instances": 12,
+  "safety_margin_req_per_hour_per_site": {
+    "conservative": 5,
+    "robust": 15
+  },
+  "deployment_cost_per_new_instance": 100,
+  "maintenance_cost_per_instance_hour": 20,
+  "penalty_cost_per_unserved_request": 500
+}

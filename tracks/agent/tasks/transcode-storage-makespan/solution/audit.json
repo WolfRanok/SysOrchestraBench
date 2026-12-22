@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "concentrated": {
+      "makespan_s": 4.8,
+      "premium_storage_utilization": 1
+    },
+    "distributed": {
+      "makespan_s": 6,
+      "premium_storage_utilization": 0
+    }
+  },
+  "preferred": {
+    "makespan_s": [
+      "concentrated"
+    ],
+    "premium_storage_utilization": [
+      "distributed"
+    ]
+  }
+}

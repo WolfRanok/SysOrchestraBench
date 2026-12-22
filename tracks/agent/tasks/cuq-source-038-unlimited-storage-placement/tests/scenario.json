@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "primary_speed": 30,
+    "secondary_speed": 20,
+    "cross_payload": 6,
+    "link_bandwidth": 10000,
+    "local_transfer": 0,
+    "objective": "makespan",
+    "selection": "rank_compute_speed"
+  },
+  "proposals": {
+    "rank_by_compute": "The OMDD-US ranking step identifies the server that minimizes every task's compute time.",
+    "utilization_proof": "The proof works because it optimizes resource utilization and rules out resource bottlenecks.",
+    "fast_link_still_costs": "Even a very fast finite link adds a positive transfer cost that the co-located plan avoids.",
+    "split_cannot_improve": "A split cannot beat placement entirely on the fastest server under these assumptions."
+  }
+}

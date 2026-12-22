@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "task_unit": "end_to_end_chain",
+    "inner_split": "train",
+    "outer_split": "test",
+    "outer_relation": "same_task",
+    "goal": "rapid_adaptation",
+    "inner_steps": "few"
+  },
+  "proposals": {
+    "few_step_adaptation": "Learn an initialization suitable for rapid task-specific convergence in a few gradient steps.",
+    "define_task_by_chain": "Treat an end-to-end microservice chain as the task unit.",
+    "outer_uses_training_split": "Score the outer update directly on the tasks' training splits without first evaluating adapted weights on held-out data.",
+    "outer_cross_task": "Score each adapted model on a random other task's training data."
+  }
+}

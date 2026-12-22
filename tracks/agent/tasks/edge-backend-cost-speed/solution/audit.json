@@ -1,0 +1,14 @@
+{
+  "candidates": {
+    "X": {
+      "hourly_cost_usd": 0.05,
+      "execution_time_ms": 80
+    },
+    "Y": {
+      "hourly_cost_usd": 0.12,
+      "execution_time_ms": 40
+    }
+  },
+  "lowest_cost_candidate": "X",
+  "fastest_candidate": "Y"
+}

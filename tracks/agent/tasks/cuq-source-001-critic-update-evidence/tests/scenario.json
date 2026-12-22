@@ -1,0 +1,15 @@
+{
+  "facts": {
+    "ppo_stability": "clipped_surrogate",
+    "critic_ratio_confirmed": false,
+    "actor_output": "policy",
+    "q": 9,
+    "v": 6
+  },
+  "proposals": {
+    "actor_outputs_advantage": "The actor directly outputs the advantage estimate.",
+    "advantage_baseline": "Q minus V measures the action's value relative to its state baseline; it is used to reduce gradient variance.",
+    "shared_weights_stabilize_ppo": "PPO's defining stabilization in this comparison is shared actor/critic weights.",
+    "critic_ratio_confirmed": "The evidence confirms an update based on the quotient of previous and current state values."
+  }
+}

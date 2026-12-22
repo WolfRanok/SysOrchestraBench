@@ -1,0 +1,30 @@
+{
+  "candidates": {
+    "concentrated": {
+      "communication_ms": 0,
+      "m1_queue_ms": 8.924527146967007,
+      "nominal_response_ms": 176.773581440901,
+      "fits_processors": false
+    },
+    "dedicated": {
+      "communication_ms": 40,
+      "m1_queue_ms": 2.5571732304467494,
+      "nominal_response_ms": 197.67151969134025,
+      "fits_processors": true
+    }
+  },
+  "preferred": {
+    "communication_ms": [
+      "concentrated"
+    ],
+    "m1_queue_ms": [
+      "dedicated"
+    ],
+    "nominal_response_ms": [
+      "concentrated"
+    ],
+    "fits_processors": [
+      "dedicated"
+    ]
+  }
+}

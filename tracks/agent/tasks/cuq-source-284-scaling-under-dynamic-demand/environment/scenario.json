@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "peak_mean": 60,
+    "upper": 50,
+    "lull_surplus": true,
+    "static_advantage": false,
+    "dynamic_trigger": "current_traffic",
+    "controlled": [
+      "active_core_cost",
+      "mean_request_latency"
+    ]
+  },
+  "proposals": {
+    "historical_static_is_superior": "Long-run historical data makes fixed plans generally more effective under live fluctuations.",
+    "adjust_to_current_traffic": "Change the active replica count to match current rather than frozen historical demand.",
+    "balance_cost_and_latency": "Balance active compute cost against mean request response delay.",
+    "static_has_peak_and_lull_costs": "Static plans can miss latency at peaks and retain excess paid capacity at lulls."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "candidates": {
+    "cost_aware": {
+      "immediate_reward": -3,
+      "policy_trigger": "replica_mismatch"
+    },
+    "latency_aware": {
+      "immediate_reward": -750,
+      "policy_trigger": "latency_violation"
+    }
+  },
+  "preferred": {
+    "immediate_reward": [
+      "latency_aware"
+    ]
+  }
+}

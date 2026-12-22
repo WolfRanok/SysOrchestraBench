@@ -1,0 +1,22 @@
+{
+  "cores_per_service": 2,
+  "cores_per_node": 4,
+  "nodes": [
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "payload_each_way_mb": 500,
+  "local_bw": 1000,
+  "remote_bw": 100,
+  "candidates": {
+    "local": [
+      "N1",
+      "N1"
+    ],
+    "distributed": [
+      "N1",
+      "N2"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "fast_host_network_penalty": true,
+    "placements_change_path": true,
+    "routes_change_load": true,
+    "before_center": 19,
+    "after_center": 11,
+    "always_separate": false
+  },
+  "proposals": {
+    "joint_decisions": "Choose routes and placement jointly because each changes the operating conditions for the other.",
+    "redirect_to_new_capacity": "With load actually redistributed, added bottleneck capacity can reduce the service-center delay in the model.",
+    "always_distribute_dependencies": "Always separate communicating services to get best end-to-end delay.",
+    "fast_hosts_not_enough": "Good processing hosts alone do not eliminate propagation caused by bad routing."
+  }
+}

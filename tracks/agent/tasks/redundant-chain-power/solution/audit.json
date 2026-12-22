@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "specialized": {
+      "mean_response_ms": 173.8935574229692,
+      "power_w": 340,
+      "peak_cpu": 0.5
+    },
+    "redundant": {
+      "mean_response_ms": 121.65036184644028,
+      "power_w": 440,
+      "peak_cpu": 0.6
+    }
+  },
+  "preferred": {
+    "mean_response_ms": [
+      "redundant"
+    ],
+    "power_w": [
+      "specialized"
+    ],
+    "peak_cpu": [
+      "specialized"
+    ]
+  }
+}

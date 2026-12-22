@@ -1,0 +1,22 @@
+{
+  "kind": "dag",
+  "inputs": [
+    200,
+    150
+  ],
+  "cycles": [
+    400,
+    300,
+    200
+  ],
+  "uplink": 625,
+  "edge": 2500,
+  "local": 1,
+  "tx": 1,
+  "edge_fee": 5,
+  "weights": [
+    0.6,
+    0.4
+  ],
+  "coefficient": 1e-26
+}

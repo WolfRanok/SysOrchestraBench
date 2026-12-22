@@ -1,0 +1,7 @@
+{
+  "kind": "observed",
+  "base": 50,
+  "weight": 0.2,
+  "before": 150,
+  "after": 90
+}

@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "colocated": {
+      "response_ms": 400,
+      "remaining_link_mbps": 15,
+      "stages_isolated": false
+    },
+    "distributed": {
+      "response_ms": 402,
+      "remaining_link_mbps": 5,
+      "stages_isolated": true
+    }
+  },
+  "preferred": {
+    "response_ms": [
+      "colocated"
+    ],
+    "remaining_link_mbps": [
+      "colocated"
+    ],
+    "stages_isolated": [
+      "distributed"
+    ]
+  }
+}

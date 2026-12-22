@@ -1,0 +1,27 @@
+{
+  "candidates": {
+    "vertical": {
+      "encoder_response_ms": 200,
+      "end_to_end_ms": 400,
+      "worst_encoder_capacity_survives": 0,
+      "decoder_failure_chain_survives": false
+    },
+    "horizontal": {
+      "encoder_response_ms": 400,
+      "end_to_end_ms": 620,
+      "worst_encoder_capacity_survives": 0.5,
+      "decoder_failure_chain_survives": false
+    }
+  },
+  "preferred": {
+    "encoder_response_ms": [
+      "vertical"
+    ],
+    "end_to_end_ms": [
+      "vertical"
+    ],
+    "worst_encoder_capacity_survives": [
+      "horizontal"
+    ]
+  }
+}

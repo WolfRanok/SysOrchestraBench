@@ -1,0 +1,38 @@
+{
+  "nodes": 10,
+  "arrival": 1500,
+  "rate_per_instance": 50,
+  "cores_per_node": 50,
+  "cores_per_instance": 5,
+  "idle_w": 100,
+  "busy_w": 250,
+  "bandwidth_gbps": 10,
+  "payload_mb": 10,
+  "candidates": {
+    "distributed": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "colocated": [
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "instances_per_stage": 2
+}

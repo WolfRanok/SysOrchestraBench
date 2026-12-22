@@ -1,0 +1,39 @@
+{
+  "payload_mb": [
+    1,
+    0.5
+  ],
+  "edge_mb_s": 100,
+  "requests": [
+    60,
+    60
+  ],
+  "edge_cost": 10,
+  "redeploy_cost": 50,
+  "placements": {
+    "fixed": [
+      [
+        "E1",
+        "E1",
+        "E2"
+      ],
+      [
+        "E1",
+        "E1",
+        "E2"
+      ]
+    ],
+    "adaptive": [
+      [
+        "E1",
+        "E1",
+        "E2"
+      ],
+      [
+        "E2",
+        "E2",
+        "E1"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "colocated": {
+      "servers_used": 1,
+      "communication_ms": 0
+    },
+    "distributed": {
+      "servers_used": 2,
+      "communication_ms": 20
+    }
+  },
+  "preferred": {
+    "servers_used": [
+      "colocated"
+    ],
+    "communication_ms": [
+      "colocated"
+    ]
+  }
+}

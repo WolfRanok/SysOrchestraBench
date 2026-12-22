@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "terms": [
+      "inverse_communication_delay",
+      "allocated_successor_cores"
+    ],
+    "alpha_term": "inverse_communication_delay",
+    "core_denominator": "all_instances_of_target_service",
+    "best_reported_alpha": 0.2
+  },
+  "proposals": {
+    "normalize_service_cores": "Normalize a successor's allocated cores by the total assigned to all instances of the same service.",
+    "alpha_prioritizes_delay": "Increasing alpha increases the influence of the communication score, favoring shorter transfers.",
+    "delay_only_best": "The measurements establish alpha = 1 as consistently best across all metrics.",
+    "combine_delay_cores": "Compute forwarding using both host communication delay and successor core allocation."
+  }
+}

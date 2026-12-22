@@ -1,0 +1,23 @@
+{
+  "facts": {
+    "frequencies": [
+      2,
+      1
+    ],
+    "utilization": 0.5,
+    "path_fixed": true,
+    "network_inputs": [
+      "host_sequence",
+      "static_link_delay"
+    ],
+    "local_network_delay": 0,
+    "local_queue_delay": 7,
+    "frequency_service_effect": "direct"
+  },
+  "proposals": {
+    "colocation_zeroes_wait": "Co-location eliminates the receiving service's queueing delay as well as network delay.",
+    "frequency_secondary": "The model treats CPU frequency as a secondary weak influence on queueing and processing.",
+    "fixed_path_network_unchanged": "CPU-frequency or compute-load changes alone leave the communication term unchanged on the same path.",
+    "quadratic_energy": "At fixed utilization, halving CPU frequency quarters modeled processing energy."
+  }
+}

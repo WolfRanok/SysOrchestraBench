@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "local": {
+      "communication": 7,
+      "variance": 0.125,
+      "min_cpu_headroom": 0
+    },
+    "spread": {
+      "communication": 13.75,
+      "variance": 0.01125,
+      "min_cpu_headroom": 150
+    }
+  },
+  "preferred": {
+    "communication": [
+      "local"
+    ],
+    "variance": [
+      "spread"
+    ],
+    "min_cpu_headroom": [
+      "spread"
+    ]
+  }
+}

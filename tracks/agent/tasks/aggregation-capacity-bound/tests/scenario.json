@@ -1,0 +1,6 @@
+{
+  "arrival": 100,
+  "replicas": 2,
+  "per_replica": 10,
+  "latency_cap_ms": 50
+}

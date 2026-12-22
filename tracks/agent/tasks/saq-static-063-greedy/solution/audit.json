@@ -1,0 +1,25 @@
+{
+  "plans": {
+    "latency": {
+      "placement": [
+        "n1",
+        "n2",
+        "n4",
+        "n4"
+      ],
+      "latency_ms": 11,
+      "meets_resilience": true
+    },
+    "ram": {
+      "placement": [
+        "n2",
+        "n2",
+        "n1",
+        "n3"
+      ],
+      "latency_ms": 12,
+      "meets_resilience": true
+    }
+  },
+  "selected": "latency"
+}

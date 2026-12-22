@@ -1,0 +1,19 @@
+{
+  "arrival": 100,
+  "rate": 80,
+  "cores": [
+    2,
+    2
+  ],
+  "hop_ms": 10,
+  "candidates": {
+    "merged": [
+      "p1",
+      "p1"
+    ],
+    "separated": [
+      "p1",
+      "p2"
+    ]
+  }
+}

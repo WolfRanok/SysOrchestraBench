@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "external_rps": 6,
+    "upstream_rps": 20,
+    "upstream_forward_percent": 40,
+    "cores": 3,
+    "per_core_rps": 8,
+    "center_delay_components": [
+      "wait",
+      "service"
+    ],
+    "same_host_transfer_ms": 0,
+    "cross_host_transfer_ms": 9
+  },
+  "proposals": {
+    "communication_embedded": "Sum only service-center response times because their queue model already includes transfer delay between processors.",
+    "external_only": "Use only externally initiated traffic to determine a center's total arrival rate.",
+    "local_hop_saves_transfer": "Moving traffic for a hop from different processors to a co-located pair can remove that hop's communication delay.",
+    "extra_core_reduces_intensity": "With positive arrivals fixed, an extra identical core lowers utilization and reduces the local mean response time."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "static": {
+      "server_hours": 1200,
+      "peak_throughput_rps": 900
+    },
+    "adaptive": {
+      "server_hours": 600,
+      "peak_throughput_rps": 858
+    }
+  },
+  "preferred": {
+    "server_hours": [
+      "adaptive"
+    ],
+    "peak_throughput_rps": [
+      "static"
+    ]
+  }
+}

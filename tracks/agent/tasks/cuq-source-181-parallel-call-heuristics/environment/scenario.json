@@ -1,0 +1,29 @@
+{
+  "facts": {
+    "stages": [
+      "lnfp",
+      "jmcr_bcc",
+      "fdp_brf"
+    ],
+    "first_signals": [
+      "pearson_correlation",
+      "communication_latency"
+    ],
+    "consolidation": "pool_queues",
+    "final_objectives": [
+      "cost",
+      "latency"
+    ],
+    "overall": [
+      "utilization",
+      "cost",
+      "end_to_end_constraint"
+    ]
+  },
+  "proposals": {
+    "refine_under_deadlines": "Use successive placement, clustering/routing and refinement stages for cost and utilization under end-to-end delay constraints.",
+    "initial_latency_only": "Initial LNFP placement uses communication latency alone.",
+    "final_cost_over_delay": "The final refinement explicitly prioritizes deployment cost over end-to-end latency on non-critical paths.",
+    "pool_for_wait": "Consolidate instances to pool capacity in larger multi-server queues, reducing waiting relative to comparable independent queues."
+  }
+}

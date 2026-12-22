@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "chain": "dag",
+    "topology_input": "edge_index",
+    "llp_scope": "node",
+    "slo_scope": "global",
+    "slo_fusion": "broadcast_concat_after_convolution",
+    "output_layer": "fully_connected"
+  },
+  "proposals": {
+    "global_llp": "Encode a service's own LLP as a global feature and use resource allocation as the main node feature.",
+    "early_slo_fusion": "Append the end-to-end SLO to every node input before graph convolution.",
+    "graph_plus_node_llp": "Encode the service DAG as graph connectivity data and use LLP values as node features.",
+    "late_slo_fusion": "Expand the global SLO embedding and concatenate it with node representations after graph convolution, before the final dense layer."
+  }
+}

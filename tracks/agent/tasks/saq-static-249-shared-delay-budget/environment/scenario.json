@@ -1,0 +1,27 @@
+{
+  "kind": "budget",
+  "rates": {
+    "m1": 25,
+    "m2": 30,
+    "m3": 20
+  },
+  "beta": 1,
+  "chains": [
+    {
+      "services": [
+        "m1",
+        "m2"
+      ],
+      "arrival": 10,
+      "deadline": 0.5
+    },
+    {
+      "services": [
+        "m2",
+        "m3"
+      ],
+      "arrival": 15,
+      "deadline": 0.6
+    }
+  ]
+}

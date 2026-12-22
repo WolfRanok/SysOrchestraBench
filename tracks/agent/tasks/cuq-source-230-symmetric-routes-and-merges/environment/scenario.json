@@ -1,0 +1,27 @@
+{
+  "facts": {
+    "goal": "response_delay",
+    "optimization": "joint",
+    "symmetric_path_capacities": [
+      8,
+      8,
+      8
+    ],
+    "routing": "even_on_symmetric_paths",
+    "delays": [
+      "processing",
+      "queueing",
+      "communication"
+    ],
+    "operations": [
+      "merge",
+      "scale"
+    ]
+  },
+  "proposals": {
+    "communication_exclusive": "Consider only communication delay and always co-locate dependencies.",
+    "joint_latency_objective": "Jointly optimize deployment and routing for lower response delay.",
+    "merge_and_scale": "Use merging and scaling to manage queueing and communication effects.",
+    "even_routing_symmetry": "Use even routing on the symmetric paths to simplify optimal routing within the model."
+  }
+}

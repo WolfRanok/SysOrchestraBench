@@ -1,0 +1,25 @@
+{
+  "candidates": {
+    "local": {
+      "completion_s": 50,
+      "network_mbit": 0,
+      "device_megacycles": 500
+    },
+    "offload": {
+      "completion_s": 15,
+      "network_mbit": 100,
+      "device_megacycles": 0
+    }
+  },
+  "preferred": {
+    "completion_s": [
+      "offload"
+    ],
+    "network_mbit": [
+      "local"
+    ],
+    "device_megacycles": [
+      "offload"
+    ]
+  }
+}

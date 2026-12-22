@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "local": {
+      "network_ms": 0,
+      "queue_ms": 28
+    },
+    "distributed": {
+      "network_ms": 11,
+      "queue_ms": 12
+    },
+    "varied_factors": [
+      "network_delay",
+      "load_concentration"
+    ]
+  },
+  "proposals": {
+    "physical_vs_topology": "Trade physical access security for topology complexity.",
+    "capital_vs_energy": "Trade server purchase cost for long-run energy consumption.",
+    "license_vs_platform": "Choose between open-source and proprietary orchestrators.",
+    "network_vs_load": "Trade lower inter-service network delay for possible queueing from concentrated compute load."
+  }
+}

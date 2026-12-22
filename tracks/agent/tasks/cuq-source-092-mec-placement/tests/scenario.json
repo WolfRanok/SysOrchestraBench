@@ -1,0 +1,24 @@
+{
+  "facts": {
+    "propagation_ms": {
+      "east": {
+        "east": 0,
+        "west": 12
+      },
+      "west": {
+        "east": 12,
+        "west": 0
+      }
+    },
+    "instance_domain": "nonnegative_integer",
+    "arrival_process": "poisson",
+    "cores_per_instance": 1,
+    "capacity_scope": "per_node_all_services"
+  },
+  "proposals": {
+    "uniform_arrivals": "Specify uniformly distributed request arrivals instead of the stated arrival process.",
+    "zero_diagonal": "Require zero propagation delay for transmissions within the same physical edge host.",
+    "per_host_capacity": "Require that the total replica count over all service types on each host be at most its CPU core count.",
+    "fractional_instances": "Allow fractional replica counts because container CPU can be fractional in another deployment system."
+  }
+}

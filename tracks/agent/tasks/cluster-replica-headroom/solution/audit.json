@@ -1,0 +1,22 @@
+{
+  "candidates": {
+    "fog": {
+      "feasible": true,
+      "deployment_cost": 8,
+      "remaining_cpu": 2.4
+    },
+    "edge": {
+      "feasible": true,
+      "deployment_cost": 2,
+      "remaining_cpu": 0.4
+    }
+  },
+  "preferred": {
+    "deployment_cost": [
+      "edge"
+    ],
+    "remaining_cpu": [
+      "fog"
+    ]
+  }
+}

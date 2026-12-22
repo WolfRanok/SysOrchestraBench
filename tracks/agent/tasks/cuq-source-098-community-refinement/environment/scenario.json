@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "leiden_stages": [
+      "local_move",
+      "refine",
+      "aggregate"
+    ],
+    "refinement_goal": "connected_quality_improving_groups",
+    "louvain_aggregate_reversible": false,
+    "leiden_fast_move": true,
+    "scope": "changing_or_static_graphs"
+  },
+  "proposals": {
+    "louvain_faster_by_design": "Treat Louvain as generally faster because its move stage is simpler.",
+    "leiden_static_only": "Restrict Leiden to static analysis because refinement makes it impractical for any changing topology.",
+    "refine_before_aggregate": "Refine after local moves so Leiden aggregates connected, quality-improving groups.",
+    "aggregation_hides_split": "Once a bad group is contracted in Louvain, the next level cannot split that supernode."
+  }
+}

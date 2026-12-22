@@ -1,0 +1,26 @@
+{
+  "work_mi": 200,
+  "payload_kb_each_way": 50,
+  "tight_ms": 30,
+  "relaxed_ms": 60,
+  "candidates": {
+    "v1": {
+      "speed": 100,
+      "prop": 5,
+      "bandwidth": 10,
+      "link_w": 3,
+      "idle_w": 40,
+      "dynamic_w": 80,
+      "active": true
+    },
+    "v2": {
+      "speed": 150,
+      "prop": 20,
+      "bandwidth": 10,
+      "link_w": 3,
+      "idle_w": 20,
+      "dynamic_w": 30,
+      "active": false
+    }
+  }
+}

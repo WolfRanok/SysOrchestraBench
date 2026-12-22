@@ -1,0 +1,6 @@
+{
+  "shared_arrival": 100,
+  "min_replicas_at_capacity": 2,
+  "cloud_usd_per_request": 0.002,
+  "max_integer_cloud_rps": 75
+}

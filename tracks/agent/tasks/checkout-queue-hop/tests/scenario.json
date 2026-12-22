@@ -1,0 +1,41 @@
+{
+  "flows": [
+    6,
+    4
+  ],
+  "rates": [
+    4,
+    3
+  ],
+  "hop_ms": 25,
+  "candidates": {
+    "dedicated": [
+      {
+        "share": 1,
+        "cores": [
+          4,
+          6
+        ],
+        "cross": true
+      }
+    ],
+    "split": [
+      {
+        "share": 0.5,
+        "cores": [
+          2,
+          3
+        ],
+        "cross": false
+      },
+      {
+        "share": 0.5,
+        "cores": [
+          2,
+          3
+        ],
+        "cross": false
+      }
+    ]
+  }
+}

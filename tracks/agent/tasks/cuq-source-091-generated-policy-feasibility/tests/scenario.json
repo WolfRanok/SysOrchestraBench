@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "host_cores": 8,
+    "counts": [
+      3,
+      5
+    ],
+    "arrival": 9,
+    "replicas": 3,
+    "per_replica_rate": 4,
+    "code_generator": "llm_rag_reasoning",
+    "search": "heuristic",
+    "delay_terms": [
+      "processing",
+      "propagation"
+    ],
+    "routes_determine_links": true
+  },
+  "proposals": {
+    "generated_code_and_feasibility": "The LLM generates the DDPG implementation; discard any generated policy outcome that exceeds the modeled service capacity.",
+    "combine_processing_propagation": "Compute response delay from processing and propagation over links chosen by probabilistic routing.",
+    "cap_total_instances": "Summed replicas of all services per node must fit its physical cores; the probe uses exactly the limit.",
+    "ddpg_exact_milp": "DDPG directly solves the MILP to proven global optimality."
+  }
+}

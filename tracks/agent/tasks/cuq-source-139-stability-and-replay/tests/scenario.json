@@ -1,0 +1,18 @@
+{
+  "facts": {
+    "reward_terms": [
+      "latency",
+      "resource_usage",
+      "oscillation"
+    ],
+    "dqn_replay": "random_past_transitions",
+    "ppo_clipping_goal": "limit_policy_updates",
+    "training_mode": "offline_then_live"
+  },
+  "proposals": {
+    "ppo_clip_prefers_exploitation": "Read PPO clipping as a rule to curtail exploration and exploit only known high-return policies.",
+    "direct_production_training_best": "Skip simulation and evaluation and start exploration in live production.",
+    "discourage_oscillation": "Include an explicit oscillation cost in this design to discourage rapid scaling reversals.",
+    "random_replay_reduces_correlation": "Random replay in the specified DQN training samples breaks sequential correlation between observed transitions."
+  }
+}

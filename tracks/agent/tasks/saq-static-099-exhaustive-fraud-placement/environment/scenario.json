@@ -1,0 +1,26 @@
+{
+  "kind": "full_placement",
+  "capacity": {
+    "e1": 6,
+    "e2": 7,
+    "cloud": 50
+  },
+  "cpu": [
+    3,
+    4,
+    2
+  ],
+  "processing": [
+    10,
+    50,
+    15
+  ],
+  "links": {
+    "e1-e2": 5,
+    "e2-e1": 5,
+    "e1-cloud": 40,
+    "cloud-e1": 40,
+    "e2-cloud": 35,
+    "cloud-e2": 35
+  }
+}

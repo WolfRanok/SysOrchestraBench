@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "colocated": {
+      "mean_completion_s": 8,
+      "makespan_s": 8
+    },
+    "distributed": {
+      "mean_completion_s": 2,
+      "makespan_s": 2
+    }
+  },
+  "preferred": {
+    "mean_completion_s": [
+      "distributed"
+    ],
+    "makespan_s": [
+      "distributed"
+    ]
+  }
+}

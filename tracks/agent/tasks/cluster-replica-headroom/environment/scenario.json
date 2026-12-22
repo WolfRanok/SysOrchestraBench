@@ -1,0 +1,27 @@
+{
+  "replica_count": 8,
+  "per_replica": {
+    "cpu": 0.2,
+    "ram_gb": 0.4
+  },
+  "clusters": {
+    "fog": {
+      "cpu": 4,
+      "ram_gb": 8,
+      "cost": 8
+    },
+    "edge": {
+      "cpu": 2,
+      "ram_gb": 4,
+      "cost": 2
+    }
+  },
+  "candidates": {
+    "fog": {
+      "fog": 8
+    },
+    "edge": {
+      "edge": 8
+    }
+  }
+}

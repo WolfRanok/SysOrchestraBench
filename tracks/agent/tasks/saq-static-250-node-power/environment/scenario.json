@@ -1,0 +1,6 @@
+{
+  "kind": "power",
+  "idle": 50,
+  "busy": 200,
+  "util": 0.6
+}

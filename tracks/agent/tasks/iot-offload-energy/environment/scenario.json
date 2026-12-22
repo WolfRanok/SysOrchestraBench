@@ -1,0 +1,13 @@
+{
+  "megacycles": 300,
+  "device_ghz": 1.5,
+  "edge_ghz": 3,
+  "energy_coefficient": 1e-18,
+  "payload_mb": 1,
+  "uplink_mb_s": 5,
+  "radio_w": 0.6,
+  "candidates": {
+    "local": false,
+    "edge": true
+  }
+}

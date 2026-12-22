@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "below_limit_still_penalized",
+    "escalate_after_two",
+    "always_penalize_replica_gap"
+  ]
+}

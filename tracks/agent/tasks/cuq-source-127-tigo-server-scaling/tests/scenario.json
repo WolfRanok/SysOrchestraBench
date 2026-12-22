@@ -1,0 +1,15 @@
+{
+  "facts": {
+    "cloud_edge_exponent": 2,
+    "placement_edge_exponent": 4,
+    "branch_size_fixed": true,
+    "revisit_cloud_only": false,
+    "guarantee": "heuristic"
+  },
+  "proposals": {
+    "reallocate_all_neighbors": "Every related service must be reallocated recursively even if it runs entirely in the cloud.",
+    "mutual_global_optimum": "Alternating the stages guarantees a mutually optimal fixed plan that cannot improve with more iterations.",
+    "cloud_insensitive_to_servers": "Cloud subsequence evaluation is effectively insensitive to edge server count.",
+    "edge_dominates_with_servers": "As the number of edge servers grows with other dimensions fixed, the edge-placement term grows faster than the cloud-search term."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "facts": {
+    "database_policy": "share_by_data_class",
+    "database_goals": [
+      "conserve_storage",
+      "simplify_consistency"
+    ],
+    "decisions": [
+      "database_placement",
+      "service_deployment",
+      "request_routing"
+    ],
+    "metrics": [
+      "feedback_latency",
+      "load_balance"
+    ],
+    "application": "microservice"
+  },
+  "proposals": {
+    "latency_only": "Optimize feedback latency even at the cost of disregarding resource imbalance.",
+    "share_by_class": "Use a common database within a class of services accessing similar data to conserve storage and simplify consistency.",
+    "monolith_primary": "Treat deployment of monoliths as the primary problem and microservices as secondary fault-tolerance tools.",
+    "joint_three_decisions": "Optimize database placement, service deployment and request routing jointly."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "stage_cores": [
+    1,
+    1,
+    1
+  ],
+  "total_cores": 3,
+  "single_host_fraction": 0.15,
+  "bottleneck_rate": 12,
+  "bottleneck_headroom": 3
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "scaling",
+  "previous": 40,
+  "current": 48,
+  "instances": 5,
+  "rate": 10,
+  "fixed_ms": 50,
+  "limit_ms": 150
+}

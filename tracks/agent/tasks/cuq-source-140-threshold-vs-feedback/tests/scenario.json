@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "learner_inputs": [
+      "state",
+      "reward"
+    ],
+    "threshold_policy": "reactive",
+    "static_risks": [
+      "delay",
+      "overprovision"
+    ],
+    "integration": "requires_design",
+    "training": "monitor_and_update"
+  },
+  "proposals": {
+    "reactive_threshold_tradeoff": "A fixed reactive threshold can lag behind spikes or leave excess capacity.",
+    "drop_in_integration": "A learned controller can replace Kubernetes' current autoscaler with no integration work.",
+    "one_time_training": "One training phase yields a universal policy that can run without monitoring or adaptation.",
+    "feedback_drives_adaptation": "The specified online learner adapts from ongoing observations and reward feedback."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": {
+    "colocated": {
+      "weighted_communication_ms": 14,
+      "peak_worker_cores": 11
+    },
+    "isolated": {
+      "weighted_communication_ms": 20,
+      "peak_worker_cores": 7
+    }
+  },
+  "preferred": {
+    "weighted_communication_ms": [
+      "colocated"
+    ],
+    "peak_worker_cores": [
+      "isolated"
+    ]
+  }
+}

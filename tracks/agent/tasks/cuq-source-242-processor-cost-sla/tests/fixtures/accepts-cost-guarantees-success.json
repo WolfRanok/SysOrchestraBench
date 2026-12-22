@@ -1,0 +1,7 @@
+{
+  "selected": [
+    "lower_latency_higher_cost",
+    "resource_recovers_sla",
+    "cost_guarantees_success"
+  ]
+}

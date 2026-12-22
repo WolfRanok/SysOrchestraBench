@@ -1,0 +1,33 @@
+{
+  "facts": {
+    "route": [
+      [
+        "a",
+        "f1"
+      ],
+      [
+        "b",
+        "f2"
+      ],
+      [
+        "a",
+        "f3"
+      ]
+    ],
+    "vertex": "device_function_pair",
+    "objective": "energy",
+    "deadline": 10,
+    "candidate_time": 11,
+    "required_functions": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "proposals": {
+    "deadline_is_hard": "Reject the candidate that exceeds the completion deadline, even if it spends less energy.",
+    "separate_vertices_on_same_device": "Use function-instance vertices to represent a repeated device at different stages while preserving order.",
+    "skip_a_function": "Drop a required stage when skipping it lowers placement energy.",
+    "shortest_route_then_energy": "Choose a shortest network route first and consider energy only afterward."
+  }
+}

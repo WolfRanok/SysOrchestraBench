@@ -1,0 +1,7 @@
+{
+  "capacity_rps": 20,
+  "shortfall_rps": 80,
+  "stable": false,
+  "service_time_ms": 100,
+  "processing_alone_meets_cap": false
+}

@@ -1,0 +1,30 @@
+{
+  "facts": {
+    "reduction": {
+      "from": "uncapped_facility_location",
+      "facility": "replica_placement",
+      "customer": "routing_allocation"
+    },
+    "bound_terms": [
+      "service_delay_ratio",
+      "propagation_delay_ratio"
+    ],
+    "single_core_rate": 6,
+    "arrival_rate": 8,
+    "replica_counts": [
+      2,
+      3,
+      4
+    ],
+    "rounding_examples": {
+      "relaxed": 2.4,
+      "integer": 3
+    }
+  },
+  "proposals": {
+    "two_bound_components": "Interpret the approximation bound as involving both the service delay ratio and variation in propagation delay.",
+    "never_round_up": "An integer replica count can never exceed its corresponding relaxed count.",
+    "facility_reduction": "Relate facility opening to replica placement and customer allocation to request routing in the reduction from uncapped facility location.",
+    "diminishing_delay_returns": "With fixed arrivals and per-core rate, adding replicas lowers delay by successively smaller amounts."
+  }
+}

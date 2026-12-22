@@ -1,0 +1,9 @@
+{
+  "selected": [
+    "weighted_mean",
+    "strict_stability",
+    "fixed_service_and_locality",
+    "np_hard_combined_problem",
+    "independent_optimization_preserves_global_quality"
+  ]
+}

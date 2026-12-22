@@ -1,0 +1,17 @@
+{
+  "arrival": 5,
+  "service_rate": 10,
+  "propagation_ms": 2,
+  "bandwidth_left": 15,
+  "bandwidth_needed": 10,
+  "candidates": {
+    "colocated": [
+      "V1",
+      "V1"
+    ],
+    "distributed": [
+      "V1",
+      "V2"
+    ]
+  }
+}

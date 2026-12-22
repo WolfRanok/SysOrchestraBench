@@ -1,0 +1,28 @@
+{
+  "base_throughput_rps": 1200,
+  "base_efficiency": 1,
+  "throughput_score_divisor": 100,
+  "cost_score_divisor": 25,
+  "profiles": {
+    "stress": {
+      "load_factor": 0.78,
+      "latency_ms": 40,
+      "latency_factor": 0.8
+    },
+    "moderate": {
+      "load_factor": 0.85,
+      "latency_ms": 20,
+      "latency_factor": 0.9
+    }
+  },
+  "candidates": {
+    "general": {
+      "hourly_cost_usd": 50,
+      "latency_loss_multiplier": 1
+    },
+    "topology_aware": {
+      "hourly_cost_usd": 75,
+      "latency_loss_multiplier": 0.5
+    }
+  }
+}

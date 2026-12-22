@@ -1,0 +1,22 @@
+{
+  "facts": {
+    "symmetric_mu": 10,
+    "uneven_arrivals": [
+      6,
+      2
+    ],
+    "even_arrivals": [
+      4,
+      4
+    ],
+    "assumption": "identical_services",
+    "asymmetric_comparison": "not_established",
+    "routing_method": "even_on_symmetry"
+  },
+  "proposals": {
+    "jensen_uses_convexity": "An evenly loaded convex queue has no greater mean delay than the average of unevenly loaded identical queues.",
+    "all_asymmetry_strictly_worse": "The symmetry theorem establishes that every asymmetric deployment is unable to match the same waiting-time minimum.",
+    "independent_complex_routing": "SMD applies an independent complex routing optimizer once symmetry is constructed.",
+    "even_minimizes_under_symmetry": "For identical symmetric paths, even distribution minimizes aggregate waiting in the stated comparison."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "facts": {
+    "payload": 80,
+    "within_environment_bandwidth": 40,
+    "cross_environment_bandwidth": 10,
+    "assignment_terms": "binary_products",
+    "objective_inputs": "normalized",
+    "occupancy_target": "balanced"
+  },
+  "proposals": {
+    "cross_environment_higher": "Under the stated bandwidths, the same exchange costs more across environments.",
+    "quadratic_is_lp": "The assignment products make the original objective linear and directly solvable to global optimality by a linear programming solver.",
+    "variance_consolidates": "Use occupancy variance chiefly to consolidate workloads onto the fewest powered hosts.",
+    "normalize_before_weights": "Normalize communication and compute costs before applying weights to avoid unintended effects of raw numeric scale."
+  }
+}

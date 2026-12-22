@@ -1,0 +1,20 @@
+{
+  "facts": {
+    "scaling_steps": [
+      -1,
+      1
+    ],
+    "swap_mode": "different_services_equal_cores",
+    "local_effects": [
+      "capacity",
+      "data_locality"
+    ],
+    "crossover_scope": "parent_offspring_without_random_whole_host_claim"
+  },
+  "proposals": {
+    "swap_equal_cores": "Relocate by exchanging equal-core instances of different services so the host totals stay fixed.",
+    "one_core_step": "In the capacity neighborhood, grow or shrink the total core allocation by exactly one.",
+    "complementary_moves": "Use the capacity move to tune processing and queue behavior and the relocation move to tune locality and communication.",
+    "whole_host_crossover": "The crossover is defined as exchanging all instances on two randomly selected parent hosts."
+  }
+}

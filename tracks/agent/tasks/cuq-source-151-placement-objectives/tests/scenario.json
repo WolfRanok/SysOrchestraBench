@@ -1,0 +1,21 @@
+{
+  "facts": {
+    "sample_pair": {
+      "interaction": 24,
+      "replicas": [
+        2,
+        3
+      ],
+      "host_distance": 0
+    },
+    "directed_traffic_reported": false,
+    "occupancy_aggregation": "weighted_variance_by_resource",
+    "normalizes_components": true
+  },
+  "proposals": {
+    "weighted_occupancy_variances": "Compute imbalance as a weighted sum of per-resource variances of node occupancy.",
+    "zero_pair_cost": "The communication contribution of two services is zero if all of their replicas share one host.",
+    "raw_imbalance_dominates": "For weakly interacting, resource-heavy services, raw imbalance necessarily dominates the combined cost because it is computed before normalization.",
+    "equal_directional_rates": "An undirected interaction weight proves that measured traffic is exactly equal in both directions."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "migration",
+  "loads": {
+    "peak": 20,
+    "offpeak": 5
+  },
+  "rates": [
+    20,
+    10
+  ],
+  "threshold": 0.5,
+  "active": 10,
+  "core": 2,
+  "link_cost": 5,
+  "link_ms": 2
+}
